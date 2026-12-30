@@ -1,0 +1,25 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "moroz:coat_pine",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "geometry": {
+        "default": "geometry.moroz_festival_coat_pine"
+      },
+      "textures": {
+        "default": "textures/entity/moroz_festival_coat_pine"
+      },
+      "scripts": {
+        "parent_setup": "v.chest_layer_visible = 0.0;"
+      },
+      "render_controllers": [
+        {
+          "controller.render.moroz.body": "!c.is_first_person"
+        }
+      ]
+    }
+  }
+}

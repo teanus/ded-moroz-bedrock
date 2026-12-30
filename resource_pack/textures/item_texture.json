@@ -7,6 +7,81 @@
     },
     "moroz_tula_pryanik": {
       "textures": "textures/items/moroz_tula_pryanik"
+    },
+    "moroz_skates": {
+      "textures": "textures/items/moroz_skates"
+    },
+    "moroz_skis": {
+      "textures": "textures/items/moroz_skis"
+    },
+    "moroz_hat_royal": {
+      "textures": "textures/items/moroz_hat_royal"
+    },
+    "moroz_coat_royal": {
+      "textures": "textures/items/moroz_coat_royal"
+    },
+    "moroz_hat_berry": {
+      "textures": "textures/items/moroz_hat_berry"
+    },
+    "moroz_coat_berry": {
+      "textures": "textures/items/moroz_coat_berry"
+    },
+    "moroz_hat_pine": {
+      "textures": "textures/items/moroz_hat_pine"
+    },
+    "moroz_coat_pine": {
+      "textures": "textures/items/moroz_coat_pine"
+    },
+    "moroz_food_mandarin": {
+      "textures": "textures/items/moroz_food_mandarin"
+    },
+    "moroz_food_olivier": {
+      "textures": "textures/items/moroz_food_olivier"
+    },
+    "moroz_food_shuba": {
+      "textures": "textures/items/moroz_food_shuba"
+    },
+    "moroz_food_caviar": {
+      "textures": "textures/items/moroz_food_caviar"
+    },
+    "moroz_food_pelmeni": {
+      "textures": "textures/items/moroz_food_pelmeni"
+    },
+    "moroz_food_kholodets": {
+      "textures": "textures/items/moroz_food_kholodets"
+    },
+    "moroz_food_medovik": {
+      "textures": "textures/items/moroz_food_medovik"
+    },
+    "moroz_food_napoleon": {
+      "textures": "textures/items/moroz_food_napoleon"
+    },
+    "moroz_food_sushki": {
+      "textures": "textures/items/moroz_food_sushki"
+    },
+    "moroz_food_baranka": {
+      "textures": "textures/items/moroz_food_baranka"
+    },
+    "moroz_food_lollipop": {
+      "textures": "textures/items/moroz_food_lollipop"
+    },
+    "moroz_food_cocoa": {
+      "textures": "textures/items/moroz_food_cocoa"
+    },
+    "moroz_food_mors": {
+      "textures": "textures/items/moroz_food_mors"
+    },
+    "moroz_food_sbiten": {
+      "textures": "textures/items/moroz_food_sbiten"
+    },
+    "moroz_food_buratino": {
+      "textures": "textures/items/moroz_food_buratino"
+    },
+    "moroz_food_peeled": {
+      "textures": "textures/items/moroz_food_peeled"
+    },
+    "moroz_guide": {
+      "textures": "textures/items/moroz_guide"
     }
   }
 }

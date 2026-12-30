@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "moroz:magic_cauldron",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

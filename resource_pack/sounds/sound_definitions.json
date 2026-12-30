@@ -1,0 +1,122 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "moroz.music.posad": {
+      "category": "music",
+      "sounds": [
+        {
+          "name": "sounds/moroz/posad",
+          "stream": true
+        }
+      ]
+    },
+    "moroz.music.citrus": {
+      "category": "music",
+      "sounds": [
+        {
+          "name": "sounds/moroz/citrus",
+          "stream": true
+        }
+      ]
+    },
+    "moroz.music.market": {
+      "category": "music",
+      "sounds": [
+        {
+          "name": "sounds/moroz/market",
+          "stream": true
+        }
+      ]
+    },
+    "moroz.music.night": {
+      "category": "music",
+      "sounds": [
+        {
+          "name": "sounds/moroz/night",
+          "stream": true
+        }
+      ]
+    },
+    "moroz.music.midnight": {
+      "category": "music",
+      "sounds": [
+        {
+          "name": "sounds/moroz/midnight",
+          "stream": true
+        }
+      ]
+    },
+    "moroz.music.palace": {
+      "category": "music",
+      "sounds": [
+        {
+          "name": "sounds/moroz/palace",
+          "stream": true
+        }
+      ]
+    },
+    "moroz.fx.fire": {
+      "category": "ambient",
+      "sounds": [
+        {
+          "name": "sounds/moroz/fire",
+          "stream": false
+        }
+      ]
+    },
+    "moroz.fx.kettle": {
+      "category": "ambient",
+      "sounds": [
+        {
+          "name": "sounds/moroz/kettle",
+          "stream": false
+        }
+      ]
+    },
+    "moroz.fx.wind": {
+      "category": "ambient",
+      "sounds": [
+        {
+          "name": "sounds/moroz/wind",
+          "stream": false
+        }
+      ]
+    },
+    "moroz.fx.snow": {
+      "category": "ambient",
+      "sounds": [
+        {
+          "name": "sounds/moroz/snow",
+          "stream": false
+        }
+      ]
+    },
+    "moroz.fx.bells": {
+      "category": "ambient",
+      "sounds": [
+        {
+          "name": "sounds/moroz/bells",
+          "stream": false
+        }
+      ]
+    },
+    "moroz.fx.chime": {
+      "category": "ambient",
+      "sounds": [
+        {
+          "name": "sounds/moroz/chime",
+          "stream": false
+        }
+      ]
+    },
+    "moroz.fx.crowd": {
+      "category": "ambient",
+      "sounds": [
+        {
+          "name": "sounds/moroz/crowd",
+          "stream": false
+        }
+      ]
+    }
+  }
+}

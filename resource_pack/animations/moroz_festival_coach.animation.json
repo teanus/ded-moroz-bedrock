@@ -1,0 +1,66 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.moroz_festival_coach.motion": {
+      "loop": true,
+      "bones": {
+        "wheel0_1": {
+          "rotation": [
+            "q.modified_distance_moved * -147.0",
+            0,
+            0
+          ]
+        },
+        "wheel0_13": {
+          "rotation": [
+            "q.modified_distance_moved * -147.0",
+            0,
+            0
+          ]
+        },
+        "wheel0_26": {
+          "rotation": [
+            "q.modified_distance_moved * -147.0",
+            0,
+            0
+          ]
+        },
+        "wheel0_39": {
+          "rotation": [
+            "q.modified_distance_moved * -147.0",
+            0,
+            0
+          ]
+        },
+        "wheel1_1": {
+          "rotation": [
+            "q.modified_distance_moved * -147.0",
+            0,
+            0
+          ]
+        },
+        "wheel1_13": {
+          "rotation": [
+            "q.modified_distance_moved * -147.0",
+            0,
+            0
+          ]
+        },
+        "wheel1_26": {
+          "rotation": [
+            "q.modified_distance_moved * -147.0",
+            0,
+            0
+          ]
+        },
+        "wheel1_39": {
+          "rotation": [
+            "q.modified_distance_moved * -147.0",
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

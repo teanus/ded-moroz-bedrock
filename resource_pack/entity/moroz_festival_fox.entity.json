@@ -1,0 +1,31 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "moroz:fox",
+      "geometry": {
+        "default": "geometry.moroz_festival_fox"
+      },
+      "textures": {
+        "default": "textures/entity/moroz_festival_fox"
+      },
+      "materials": {
+        "default": "entity_alphatest",
+        "glow": "entity_emissive_alpha"
+      },
+      "render_controllers": [
+        "controller.render.moroz.body"
+      ],
+      "animations": {
+        "motion": "animation.moroz_festival_fox.motion"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "motion": "q.variant == 0"
+          }
+        ]
+      }
+    }
+  }
+}

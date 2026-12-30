@@ -1,0 +1,24 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "moroz:skates",
+      "geometry": {
+        "default": "geometry.moroz_festival_skates"
+      },
+      "textures": {
+        "default": "textures/entity/moroz_festival_skates"
+      },
+      "materials": {
+        "default": "entity_alphatest",
+        "glow": "entity_emissive_alpha"
+      },
+      "render_controllers": [
+        "controller.render.moroz.body"
+      ],
+      "scripts": {
+        "parent_setup": "v.boot_layer_visible = 0.0;"
+      }
+    }
+  }
+}

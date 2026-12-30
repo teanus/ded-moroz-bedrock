@@ -1,16 +1,49 @@
-# Декоративные модели
+# 285 моделей для Blockbench
 
 [На главную](README.md) · [Проекты Blockbench](blockbench) · [Каталог блоков](BLOCKS.md) · [Установка](INSTALL.md)
 
 В наборе девять декоративных моделей. Их можно поставить по одной, расставить группой или открыть в Blockbench. В «Зимнем посаде» Дед Мороз, Снегурочка и тройка уже встречают вас на площади.
 
-**[Скачать все 129 моделей для Blockbench одним архивом](https://github.com/teanus/ded-moroz-bedrock/releases/download/v4.0.0/Moroz_Blockbench_129.zip)**. Распакуйте ZIP и откройте файл `.bbmodel` в Blockbench. Девять моделей сцены находятся в папке `models`, 120 блоков — в `blocks`. Текстуры встроены в каждый проект. Для редактирования Minecraft не требуется.
+**[Скачать все 285 моделей для Blockbench одним архивом](https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Moroz_Blockbench_285.zip)**. Распакуйте ZIP и откройте файл `.bbmodel` в Blockbench. 35 проектов жителей, транспорта, костюмов и декораций находятся в папке `models`, 250 блоков — в `blocks`. Текстуры встроены в каждый проект. Для редактирования Minecraft не требуется.
 
 Чтобы скачать одну модель, нажмите на имя файла в таблице и выберите на GitHub **Download raw file**.
 
 [![Зимняя сцена с Дедом Морозом и Снегурочкой](preview/scene.png)](preview/scene.png)
 
-## Быстрая расстановка
+## Жители, транспорт и костюмы
+
+У 26 новых проектов имена начинаются с `festival_`. Один проект можно использовать для нескольких жителей, например для четырёх купчих. Файлы содержат геометрию и текстуры. Движение, диалоги и прокат в игре обеспечивают наборы ресурсов и поведения. [Команды, прогулки и позирование](ACTORS.md)
+
+[![Жители посада](preview/festival_people.png)](ACTORS.md)
+
+- [festival_baker.bbmodel](blockbench/festival_baker.bbmodel)
+- [festival_coach.bbmodel](blockbench/festival_coach.bbmodel)
+- [festival_coat_berry.bbmodel](blockbench/festival_coat_berry.bbmodel)
+- [festival_coat_pine.bbmodel](blockbench/festival_coat_pine.bbmodel)
+- [festival_coat_royal.bbmodel](blockbench/festival_coat_royal.bbmodel)
+- [festival_ded.bbmodel](blockbench/festival_ded.bbmodel)
+- [festival_fox.bbmodel](blockbench/festival_fox.bbmodel)
+- [festival_hare.bbmodel](blockbench/festival_hare.bbmodel)
+- [festival_hat_berry.bbmodel](blockbench/festival_hat_berry.bbmodel)
+- [festival_hat_pine.bbmodel](blockbench/festival_hat_pine.bbmodel)
+- [festival_hat_royal.bbmodel](blockbench/festival_hat_royal.bbmodel)
+- [festival_ice_boss.bbmodel](blockbench/festival_ice_boss.bbmodel)
+- [festival_postman.bbmodel](blockbench/festival_postman.bbmodel)
+- [festival_scooter.bbmodel](blockbench/festival_scooter.bbmodel)
+- [festival_skates.bbmodel](blockbench/festival_skates.bbmodel)
+- [festival_skis.bbmodel](blockbench/festival_skis.bbmodel)
+- [festival_sled.bbmodel](blockbench/festival_sled.bbmodel)
+- [festival_sneg.bbmodel](blockbench/festival_sneg.bbmodel)
+- [festival_snowman.bbmodel](blockbench/festival_snowman.bbmodel)
+- [festival_squirrel.bbmodel](blockbench/festival_squirrel.bbmodel)
+- [festival_thief.bbmodel](blockbench/festival_thief.bbmodel)
+- [festival_train.bbmodel](blockbench/festival_train.bbmodel)
+- [festival_troika.bbmodel](blockbench/festival_troika.bbmodel)
+- [festival_vendor.bbmodel](blockbench/festival_vendor.bbmodel)
+- [festival_waiter.bbmodel](blockbench/festival_waiter.bbmodel)
+- [festival_yaga.bbmodel](blockbench/festival_yaga.bbmodel)
+
+## Быстрая расстановка декораций
 
 Нужны права оператора и включённые читы. Встаньте на ровную площадку и смотрите на север, в сторону уменьшения Z. Команды используют мировые оси и высоту ваших ног. Оставьте свободное место над площадкой. Персонажи остаются на месте. Упряжка служит декорацией.
 
@@ -78,7 +111,7 @@
 | Что редактировать | Где искать |
 | --- | --- |
 | Девять моделей и их встроенные текстуры | [Проекты Blockbench](blockbench) |
-| Декоративные блоки | [120 отдельных проектов](blockbench/blocks) |
+| Декоративные блоки | [250 отдельных проектов](blockbench/blocks) |
 | Внешний вид моделей в игре | [Объявления клиентских сущностей](resource_pack/entity), [геометрия](resource_pack/models/entity), [текстуры](resource_pack/textures/entity), [анимации](resource_pack/animations) |
 | Свойства моделей и события | [Сущности в наборе поведения](behavior_pack/entities) |
 | Групповые команды | [Расстановка сцены](behavior_pack/functions/moroz/scene.mcfunction), [тройка](behavior_pack/functions/moroz/troika.mcfunction), [пара](behavior_pack/functions/moroz/duo.mcfunction) |

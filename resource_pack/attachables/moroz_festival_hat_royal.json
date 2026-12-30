@@ -1,0 +1,25 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "moroz:hat_royal",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "geometry": {
+        "default": "geometry.moroz_festival_hat_royal"
+      },
+      "textures": {
+        "default": "textures/entity/moroz_festival_hat_royal"
+      },
+      "scripts": {
+        "parent_setup": "v.helmet_layer_visible = 0.0;"
+      },
+      "render_controllers": [
+        {
+          "controller.render.moroz.body": "!c.is_first_person"
+        }
+      ]
+    }
+  }
+}

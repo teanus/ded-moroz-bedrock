@@ -1,0 +1,31 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "moroz:hare",
+      "geometry": {
+        "default": "geometry.moroz_festival_hare"
+      },
+      "textures": {
+        "default": "textures/entity/moroz_festival_hare"
+      },
+      "materials": {
+        "default": "entity_alphatest",
+        "glow": "entity_emissive_alpha"
+      },
+      "render_controllers": [
+        "controller.render.moroz.body"
+      ],
+      "animations": {
+        "motion": "animation.moroz_festival_hare.motion"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "motion": "q.variant == 0"
+          }
+        ]
+      }
+    }
+  }
+}

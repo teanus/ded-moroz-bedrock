@@ -1,0 +1,31 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "moroz:food_caviar"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:salmon"
+      },
+      {
+        "item": "minecraft:glass_bottle"
+      },
+      {
+        "item": "minecraft:egg"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:egg"
+      }
+    ],
+    "result": {
+      "item": "moroz:food_caviar",
+      "count": 2
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "moroz:street_arch"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:stick"
+      },
+      {
+        "item": "minecraft:string"
+      },
+      {
+        "item": "minecraft:torch"
+      },
+      {
+        "item": "minecraft:purple_dye"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:stick"
+      }
+    ],
+    "result": {
+      "item": "moroz:street_arch",
+      "count": 1
+    }
+  }
+}

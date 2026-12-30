@@ -1,0 +1,30 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "moroz:ice_boss",
+      "geometry": {
+        "default": "geometry.moroz_festival_ice_boss"
+      },
+      "textures": {
+        "default": "textures/entity/moroz_festival_ice_boss"
+      },
+      "materials": {
+        "default": "entity_alphatest",
+        "glow": "entity_emissive_alpha"
+      },
+      "render_controllers": [
+        "controller.render.moroz.body",
+        "controller.render.moroz.lit"
+      ],
+      "animations": {
+        "motion": "animation.moroz_festival_ice_boss.motion"
+      },
+      "scripts": {
+        "animate": [
+          "motion"
+        ]
+      }
+    }
+  }
+}

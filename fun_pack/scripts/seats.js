@@ -3,6 +3,11 @@ import { world, system } from "@minecraft/server";
 // Surface height and offset towards the front, in sixteenths of a block.
 // The sled and rocking horse face across the length of the furniture model.
 const seats = new Map([
+    ["moroz:rocking_chair",[6.2,1,0]],
+    ["moroz:bath_bench",[7.2,1,0]],
+    ["moroz:station_seat",[7.2,1,0]],
+    ["moroz:cafe_chair",[8.2,1,0]],
+    ["moroz:ice_throne",[7.2,1,0]],
     ["moroz:park_bench",    [6.16, 1,    0]],
     ["moroz:carved_chair",  [8.25, 1,    0]],
     ["moroz:armchair",      [6.45, 1.8,  0]],

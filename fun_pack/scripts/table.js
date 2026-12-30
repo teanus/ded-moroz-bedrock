@@ -108,6 +108,7 @@ world.afterEvents.itemCompleteUse.subscribe(({itemStack,source})=>{
     effect(source,"regeneration",6);
     notice(source,"§bЧай из самовара · регенерация на 6 с");
 });
+/** @type {Array<[string,number,number]>} */
 const routes = [
     ["Ёлка",0,0], ["Каток",-31,-2], ["Резиденция",0,27],
     ["Выставка",17,-21], ["Почта",2,-28], ["Календарь",0,-27],

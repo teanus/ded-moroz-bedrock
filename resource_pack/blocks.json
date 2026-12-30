@@ -363,5 +363,395 @@
   },
   "moroz:sweet_shop": {
     "sound": "wood"
+  },
+  "moroz:retro_tv": {
+    "sound": "wood"
+  },
+  "moroz:vinyl_player": {
+    "sound": "wood"
+  },
+  "moroz:russian_oven": {
+    "sound": "wood"
+  },
+  "moroz:rocking_chair": {
+    "sound": "wood"
+  },
+  "moroz:aquarium": {
+    "sound": "glass"
+  },
+  "moroz:fairy_books": {
+    "sound": "wood"
+  },
+  "moroz:telephone": {
+    "sound": "wood"
+  },
+  "moroz:desk_calendar": {
+    "sound": "wood"
+  },
+  "moroz:music_box": {
+    "sound": "wood"
+  },
+  "moroz:chess": {
+    "sound": "wood"
+  },
+  "moroz:street_arch": {
+    "sound": "wood"
+  },
+  "moroz:fairy_lights": {
+    "sound": "wood"
+  },
+  "moroz:icicles": {
+    "sound": "wood"
+  },
+  "moroz:snow_angel": {
+    "sound": "wood"
+  },
+  "moroz:winter_feeder": {
+    "sound": "wood"
+  },
+  "moroz:snow_lamp": {
+    "sound": "glass"
+  },
+  "moroz:parcel_box": {
+    "sound": "wood"
+  },
+  "moroz:snow_gate": {
+    "sound": "wood"
+  },
+  "moroz:yard_clock": {
+    "sound": "wood"
+  },
+  "moroz:bird_table": {
+    "sound": "wood"
+  },
+  "moroz:toy_train": {
+    "sound": "wood"
+  },
+  "moroz:plush_bear": {
+    "sound": "wood"
+  },
+  "moroz:bauble_box": {
+    "sound": "wood"
+  },
+  "moroz:toy_drum": {
+    "sound": "wood"
+  },
+  "moroz:tin_soldier": {
+    "sound": "wood"
+  },
+  "moroz:doll_bunny": {
+    "sound": "wood"
+  },
+  "moroz:building_cubes": {
+    "sound": "wood"
+  },
+  "moroz:nesting_tower": {
+    "sound": "wood"
+  },
+  "moroz:toy_robot": {
+    "sound": "wood"
+  },
+  "moroz:puzzle_cube": {
+    "sound": "wood"
+  },
+  "moroz:festival_board": {
+    "sound": "wood"
+  },
+  "moroz:gift_exchange": {
+    "sound": "wood"
+  },
+  "moroz:race_start": {
+    "sound": "wood"
+  },
+  "moroz:snow_fort": {
+    "sound": "wood"
+  },
+  "moroz:tree_stand": {
+    "sound": "wood"
+  },
+  "moroz:market_sign": {
+    "sound": "wood"
+  },
+  "moroz:firework_rack": {
+    "sound": "wood"
+  },
+  "moroz:lantern_stand": {
+    "sound": "wood"
+  },
+  "moroz:prize_cup": {
+    "sound": "wood"
+  },
+  "moroz:festival_ticket": {
+    "sound": "wood"
+  },
+  "moroz:bath_stove": {
+    "sound": "wood"
+  },
+  "moroz:steam_tub": {
+    "sound": "wood"
+  },
+  "moroz:bath_broom": {
+    "sound": "wood"
+  },
+  "moroz:towel_rack": {
+    "sound": "wood"
+  },
+  "moroz:wash_basin": {
+    "sound": "wood"
+  },
+  "moroz:bath_bench": {
+    "sound": "wood"
+  },
+  "moroz:steam_bucket": {
+    "sound": "wood"
+  },
+  "moroz:birch_shelf": {
+    "sound": "wood"
+  },
+  "moroz:felt_hat": {
+    "sound": "wood"
+  },
+  "moroz:bath_screen": {
+    "sound": "wood"
+  },
+  "moroz:ginger_press": {
+    "sound": "wood"
+  },
+  "moroz:flour_sack": {
+    "sound": "wood"
+  },
+  "moroz:mixing_bowl": {
+    "sound": "wood"
+  },
+  "moroz:rolling_pin": {
+    "sound": "wood"
+  },
+  "moroz:dough_tray": {
+    "sound": "wood"
+  },
+  "moroz:candy_jar": {
+    "sound": "wood"
+  },
+  "moroz:icing_pot": {
+    "sound": "wood"
+  },
+  "moroz:packing_desk": {
+    "sound": "wood"
+  },
+  "moroz:cake_case": {
+    "sound": "wood"
+  },
+  "moroz:bread_rack": {
+    "sound": "wood"
+  },
+  "moroz:letter_desk": {
+    "sound": "wood"
+  },
+  "moroz:quill_ink": {
+    "sound": "wood"
+  },
+  "moroz:wax_seal": {
+    "sound": "wood"
+  },
+  "moroz:letter_stack": {
+    "sound": "wood"
+  },
+  "moroz:parcel_scale": {
+    "sound": "wood"
+  },
+  "moroz:parcel_pile": {
+    "sound": "wood"
+  },
+  "moroz:postcard_rack": {
+    "sound": "wood"
+  },
+  "moroz:sorting_shelf": {
+    "sound": "wood"
+  },
+  "moroz:post_horn": {
+    "sound": "wood"
+  },
+  "moroz:mailbag": {
+    "sound": "wood"
+  },
+  "moroz:train_stop": {
+    "sound": "metal"
+  },
+  "moroz:luggage_stack": {
+    "sound": "metal"
+  },
+  "moroz:rail_signal": {
+    "sound": "metal"
+  },
+  "moroz:station_clock": {
+    "sound": "metal"
+  },
+  "moroz:railway_bell": {
+    "sound": "metal"
+  },
+  "moroz:station_seat": {
+    "sound": "metal"
+  },
+  "moroz:coal_bunker": {
+    "sound": "metal"
+  },
+  "moroz:train_rail": {
+    "sound": "metal"
+  },
+  "moroz:rail_buffer": {
+    "sound": "metal"
+  },
+  "moroz:conductor_cap": {
+    "sound": "metal"
+  },
+  "moroz:tea_counter": {
+    "sound": "wood"
+  },
+  "moroz:cafe_chair": {
+    "sound": "wood"
+  },
+  "moroz:tea_kettle": {
+    "sound": "wood"
+  },
+  "moroz:tea_tower": {
+    "sound": "wood"
+  },
+  "moroz:amber_tea": {
+    "sound": "wood"
+  },
+  "moroz:tea_glass": {
+    "sound": "wood"
+  },
+  "moroz:snack_plate": {
+    "sound": "wood"
+  },
+  "moroz:jam_jar": {
+    "sound": "wood"
+  },
+  "moroz:sugar_cube_jar": {
+    "sound": "wood"
+  },
+  "moroz:table_menu": {
+    "sound": "wood"
+  },
+  "moroz:striped_drum": {
+    "sound": "wood"
+  },
+  "moroz:circus_ball": {
+    "sound": "wood"
+  },
+  "moroz:juggling_clubs": {
+    "sound": "wood"
+  },
+  "moroz:magician_hat": {
+    "sound": "wood"
+  },
+  "moroz:circus_hoop": {
+    "sound": "wood"
+  },
+  "moroz:puppet_stage": {
+    "sound": "wood"
+  },
+  "moroz:circus_banner": {
+    "sound": "wood"
+  },
+  "moroz:ticket_counter": {
+    "sound": "wood"
+  },
+  "moroz:clown_plush": {
+    "sound": "wood"
+  },
+  "moroz:circus_spot": {
+    "sound": "wood"
+  },
+  "moroz:magic_cauldron": {
+    "sound": "wood"
+  },
+  "moroz:broomstick": {
+    "sound": "wood"
+  },
+  "moroz:potion_red": {
+    "sound": "wood"
+  },
+  "moroz:potion_green": {
+    "sound": "wood"
+  },
+  "moroz:potion_blue": {
+    "sound": "wood"
+  },
+  "moroz:riddle_book": {
+    "sound": "wood"
+  },
+  "moroz:raven_perch": {
+    "sound": "wood"
+  },
+  "moroz:mortar_pestle": {
+    "sound": "wood"
+  },
+  "moroz:crystal_orb": {
+    "sound": "wood"
+  },
+  "moroz:spell_shelf": {
+    "sound": "wood"
+  },
+  "moroz:telescope": {
+    "sound": "wood"
+  },
+  "moroz:star_map": {
+    "sound": "wood"
+  },
+  "moroz:planet_model": {
+    "sound": "wood"
+  },
+  "moroz:orrery": {
+    "sound": "wood"
+  },
+  "moroz:moon_lamp": {
+    "sound": "wood"
+  },
+  "moroz:sun_lamp": {
+    "sound": "wood"
+  },
+  "moroz:stardust_vial": {
+    "sound": "wood"
+  },
+  "moroz:meteorite": {
+    "sound": "wood"
+  },
+  "moroz:compass": {
+    "sound": "wood"
+  },
+  "moroz:sundial": {
+    "sound": "wood"
+  },
+  "moroz:ice_throne": {
+    "sound": "glass"
+  },
+  "moroz:ice_chandelier": {
+    "sound": "glass"
+  },
+  "moroz:ice_column": {
+    "sound": "glass"
+  },
+  "moroz:ice_dragon": {
+    "sound": "glass"
+  },
+  "moroz:ice_bear": {
+    "sound": "glass"
+  },
+  "moroz:ice_fish": {
+    "sound": "glass"
+  },
+  "moroz:ice_fox": {
+    "sound": "glass"
+  },
+  "moroz:frozen_crown": {
+    "sound": "glass"
+  },
+  "moroz:treasure_vault": {
+    "sound": "glass"
+  },
+  "moroz:maze_marker": {
+    "sound": "glass"
   }
 }

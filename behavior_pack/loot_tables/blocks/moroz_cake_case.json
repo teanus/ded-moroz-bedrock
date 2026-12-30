@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "moroz:cake_case",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

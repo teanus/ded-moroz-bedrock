@@ -1,0 +1,21 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "moroz:sled",
+      "geometry": {
+        "default": "geometry.moroz_festival_sled"
+      },
+      "textures": {
+        "default": "textures/entity/moroz_festival_sled"
+      },
+      "materials": {
+        "default": "entity_alphatest",
+        "glow": "entity_emissive_alpha"
+      },
+      "render_controllers": [
+        "controller.render.moroz.body"
+      ]
+    }
+  }
+}

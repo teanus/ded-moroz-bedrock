@@ -1,0 +1,157 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.moroz_festival_troika.motion": {
+      "loop": true,
+      "bones": {
+        "horse0_root": {
+          "position": [
+            0,
+            "math.abs((math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 61 + 0))) * 0.88",
+            0
+          ]
+        },
+        "horse0_tail": {
+          "rotation": [
+            "math.sin(q.life_time * 54) * 5",
+            "math.sin(q.life_time * 85) * 9",
+            0
+          ]
+        },
+        "horse0_head": {
+          "rotation": [
+            "(math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 61 + 0)) * 4",
+            "math.sin(q.life_time * 35) * 4",
+            0
+          ]
+        },
+        "horse0_leg0": {
+          "rotation": [
+            "(math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 61 + 0)) * 21",
+            0,
+            0
+          ]
+        },
+        "horse0_leg1": {
+          "rotation": [
+            "(math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 61 + 0)) * -21",
+            0,
+            0
+          ]
+        },
+        "horse0_leg2": {
+          "rotation": [
+            "(math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 61 + 0)) * -21",
+            0,
+            0
+          ]
+        },
+        "horse0_leg3": {
+          "rotation": [
+            "(math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 61 + 0)) * 21",
+            0,
+            0
+          ]
+        },
+        "horse1_root": {
+          "position": [
+            0,
+            "math.abs((math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 61 + 43))) * 0.88",
+            0
+          ]
+        },
+        "horse1_tail": {
+          "rotation": [
+            "math.sin(q.life_time * 54) * 5",
+            "math.sin(q.life_time * 86) * 9",
+            0
+          ]
+        },
+        "horse1_head": {
+          "rotation": [
+            "(math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 61 + 43)) * 4",
+            "math.sin(q.life_time * 36) * 4",
+            0
+          ]
+        },
+        "horse1_leg0": {
+          "rotation": [
+            "(math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 61 + 43)) * 21",
+            0,
+            0
+          ]
+        },
+        "horse1_leg1": {
+          "rotation": [
+            "(math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 61 + 43)) * -21",
+            0,
+            0
+          ]
+        },
+        "horse1_leg2": {
+          "rotation": [
+            "(math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 61 + 43)) * -21",
+            0,
+            0
+          ]
+        },
+        "horse1_leg3": {
+          "rotation": [
+            "(math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 61 + 43)) * 21",
+            0,
+            0
+          ]
+        },
+        "horse2_root": {
+          "position": [
+            0,
+            "math.abs((math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 61 + 86))) * 0.88",
+            0
+          ]
+        },
+        "horse2_tail": {
+          "rotation": [
+            "math.sin(q.life_time * 54) * 5",
+            "math.sin(q.life_time * 87) * 9",
+            0
+          ]
+        },
+        "horse2_head": {
+          "rotation": [
+            "(math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 61 + 86)) * 4",
+            "math.sin(q.life_time * 37) * 4",
+            0
+          ]
+        },
+        "horse2_leg0": {
+          "rotation": [
+            "(math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 61 + 86)) * 21",
+            0,
+            0
+          ]
+        },
+        "horse2_leg1": {
+          "rotation": [
+            "(math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 61 + 86)) * -21",
+            0,
+            0
+          ]
+        },
+        "horse2_leg2": {
+          "rotation": [
+            "(math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 61 + 86)) * -21",
+            0,
+            0
+          ]
+        },
+        "horse2_leg3": {
+          "rotation": [
+            "(math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 61 + 86)) * 21",
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

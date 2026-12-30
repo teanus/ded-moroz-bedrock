@@ -1,0 +1,52 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.moroz_festival_postman.motion": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "position": [
+            0,
+            "math.clamp(q.ground_speed * 0.75, 0, 1) * math.abs(math.sin(q.modified_distance_moved * 95)) * 0.58",
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "math.clamp(q.target_x_rotation, -14.0, 14.0) + math.sin(q.life_time * 41) * 1.7",
+            "math.clamp(q.target_y_rotation, -32.0, 32.0) + math.sin(q.life_time * 32) * 3.7",
+            0
+          ]
+        },
+        "leg_l": {
+          "rotation": [
+            "(math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 95)) * -27",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "(math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 95)) * 18 + math.sin(q.life_time * 55) * 1.8",
+            0,
+            -1.430500674173424
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "(math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 95)) * 27",
+            0,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "(math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 95)) * -18 + math.sin(q.life_time * 55) * 1.8",
+            0,
+            1.430500674173424
+          ]
+        }
+      }
+    }
+  }
+}

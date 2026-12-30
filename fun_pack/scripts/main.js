@@ -1,3 +1,5 @@
+import {activate,handles,discover,guide} from "./guide5.js";
+import {fx} from "./music.js";
 import { world, system, ItemStack } from "@minecraft/server";
 import { ID, calendar, mail } from "./calendar.js";
 import { canSit, sit } from "./seats.js";
@@ -53,6 +55,8 @@ world.afterEvents.playerLeave.subscribe(e => last.delete(e.playerId));
 function interact(p,b,hit,face) {
     const type=b.typeId;
     if (type===ID) return calendar(p,b,hit,face);
+    if (handles(type)) return activate(p,b);
+    if (type==="moroz:samovar") fx(p,"kettle");
     if (canSit(type)) return sit(p,b);
     if (canUse(type)) return useItem(p,b);
     if (canSwitch(type)) return toggleLight(p,b);
@@ -80,10 +84,17 @@ function interact(p,b,hit,face) {
 }
 // Capture the real hit position even if the underlying decorative block has no built-in action.
 world.beforeEvents.playerInteractWithBlock.subscribe(e => {
-    if (e.isFirstEvent===false || e.itemStack) return;
+    if (e.isFirstEvent===false) return;
     const p=e.player,b=e.block,id=b.typeId;
+    if (e.itemStack?.typeId==="moroz:guide") {
+        e.cancel=true;
+        if (ready(p)) system.run(()=>guide(p));
+        return;
+    }
+    if (e.itemStack) return;
+    if (id.startsWith("moroz:")) system.run(()=>{try{discover(p,id)}catch{}});
     if (!(id===ID || id==="moroz:winter_mail" || id==="moroz:gift_ender" ||
-        canUse(id) || canSit(id) || canPlay(id) || canSwitch(id))) return;
+        handles(id) || canUse(id) || canSit(id) || canPlay(id) || canSwitch(id))) return;
     if (p.isSneaking && id!==ID) return;
     e.cancel=true;
     if (!ready(p)) return;
@@ -115,6 +126,6 @@ system.runInterval(()=>{
             }
         }
         if (!p.hasTag("moroz_town")) continue;
-        if (distance(p.location,{x:0,y:64,z:-10})<25) p.onScreenDisplay.setActionBar("§bСнегурочка §r» "+hint(p));
+        if (!p.getDynamicProperty("moroz:book_given") && distance(p.location,{x:0,y:64,z:-10})<25) p.onScreenDisplay.setActionBar("§bСнегурочка §r» "+hint(p));
     }
 },30);

@@ -1,0 +1,43 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.moroz_festival_snowman.motion": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "position": [
+            0,
+            "math.clamp(q.ground_speed * 0.75, 0, 1) * math.abs(math.sin(q.modified_distance_moved * 95)) * 1.8",
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            "(math.clamp(q.ground_speed * 0.75, 0, 1) * math.sin(q.modified_distance_moved * 95)) * 4.0"
+          ]
+        },
+        "snow_head": {
+          "rotation": [
+            "math.sin(q.life_time * 86) * 2.1",
+            "math.sin(q.life_time * 58) * 10.0",
+            "math.sin(q.life_time * 36) * 1.7"
+          ]
+        },
+        "broom": {
+          "rotation": [
+            "math.sin(q.life_time * 67) * 4.0",
+            0,
+            "math.sin(q.life_time * 46) * 6"
+          ]
+        },
+        "scarf_tip": {
+          "rotation": [
+            "math.sin(q.life_time * 116) * 9",
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

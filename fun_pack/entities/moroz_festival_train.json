@@ -1,0 +1,100 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "moroz:train",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "moroz_train"
+        ]
+      },
+      "minecraft:physics": {
+        "has_gravity": false,
+        "has_collision": false
+      },
+      "minecraft:collision_box": {
+        "width": 1.85,
+        "height": 2.68
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "all",
+            "deals_damage": "no"
+          }
+        ]
+      },
+      "minecraft:fire_immune": {},
+      "minecraft:knockback_resistance": {
+        "value": 1.0
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:breathable": {
+        "breathes_air": true,
+        "breathes_water": true,
+        "suffocate_time": -1,
+        "total_supply": 30
+      },
+      "minecraft:health": {
+        "value": 40,
+        "max": 40
+      },
+      "minecraft:transient": {},
+      "minecraft:nameable": {
+        "allow_name_tag_renaming": false,
+        "always_show": false
+      },
+      "minecraft:rideable": {
+        "seat_count": 2,
+        "family_types": [
+          "player"
+        ],
+        "pull_in_entities": false,
+        "rider_can_interact": false,
+        "crouching_skip_interact": true,
+        "seats": [
+          {
+            "position": [
+              -0.34,
+              1.01,
+              -0.96
+            ],
+            "lock_rider_rotation": 160
+          },
+          {
+            "position": [
+              0.34,
+              1.01,
+              -0.96
+            ],
+            "lock_rider_rotation": 160
+          }
+        ],
+        "controlling_seat": 0,
+        "interact_text": "action.interact.moroz_board"
+      }
+    },
+    "component_groups": {
+      "moroz:gone": {
+        "minecraft:instant_despawn": {}
+      }
+    },
+    "events": {
+      "moroz:remove": {
+        "add": {
+          "component_groups": [
+            "moroz:gone"
+          ]
+        }
+      }
+    }
+  }
+}

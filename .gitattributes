@@ -5,3 +5,4 @@
 world/db/** binary
 *.dat binary
 *.jpeg binary
+*.ogg binary

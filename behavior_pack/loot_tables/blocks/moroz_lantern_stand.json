@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "moroz:lantern_stand",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

@@ -366,6 +366,522 @@
     },
     "moroz_sweet_shop": {
       "textures": "textures/blocks/moroz_sweet_shop"
+    },
+    "moroz_retro_tv": {
+      "textures": "textures/blocks/moroz_retro_tv"
+    },
+    "moroz_retro_tv_phase1": {
+      "textures": "textures/blocks/moroz_retro_tv_phase1"
+    },
+    "moroz_retro_tv_phase2": {
+      "textures": "textures/blocks/moroz_retro_tv_phase2"
+    },
+    "moroz_retro_tv_phase3": {
+      "textures": "textures/blocks/moroz_retro_tv_phase3"
+    },
+    "moroz_vinyl_player": {
+      "textures": "textures/blocks/moroz_vinyl_player"
+    },
+    "moroz_vinyl_player_phase1": {
+      "textures": "textures/blocks/moroz_vinyl_player_phase1"
+    },
+    "moroz_vinyl_player_phase2": {
+      "textures": "textures/blocks/moroz_vinyl_player_phase2"
+    },
+    "moroz_vinyl_player_phase3": {
+      "textures": "textures/blocks/moroz_vinyl_player_phase3"
+    },
+    "moroz_russian_oven": {
+      "textures": "textures/blocks/moroz_russian_oven"
+    },
+    "moroz_russian_oven_phase1": {
+      "textures": "textures/blocks/moroz_russian_oven_phase1"
+    },
+    "moroz_russian_oven_phase2": {
+      "textures": "textures/blocks/moroz_russian_oven_phase2"
+    },
+    "moroz_russian_oven_phase3": {
+      "textures": "textures/blocks/moroz_russian_oven_phase3"
+    },
+    "moroz_rocking_chair": {
+      "textures": "textures/blocks/moroz_rocking_chair"
+    },
+    "moroz_rocking_chair_phase1": {
+      "textures": "textures/blocks/moroz_rocking_chair_phase1"
+    },
+    "moroz_rocking_chair_phase2": {
+      "textures": "textures/blocks/moroz_rocking_chair_phase2"
+    },
+    "moroz_rocking_chair_phase3": {
+      "textures": "textures/blocks/moroz_rocking_chair_phase3"
+    },
+    "moroz_aquarium": {
+      "textures": "textures/blocks/moroz_aquarium"
+    },
+    "moroz_aquarium_phase1": {
+      "textures": "textures/blocks/moroz_aquarium_phase1"
+    },
+    "moroz_aquarium_phase2": {
+      "textures": "textures/blocks/moroz_aquarium_phase2"
+    },
+    "moroz_aquarium_phase3": {
+      "textures": "textures/blocks/moroz_aquarium_phase3"
+    },
+    "moroz_fairy_books": {
+      "textures": "textures/blocks/moroz_fairy_books"
+    },
+    "moroz_telephone": {
+      "textures": "textures/blocks/moroz_telephone"
+    },
+    "moroz_desk_calendar": {
+      "textures": "textures/blocks/moroz_desk_calendar"
+    },
+    "moroz_music_box": {
+      "textures": "textures/blocks/moroz_music_box"
+    },
+    "moroz_music_box_phase1": {
+      "textures": "textures/blocks/moroz_music_box_phase1"
+    },
+    "moroz_music_box_phase2": {
+      "textures": "textures/blocks/moroz_music_box_phase2"
+    },
+    "moroz_music_box_phase3": {
+      "textures": "textures/blocks/moroz_music_box_phase3"
+    },
+    "moroz_chess": {
+      "textures": "textures/blocks/moroz_chess"
+    },
+    "moroz_street_arch": {
+      "textures": "textures/blocks/moroz_street_arch"
+    },
+    "moroz_fairy_lights": {
+      "textures": "textures/blocks/moroz_fairy_lights"
+    },
+    "moroz_fairy_lights_phase1": {
+      "textures": "textures/blocks/moroz_fairy_lights_phase1"
+    },
+    "moroz_fairy_lights_phase2": {
+      "textures": "textures/blocks/moroz_fairy_lights_phase2"
+    },
+    "moroz_fairy_lights_phase3": {
+      "textures": "textures/blocks/moroz_fairy_lights_phase3"
+    },
+    "moroz_icicles": {
+      "textures": "textures/blocks/moroz_icicles"
+    },
+    "moroz_icicles_phase1": {
+      "textures": "textures/blocks/moroz_icicles_phase1"
+    },
+    "moroz_icicles_phase2": {
+      "textures": "textures/blocks/moroz_icicles_phase2"
+    },
+    "moroz_icicles_phase3": {
+      "textures": "textures/blocks/moroz_icicles_phase3"
+    },
+    "moroz_snow_angel": {
+      "textures": "textures/blocks/moroz_snow_angel"
+    },
+    "moroz_winter_feeder": {
+      "textures": "textures/blocks/moroz_winter_feeder"
+    },
+    "moroz_winter_feeder_phase1": {
+      "textures": "textures/blocks/moroz_winter_feeder_phase1"
+    },
+    "moroz_winter_feeder_phase2": {
+      "textures": "textures/blocks/moroz_winter_feeder_phase2"
+    },
+    "moroz_winter_feeder_phase3": {
+      "textures": "textures/blocks/moroz_winter_feeder_phase3"
+    },
+    "moroz_snow_lamp": {
+      "textures": "textures/blocks/moroz_snow_lamp"
+    },
+    "moroz_snow_lamp_phase1": {
+      "textures": "textures/blocks/moroz_snow_lamp_phase1"
+    },
+    "moroz_snow_lamp_phase2": {
+      "textures": "textures/blocks/moroz_snow_lamp_phase2"
+    },
+    "moroz_snow_lamp_phase3": {
+      "textures": "textures/blocks/moroz_snow_lamp_phase3"
+    },
+    "moroz_parcel_box": {
+      "textures": "textures/blocks/moroz_parcel_box"
+    },
+    "moroz_parcel_box_phase1": {
+      "textures": "textures/blocks/moroz_parcel_box_phase1"
+    },
+    "moroz_parcel_box_phase2": {
+      "textures": "textures/blocks/moroz_parcel_box_phase2"
+    },
+    "moroz_parcel_box_phase3": {
+      "textures": "textures/blocks/moroz_parcel_box_phase3"
+    },
+    "moroz_snow_gate": {
+      "textures": "textures/blocks/moroz_snow_gate"
+    },
+    "moroz_yard_clock": {
+      "textures": "textures/blocks/moroz_yard_clock"
+    },
+    "moroz_bird_table": {
+      "textures": "textures/blocks/moroz_bird_table"
+    },
+    "moroz_toy_train": {
+      "textures": "textures/blocks/moroz_toy_train"
+    },
+    "moroz_toy_train_phase1": {
+      "textures": "textures/blocks/moroz_toy_train_phase1"
+    },
+    "moroz_toy_train_phase2": {
+      "textures": "textures/blocks/moroz_toy_train_phase2"
+    },
+    "moroz_toy_train_phase3": {
+      "textures": "textures/blocks/moroz_toy_train_phase3"
+    },
+    "moroz_plush_bear": {
+      "textures": "textures/blocks/moroz_plush_bear"
+    },
+    "moroz_bauble_box": {
+      "textures": "textures/blocks/moroz_bauble_box"
+    },
+    "moroz_bauble_box_phase1": {
+      "textures": "textures/blocks/moroz_bauble_box_phase1"
+    },
+    "moroz_bauble_box_phase2": {
+      "textures": "textures/blocks/moroz_bauble_box_phase2"
+    },
+    "moroz_bauble_box_phase3": {
+      "textures": "textures/blocks/moroz_bauble_box_phase3"
+    },
+    "moroz_toy_drum": {
+      "textures": "textures/blocks/moroz_toy_drum"
+    },
+    "moroz_tin_soldier": {
+      "textures": "textures/blocks/moroz_tin_soldier"
+    },
+    "moroz_doll_bunny": {
+      "textures": "textures/blocks/moroz_doll_bunny"
+    },
+    "moroz_building_cubes": {
+      "textures": "textures/blocks/moroz_building_cubes"
+    },
+    "moroz_nesting_tower": {
+      "textures": "textures/blocks/moroz_nesting_tower"
+    },
+    "moroz_toy_robot": {
+      "textures": "textures/blocks/moroz_toy_robot"
+    },
+    "moroz_puzzle_cube": {
+      "textures": "textures/blocks/moroz_puzzle_cube"
+    },
+    "moroz_festival_board": {
+      "textures": "textures/blocks/moroz_festival_board"
+    },
+    "moroz_gift_exchange": {
+      "textures": "textures/blocks/moroz_gift_exchange"
+    },
+    "moroz_race_start": {
+      "textures": "textures/blocks/moroz_race_start"
+    },
+    "moroz_snow_fort": {
+      "textures": "textures/blocks/moroz_snow_fort"
+    },
+    "moroz_tree_stand": {
+      "textures": "textures/blocks/moroz_tree_stand"
+    },
+    "moroz_market_sign": {
+      "textures": "textures/blocks/moroz_market_sign"
+    },
+    "moroz_firework_rack": {
+      "textures": "textures/blocks/moroz_firework_rack"
+    },
+    "moroz_lantern_stand": {
+      "textures": "textures/blocks/moroz_lantern_stand"
+    },
+    "moroz_prize_cup": {
+      "textures": "textures/blocks/moroz_prize_cup"
+    },
+    "moroz_festival_ticket": {
+      "textures": "textures/blocks/moroz_festival_ticket"
+    },
+    "moroz_bath_stove": {
+      "textures": "textures/blocks/moroz_bath_stove"
+    },
+    "moroz_bath_stove_phase1": {
+      "textures": "textures/blocks/moroz_bath_stove_phase1"
+    },
+    "moroz_bath_stove_phase2": {
+      "textures": "textures/blocks/moroz_bath_stove_phase2"
+    },
+    "moroz_bath_stove_phase3": {
+      "textures": "textures/blocks/moroz_bath_stove_phase3"
+    },
+    "moroz_steam_tub": {
+      "textures": "textures/blocks/moroz_steam_tub"
+    },
+    "moroz_bath_broom": {
+      "textures": "textures/blocks/moroz_bath_broom"
+    },
+    "moroz_towel_rack": {
+      "textures": "textures/blocks/moroz_towel_rack"
+    },
+    "moroz_wash_basin": {
+      "textures": "textures/blocks/moroz_wash_basin"
+    },
+    "moroz_bath_bench": {
+      "textures": "textures/blocks/moroz_bath_bench"
+    },
+    "moroz_steam_bucket": {
+      "textures": "textures/blocks/moroz_steam_bucket"
+    },
+    "moroz_birch_shelf": {
+      "textures": "textures/blocks/moroz_birch_shelf"
+    },
+    "moroz_felt_hat": {
+      "textures": "textures/blocks/moroz_felt_hat"
+    },
+    "moroz_bath_screen": {
+      "textures": "textures/blocks/moroz_bath_screen"
+    },
+    "moroz_ginger_press": {
+      "textures": "textures/blocks/moroz_ginger_press"
+    },
+    "moroz_flour_sack": {
+      "textures": "textures/blocks/moroz_flour_sack"
+    },
+    "moroz_mixing_bowl": {
+      "textures": "textures/blocks/moroz_mixing_bowl"
+    },
+    "moroz_rolling_pin": {
+      "textures": "textures/blocks/moroz_rolling_pin"
+    },
+    "moroz_dough_tray": {
+      "textures": "textures/blocks/moroz_dough_tray"
+    },
+    "moroz_candy_jar": {
+      "textures": "textures/blocks/moroz_candy_jar"
+    },
+    "moroz_icing_pot": {
+      "textures": "textures/blocks/moroz_icing_pot"
+    },
+    "moroz_packing_desk": {
+      "textures": "textures/blocks/moroz_packing_desk"
+    },
+    "moroz_cake_case": {
+      "textures": "textures/blocks/moroz_cake_case"
+    },
+    "moroz_bread_rack": {
+      "textures": "textures/blocks/moroz_bread_rack"
+    },
+    "moroz_letter_desk": {
+      "textures": "textures/blocks/moroz_letter_desk"
+    },
+    "moroz_quill_ink": {
+      "textures": "textures/blocks/moroz_quill_ink"
+    },
+    "moroz_wax_seal": {
+      "textures": "textures/blocks/moroz_wax_seal"
+    },
+    "moroz_letter_stack": {
+      "textures": "textures/blocks/moroz_letter_stack"
+    },
+    "moroz_parcel_scale": {
+      "textures": "textures/blocks/moroz_parcel_scale"
+    },
+    "moroz_parcel_pile": {
+      "textures": "textures/blocks/moroz_parcel_pile"
+    },
+    "moroz_postcard_rack": {
+      "textures": "textures/blocks/moroz_postcard_rack"
+    },
+    "moroz_sorting_shelf": {
+      "textures": "textures/blocks/moroz_sorting_shelf"
+    },
+    "moroz_post_horn": {
+      "textures": "textures/blocks/moroz_post_horn"
+    },
+    "moroz_mailbag": {
+      "textures": "textures/blocks/moroz_mailbag"
+    },
+    "moroz_train_stop": {
+      "textures": "textures/blocks/moroz_train_stop"
+    },
+    "moroz_luggage_stack": {
+      "textures": "textures/blocks/moroz_luggage_stack"
+    },
+    "moroz_rail_signal": {
+      "textures": "textures/blocks/moroz_rail_signal"
+    },
+    "moroz_station_clock": {
+      "textures": "textures/blocks/moroz_station_clock"
+    },
+    "moroz_railway_bell": {
+      "textures": "textures/blocks/moroz_railway_bell"
+    },
+    "moroz_station_seat": {
+      "textures": "textures/blocks/moroz_station_seat"
+    },
+    "moroz_coal_bunker": {
+      "textures": "textures/blocks/moroz_coal_bunker"
+    },
+    "moroz_train_rail": {
+      "textures": "textures/blocks/moroz_train_rail"
+    },
+    "moroz_rail_buffer": {
+      "textures": "textures/blocks/moroz_rail_buffer"
+    },
+    "moroz_conductor_cap": {
+      "textures": "textures/blocks/moroz_conductor_cap"
+    },
+    "moroz_tea_counter": {
+      "textures": "textures/blocks/moroz_tea_counter"
+    },
+    "moroz_cafe_chair": {
+      "textures": "textures/blocks/moroz_cafe_chair"
+    },
+    "moroz_tea_kettle": {
+      "textures": "textures/blocks/moroz_tea_kettle"
+    },
+    "moroz_tea_tower": {
+      "textures": "textures/blocks/moroz_tea_tower"
+    },
+    "moroz_amber_tea": {
+      "textures": "textures/blocks/moroz_amber_tea"
+    },
+    "moroz_tea_glass": {
+      "textures": "textures/blocks/moroz_tea_glass"
+    },
+    "moroz_snack_plate": {
+      "textures": "textures/blocks/moroz_snack_plate"
+    },
+    "moroz_jam_jar": {
+      "textures": "textures/blocks/moroz_jam_jar"
+    },
+    "moroz_sugar_cube_jar": {
+      "textures": "textures/blocks/moroz_sugar_cube_jar"
+    },
+    "moroz_table_menu": {
+      "textures": "textures/blocks/moroz_table_menu"
+    },
+    "moroz_striped_drum": {
+      "textures": "textures/blocks/moroz_striped_drum"
+    },
+    "moroz_circus_ball": {
+      "textures": "textures/blocks/moroz_circus_ball"
+    },
+    "moroz_juggling_clubs": {
+      "textures": "textures/blocks/moroz_juggling_clubs"
+    },
+    "moroz_magician_hat": {
+      "textures": "textures/blocks/moroz_magician_hat"
+    },
+    "moroz_circus_hoop": {
+      "textures": "textures/blocks/moroz_circus_hoop"
+    },
+    "moroz_puppet_stage": {
+      "textures": "textures/blocks/moroz_puppet_stage"
+    },
+    "moroz_circus_banner": {
+      "textures": "textures/blocks/moroz_circus_banner"
+    },
+    "moroz_ticket_counter": {
+      "textures": "textures/blocks/moroz_ticket_counter"
+    },
+    "moroz_clown_plush": {
+      "textures": "textures/blocks/moroz_clown_plush"
+    },
+    "moroz_circus_spot": {
+      "textures": "textures/blocks/moroz_circus_spot"
+    },
+    "moroz_magic_cauldron": {
+      "textures": "textures/blocks/moroz_magic_cauldron"
+    },
+    "moroz_broomstick": {
+      "textures": "textures/blocks/moroz_broomstick"
+    },
+    "moroz_potion_red": {
+      "textures": "textures/blocks/moroz_potion_red"
+    },
+    "moroz_potion_green": {
+      "textures": "textures/blocks/moroz_potion_green"
+    },
+    "moroz_potion_blue": {
+      "textures": "textures/blocks/moroz_potion_blue"
+    },
+    "moroz_riddle_book": {
+      "textures": "textures/blocks/moroz_riddle_book"
+    },
+    "moroz_raven_perch": {
+      "textures": "textures/blocks/moroz_raven_perch"
+    },
+    "moroz_mortar_pestle": {
+      "textures": "textures/blocks/moroz_mortar_pestle"
+    },
+    "moroz_crystal_orb": {
+      "textures": "textures/blocks/moroz_crystal_orb"
+    },
+    "moroz_spell_shelf": {
+      "textures": "textures/blocks/moroz_spell_shelf"
+    },
+    "moroz_telescope": {
+      "textures": "textures/blocks/moroz_telescope"
+    },
+    "moroz_star_map": {
+      "textures": "textures/blocks/moroz_star_map"
+    },
+    "moroz_planet_model": {
+      "textures": "textures/blocks/moroz_planet_model"
+    },
+    "moroz_orrery": {
+      "textures": "textures/blocks/moroz_orrery"
+    },
+    "moroz_moon_lamp": {
+      "textures": "textures/blocks/moroz_moon_lamp"
+    },
+    "moroz_sun_lamp": {
+      "textures": "textures/blocks/moroz_sun_lamp"
+    },
+    "moroz_stardust_vial": {
+      "textures": "textures/blocks/moroz_stardust_vial"
+    },
+    "moroz_meteorite": {
+      "textures": "textures/blocks/moroz_meteorite"
+    },
+    "moroz_compass": {
+      "textures": "textures/blocks/moroz_compass"
+    },
+    "moroz_sundial": {
+      "textures": "textures/blocks/moroz_sundial"
+    },
+    "moroz_ice_throne": {
+      "textures": "textures/blocks/moroz_ice_throne"
+    },
+    "moroz_ice_chandelier": {
+      "textures": "textures/blocks/moroz_ice_chandelier"
+    },
+    "moroz_ice_column": {
+      "textures": "textures/blocks/moroz_ice_column"
+    },
+    "moroz_ice_dragon": {
+      "textures": "textures/blocks/moroz_ice_dragon"
+    },
+    "moroz_ice_bear": {
+      "textures": "textures/blocks/moroz_ice_bear"
+    },
+    "moroz_ice_fish": {
+      "textures": "textures/blocks/moroz_ice_fish"
+    },
+    "moroz_ice_fox": {
+      "textures": "textures/blocks/moroz_ice_fox"
+    },
+    "moroz_frozen_crown": {
+      "textures": "textures/blocks/moroz_frozen_crown"
+    },
+    "moroz_treasure_vault": {
+      "textures": "textures/blocks/moroz_treasure_vault"
+    },
+    "moroz_maze_marker": {
+      "textures": "textures/blocks/moroz_maze_marker"
     }
   }
 }
