@@ -1,0 +1,655 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "moroz:advent_calendar",
+      "menu_category": {
+        "category": "items"
+      },
+      "traits": {
+        "minecraft:placement_direction": {
+          "enabled_states": [
+            "minecraft:cardinal_direction"
+          ],
+          "y_rotation_offset": 180
+        }
+      },
+      "states": {
+        "moroz:page": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "moroz:index": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "moroz:frame": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    "components": {
+      "minecraft:geometry": {
+        "identifier": "geometry.moroz_advent_calendar",
+        "bone_visibility": {
+          "door_01": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 1",
+          "door_02": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 2",
+          "door_03": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 3",
+          "door_04": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 4",
+          "door_05": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 5",
+          "door_06": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 6",
+          "door_07": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 7",
+          "door_08": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 8",
+          "door_09": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 9",
+          "door_10": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 10",
+          "door_11": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 11",
+          "door_12": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 12",
+          "door_13": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 13",
+          "door_14": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 14",
+          "door_15": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 15",
+          "door_16": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 16",
+          "door_17": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 17",
+          "door_18": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 18",
+          "door_19": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 19",
+          "door_20": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 20",
+          "door_21": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 21",
+          "door_22": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 22",
+          "door_23": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 23",
+          "door_24": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 24",
+          "door_25": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 25",
+          "door_26": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 26",
+          "door_27": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 27",
+          "door_28": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 28",
+          "door_29": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 29",
+          "door_30": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 30",
+          "door_31": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 31"
+        }
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "moroz_advent_calendar",
+          "render_method": "opaque",
+          "ambient_occlusion": true,
+          "face_dimming": true
+        }
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -8,
+          0,
+          -3
+        ],
+        "size": [
+          16,
+          16,
+          7
+        ]
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -8,
+          0,
+          -3
+        ],
+        "size": [
+          16,
+          16,
+          6
+        ]
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.3
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1.0
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:light_emission": 5,
+      "minecraft:loot": "loot_tables/blocks/moroz_advent_calendar.json"
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'north'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'west'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'south'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              180,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'east'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              -90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('moroz:frame') == 1",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.moroz_advent_calendar_f1",
+            "bone_visibility": {
+              "door_01": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 0",
+              "hinge_01": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 0",
+              "door_02": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 1",
+              "hinge_02": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 1",
+              "door_03": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 2",
+              "hinge_03": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 2",
+              "door_04": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 3",
+              "hinge_04": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 3",
+              "door_05": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 4",
+              "hinge_05": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 4",
+              "door_06": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 5",
+              "hinge_06": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 5",
+              "door_07": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 6",
+              "hinge_07": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 6",
+              "door_08": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 7",
+              "hinge_08": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 7",
+              "door_09": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 8",
+              "hinge_09": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 8",
+              "door_10": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 9",
+              "hinge_10": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 9",
+              "door_11": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 10",
+              "hinge_11": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 10",
+              "door_12": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 11",
+              "hinge_12": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 11",
+              "door_13": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 12",
+              "hinge_13": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 12",
+              "door_14": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 13",
+              "hinge_14": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 13",
+              "door_15": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 14",
+              "hinge_15": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 14",
+              "door_16": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 15",
+              "hinge_16": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 15",
+              "door_17": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 16",
+              "hinge_17": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 16",
+              "door_18": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 17",
+              "hinge_18": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 17",
+              "door_19": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 18",
+              "hinge_19": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 18",
+              "door_20": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 19",
+              "hinge_20": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 19",
+              "door_21": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 20",
+              "hinge_21": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 20",
+              "door_22": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 21",
+              "hinge_22": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 21",
+              "door_23": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 22",
+              "hinge_23": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 22",
+              "door_24": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 23",
+              "hinge_24": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 23",
+              "door_25": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 24",
+              "hinge_25": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 24",
+              "door_26": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 25",
+              "hinge_26": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 25",
+              "door_27": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 26",
+              "hinge_27": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 26",
+              "door_28": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 27",
+              "hinge_28": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 27",
+              "door_29": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 28",
+              "hinge_29": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 28",
+              "door_30": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 29",
+              "hinge_30": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 29",
+              "door_31": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 30",
+              "hinge_31": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 30"
+            }
+          },
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "moroz_advent_calendar",
+              "render_method": "opaque",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('moroz:frame') == 2",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.moroz_advent_calendar_f2",
+            "bone_visibility": {
+              "door_01": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 0",
+              "hinge_01": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 0",
+              "door_02": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 1",
+              "hinge_02": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 1",
+              "door_03": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 2",
+              "hinge_03": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 2",
+              "door_04": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 3",
+              "hinge_04": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 3",
+              "door_05": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 4",
+              "hinge_05": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 4",
+              "door_06": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 5",
+              "hinge_06": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 5",
+              "door_07": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 6",
+              "hinge_07": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 6",
+              "door_08": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 7",
+              "hinge_08": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 7",
+              "door_09": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 8",
+              "hinge_09": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 8",
+              "door_10": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 9",
+              "hinge_10": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 9",
+              "door_11": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 10",
+              "hinge_11": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 10",
+              "door_12": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 11",
+              "hinge_12": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 11",
+              "door_13": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 12",
+              "hinge_13": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 12",
+              "door_14": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 13",
+              "hinge_14": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 13",
+              "door_15": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 14",
+              "hinge_15": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 14",
+              "door_16": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 15",
+              "hinge_16": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 15",
+              "door_17": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 16",
+              "hinge_17": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 16",
+              "door_18": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 17",
+              "hinge_18": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 17",
+              "door_19": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 18",
+              "hinge_19": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 18",
+              "door_20": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 19",
+              "hinge_20": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 19",
+              "door_21": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 20",
+              "hinge_21": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 20",
+              "door_22": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 21",
+              "hinge_22": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 21",
+              "door_23": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 22",
+              "hinge_23": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 22",
+              "door_24": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 23",
+              "hinge_24": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 23",
+              "door_25": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 24",
+              "hinge_25": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 24",
+              "door_26": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 25",
+              "hinge_26": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 25",
+              "door_27": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 26",
+              "hinge_27": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 26",
+              "door_28": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 27",
+              "hinge_28": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 27",
+              "door_29": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 28",
+              "hinge_29": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 28",
+              "door_30": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 29",
+              "hinge_30": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 29",
+              "door_31": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 30",
+              "hinge_31": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 30"
+            }
+          },
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "moroz_advent_calendar",
+              "render_method": "opaque",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('moroz:frame') == 3",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.moroz_advent_calendar_f3",
+            "bone_visibility": {
+              "door_01": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 0",
+              "hinge_01": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 0",
+              "door_02": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 1",
+              "hinge_02": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 1",
+              "door_03": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 2",
+              "hinge_03": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 2",
+              "door_04": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 3",
+              "hinge_04": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 3",
+              "door_05": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 4",
+              "hinge_05": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 4",
+              "door_06": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 5",
+              "hinge_06": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 5",
+              "door_07": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 6",
+              "hinge_07": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 6",
+              "door_08": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 7",
+              "hinge_08": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 7",
+              "door_09": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 8",
+              "hinge_09": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 8",
+              "door_10": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 9",
+              "hinge_10": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 9",
+              "door_11": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 10",
+              "hinge_11": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 10",
+              "door_12": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 11",
+              "hinge_12": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 11",
+              "door_13": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 12",
+              "hinge_13": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 12",
+              "door_14": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 13",
+              "hinge_14": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 13",
+              "door_15": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 14",
+              "hinge_15": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 14",
+              "door_16": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 15",
+              "hinge_16": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 15",
+              "door_17": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 16",
+              "hinge_17": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 16",
+              "door_18": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 17",
+              "hinge_18": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 17",
+              "door_19": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 18",
+              "hinge_19": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 18",
+              "door_20": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 19",
+              "hinge_20": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 19",
+              "door_21": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 20",
+              "hinge_21": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 20",
+              "door_22": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 21",
+              "hinge_22": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 21",
+              "door_23": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 22",
+              "hinge_23": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 22",
+              "door_24": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 23",
+              "hinge_24": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 23",
+              "door_25": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 24",
+              "hinge_25": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 24",
+              "door_26": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 25",
+              "hinge_26": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 25",
+              "door_27": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 26",
+              "hinge_27": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 26",
+              "door_28": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 27",
+              "hinge_28": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 27",
+              "door_29": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 28",
+              "hinge_29": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 28",
+              "door_30": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 29",
+              "hinge_30": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 29",
+              "door_31": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 30",
+              "hinge_31": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 30"
+            }
+          },
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "moroz_advent_calendar",
+              "render_method": "opaque",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('moroz:frame') == 4",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.moroz_advent_calendar_f4",
+            "bone_visibility": {
+              "door_01": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 0",
+              "hinge_01": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 0",
+              "door_02": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 1",
+              "hinge_02": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 1",
+              "door_03": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 2",
+              "hinge_03": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 2",
+              "door_04": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 3",
+              "hinge_04": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 3",
+              "door_05": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 4",
+              "hinge_05": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 4",
+              "door_06": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 5",
+              "hinge_06": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 5",
+              "door_07": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 6",
+              "hinge_07": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 6",
+              "door_08": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 7",
+              "hinge_08": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 7",
+              "door_09": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 8",
+              "hinge_09": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 8",
+              "door_10": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 9",
+              "hinge_10": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 9",
+              "door_11": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 10",
+              "hinge_11": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 10",
+              "door_12": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 11",
+              "hinge_12": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 11",
+              "door_13": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 12",
+              "hinge_13": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 12",
+              "door_14": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 13",
+              "hinge_14": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 13",
+              "door_15": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 14",
+              "hinge_15": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 14",
+              "door_16": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 15",
+              "hinge_16": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 15",
+              "door_17": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 16",
+              "hinge_17": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 16",
+              "door_18": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 17",
+              "hinge_18": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 17",
+              "door_19": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 18",
+              "hinge_19": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 18",
+              "door_20": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 19",
+              "hinge_20": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 19",
+              "door_21": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 20",
+              "hinge_21": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 20",
+              "door_22": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 21",
+              "hinge_22": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 21",
+              "door_23": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 22",
+              "hinge_23": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 22",
+              "door_24": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 23",
+              "hinge_24": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 23",
+              "door_25": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 24",
+              "hinge_25": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 24",
+              "door_26": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 25",
+              "hinge_26": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 25",
+              "door_27": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 26",
+              "hinge_27": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 26",
+              "door_28": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 27",
+              "hinge_28": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 27",
+              "door_29": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 28",
+              "hinge_29": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 28",
+              "door_30": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 29",
+              "hinge_30": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 29",
+              "door_31": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 30",
+              "hinge_31": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 30"
+            }
+          },
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "moroz_advent_calendar",
+              "render_method": "opaque",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('moroz:frame') == 5",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.moroz_advent_calendar_f5",
+            "bone_visibility": {
+              "door_01": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 0",
+              "hinge_01": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 0",
+              "door_02": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 1",
+              "hinge_02": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 1",
+              "door_03": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 2",
+              "hinge_03": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 2",
+              "door_04": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 3",
+              "hinge_04": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 3",
+              "door_05": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 4",
+              "hinge_05": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 4",
+              "door_06": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 5",
+              "hinge_06": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 5",
+              "door_07": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 6",
+              "hinge_07": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 6",
+              "door_08": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 7",
+              "hinge_08": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 7",
+              "door_09": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 8",
+              "hinge_09": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 8",
+              "door_10": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 9",
+              "hinge_10": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 9",
+              "door_11": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 10",
+              "hinge_11": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 10",
+              "door_12": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 11",
+              "hinge_12": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 11",
+              "door_13": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 12",
+              "hinge_13": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 12",
+              "door_14": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 13",
+              "hinge_14": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 13",
+              "door_15": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 14",
+              "hinge_15": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 14",
+              "door_16": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 15",
+              "hinge_16": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 15",
+              "door_17": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 16",
+              "hinge_17": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 16",
+              "door_18": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 17",
+              "hinge_18": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 17",
+              "door_19": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 18",
+              "hinge_19": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 18",
+              "door_20": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 19",
+              "hinge_20": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 19",
+              "door_21": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 20",
+              "hinge_21": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 20",
+              "door_22": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 21",
+              "hinge_22": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 21",
+              "door_23": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 22",
+              "hinge_23": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 22",
+              "door_24": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 23",
+              "hinge_24": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 23",
+              "door_25": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 24",
+              "hinge_25": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 24",
+              "door_26": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 25",
+              "hinge_26": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 25",
+              "door_27": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 26",
+              "hinge_27": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 26",
+              "door_28": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 27",
+              "hinge_28": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 27",
+              "door_29": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 28",
+              "hinge_29": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 28",
+              "door_30": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 29",
+              "hinge_30": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 29",
+              "door_31": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 30",
+              "hinge_31": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 30"
+            }
+          },
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "moroz_advent_calendar",
+              "render_method": "opaque",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('moroz:frame') == 6",
+        "components": {
+          "minecraft:geometry": {
+            "identifier": "geometry.moroz_advent_calendar_f6",
+            "bone_visibility": {
+              "door_01": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 0",
+              "hinge_01": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 0",
+              "door_02": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 1",
+              "hinge_02": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 1",
+              "door_03": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 2",
+              "hinge_03": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 2",
+              "door_04": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 3",
+              "hinge_04": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 3",
+              "door_05": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 4",
+              "hinge_05": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 4",
+              "door_06": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 5",
+              "hinge_06": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 5",
+              "door_07": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 6",
+              "hinge_07": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 6",
+              "door_08": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 7",
+              "hinge_08": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 7",
+              "door_09": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 8",
+              "hinge_09": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 8",
+              "door_10": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 9",
+              "hinge_10": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 9",
+              "door_11": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 10",
+              "hinge_11": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 10",
+              "door_12": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 11",
+              "hinge_12": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 11",
+              "door_13": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 12",
+              "hinge_13": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 12",
+              "door_14": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 13",
+              "hinge_14": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 13",
+              "door_15": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 14",
+              "hinge_15": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 14",
+              "door_16": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 15",
+              "hinge_16": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 15",
+              "door_17": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 16",
+              "hinge_17": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 16",
+              "door_18": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 17",
+              "hinge_18": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 17",
+              "door_19": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 18",
+              "hinge_19": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 18",
+              "door_20": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 19",
+              "hinge_20": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 19",
+              "door_21": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 20",
+              "hinge_21": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 20",
+              "door_22": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 21",
+              "hinge_22": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 21",
+              "door_23": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 22",
+              "hinge_23": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 22",
+              "door_24": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 23",
+              "hinge_24": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 23",
+              "door_25": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 24",
+              "hinge_25": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 24",
+              "door_26": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 25",
+              "hinge_26": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 25",
+              "door_27": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 26",
+              "hinge_27": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 26",
+              "door_28": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 27",
+              "hinge_28": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 27",
+              "door_29": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 28",
+              "hinge_29": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 28",
+              "door_30": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 29",
+              "hinge_30": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 29",
+              "door_31": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) < 30",
+              "hinge_31": "(q.block_state('moroz:page') * 8 + q.block_state('moroz:index')) == 30"
+            }
+          },
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "moroz_advent_calendar",
+              "render_method": "opaque",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            }
+          }
+        }
+      }
+    ]
+  }
+}

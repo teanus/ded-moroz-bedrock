@@ -194,3 +194,27 @@ setblock ~9 ~0 ~-37 moroz:izba keep
 setblock ~9 ~1 ~-37 moroz:izba keep
 setblock ~9 ~2 ~-37 moroz:izba keep
 setblock ~9 ~1 ~-36 moroz:gift_bow ["minecraft:block_face"="south"] keep
+setblock ~-5 ~0 ~-40 moroz:izba keep
+setblock ~-5 ~1 ~-40 moroz:advent_calendar ["minecraft:cardinal_direction"="south"] keep
+setblock ~-3 ~0 ~-40 moroz:izba keep
+setblock ~-3 ~1 ~-40 moroz:tula_tray ["minecraft:cardinal_direction"="south"] keep
+setblock ~-1 ~0 ~-40 moroz:izba keep
+setblock ~-1 ~1 ~-40 moroz:fortune_box ["minecraft:cardinal_direction"="south"] keep
+setblock ~1 ~0 ~-40 moroz:izba keep
+setblock ~1 ~1 ~-40 moroz:confetti ["minecraft:cardinal_direction"="south"] keep
+setblock ~3 ~0 ~-40 moroz:izba keep
+setblock ~3 ~1 ~-40 moroz:snow_dome ["minecraft:cardinal_direction"="south"] keep
+setblock ~5 ~0 ~-40 moroz:izba keep
+setblock ~5 ~1 ~-40 moroz:honey_pot ["minecraft:cardinal_direction"="south"] keep
+setblock ~-5 ~0 ~-43 moroz:izba keep
+setblock ~-5 ~1 ~-43 moroz:terembox ["minecraft:cardinal_direction"="south"] keep
+setblock ~-3 ~0 ~-43 moroz:izba keep
+setblock ~-3 ~1 ~-43 moroz:clock_tower ["minecraft:cardinal_direction"="south"] keep
+setblock ~-1 ~0 ~-43 moroz:izba keep
+setblock ~-1 ~1 ~-43 moroz:forest_hut ["minecraft:cardinal_direction"="south"] keep
+setblock ~1 ~0 ~-43 moroz:izba keep
+setblock ~1 ~1 ~-43 moroz:winter_post ["minecraft:cardinal_direction"="south"] keep
+setblock ~3 ~0 ~-43 moroz:izba keep
+setblock ~3 ~1 ~-43 moroz:windmill ["minecraft:cardinal_direction"="south"] keep
+setblock ~5 ~0 ~-43 moroz:izba keep
+setblock ~5 ~1 ~-43 moroz:sweet_shop ["minecraft:cardinal_direction"="south"] keep

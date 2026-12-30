@@ -327,6 +327,45 @@
     },
     "moroz_frost_bricks": {
       "textures": "textures/blocks/moroz_frost_bricks"
+    },
+    "moroz_unlit": {
+      "textures": "textures/blocks/moroz_unlit"
+    },
+    "moroz_advent_calendar": {
+      "textures": "textures/blocks/moroz_advent_calendar"
+    },
+    "moroz_tula_tray": {
+      "textures": "textures/blocks/moroz_tula_tray"
+    },
+    "moroz_fortune_box": {
+      "textures": "textures/blocks/moroz_fortune_box"
+    },
+    "moroz_confetti": {
+      "textures": "textures/blocks/moroz_confetti"
+    },
+    "moroz_snow_dome": {
+      "textures": "textures/blocks/moroz_snow_dome"
+    },
+    "moroz_honey_pot": {
+      "textures": "textures/blocks/moroz_honey_pot"
+    },
+    "moroz_terembox": {
+      "textures": "textures/blocks/moroz_terembox"
+    },
+    "moroz_clock_tower": {
+      "textures": "textures/blocks/moroz_clock_tower"
+    },
+    "moroz_forest_hut": {
+      "textures": "textures/blocks/moroz_forest_hut"
+    },
+    "moroz_winter_post": {
+      "textures": "textures/blocks/moroz_winter_post"
+    },
+    "moroz_windmill": {
+      "textures": "textures/blocks/moroz_windmill"
+    },
+    "moroz_sweet_shop": {
+      "textures": "textures/blocks/moroz_sweet_shop"
     }
   }
 }

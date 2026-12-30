@@ -1,0 +1,12 @@
+{
+  "resource_pack_name": "moroz_tea",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "moroz_tea": {
+      "textures": "textures/items/moroz_tea"
+    },
+    "moroz_tula_pryanik": {
+      "textures": "textures/items/moroz_tula_pryanik"
+    }
+  }
+}

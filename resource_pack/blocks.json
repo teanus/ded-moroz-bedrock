@@ -327,5 +327,41 @@
   },
   "moroz:frost_bricks": {
     "sound": "wood"
+  },
+  "moroz:advent_calendar": {
+    "sound": "wood"
+  },
+  "moroz:tula_tray": {
+    "sound": "wood"
+  },
+  "moroz:fortune_box": {
+    "sound": "wood"
+  },
+  "moroz:confetti": {
+    "sound": "wood"
+  },
+  "moroz:snow_dome": {
+    "sound": "glass"
+  },
+  "moroz:honey_pot": {
+    "sound": "wood"
+  },
+  "moroz:terembox": {
+    "sound": "wood"
+  },
+  "moroz:clock_tower": {
+    "sound": "wood"
+  },
+  "moroz:forest_hut": {
+    "sound": "wood"
+  },
+  "moroz:winter_post": {
+    "sound": "wood"
+  },
+  "moroz:windmill": {
+    "sound": "wood"
+  },
+  "moroz:sweet_shop": {
+    "sound": "wood"
   }
 }

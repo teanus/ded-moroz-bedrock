@@ -12,6 +12,12 @@
             "minecraft:block_face"
           ]
         }
+      },
+      "states": {
+        "moroz:off": [
+          false,
+          true
+        ]
       }
     },
     "components": {
@@ -106,6 +112,27 @@
               0
             ]
           }
+        }
+      },
+      {
+        "condition": "q.block_state('moroz:off') == true",
+        "components": {
+          "minecraft:geometry": "geometry.moroz_wall_lantern_off",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "moroz_wall_lantern",
+              "render_method": "opaque",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            },
+            "dim": {
+              "texture": "moroz_unlit",
+              "render_method": "opaque",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            }
+          },
+          "minecraft:light_emission": 0
         }
       }
     ]

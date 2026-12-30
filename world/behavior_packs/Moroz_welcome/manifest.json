@@ -5,14 +5,14 @@
     "description": "Однократная расстановка персонажей на карте",
     "uuid": "a5246349-7b15-54c4-bb59-c667f6654b29",
     "version": [
-      3,
+      4,
       0,
       0
     ],
     "min_engine_version": [
       1,
       21,
-      30
+      40
     ]
   },
   "modules": [
@@ -20,7 +20,7 @@
       "type": "data",
       "uuid": "c7e40705-3a55-5f5b-a3ac-ba9e77afb0b6",
       "version": [
-        3,
+        4,
         0,
         0
       ]

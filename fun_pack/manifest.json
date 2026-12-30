@@ -1,11 +1,11 @@
 {
   "format_version": 2,
   "header": {
-    "name": "Дед Мороз • Новогодняя почта",
-    "description": "Посылка в подарок каждый день и поиск пяти подарков в Зимнем посаде",
+    "name": "Дед Мороз • Интерактив",
+    "description": "Адвент, поиск подарков, чай, пряники, сиденья и свет",
     "uuid": "732b589f-2919-54d7-b552-eaf7f288be31",
     "version": [
-      3,
+      4,
       0,
       0
     ],
@@ -20,7 +20,7 @@
       "type": "data",
       "uuid": "c2022361-5174-5962-ba5c-a55e13cd2e93",
       "version": [
-        3,
+        4,
         0,
         0
       ]
@@ -31,7 +31,7 @@
       "entry": "scripts/main.js",
       "uuid": "642b3cac-2cbe-576d-a711-1e5e28568708",
       "version": [
-        3,
+        4,
         0,
         0
       ]
@@ -41,7 +41,7 @@
     {
       "uuid": "2e2abc93-1aff-5f8c-9f25-23df6c37963d",
       "version": [
-        3,
+        4,
         0,
         0
       ]
@@ -49,6 +49,10 @@
     {
       "module_name": "@minecraft/server",
       "version": "1.15.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "1.2.0"
     }
   ]
 }

@@ -1,0 +1,45 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "moroz:seat_anchor",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "component_groups": {
+      "moroz:clear": { "minecraft:instant_despawn": {} }
+    },
+    "components": {
+      "minecraft:type_family": { "family": ["moroz_seat"] },
+      "minecraft:transient": {},
+      "minecraft:physics": { "has_gravity": false, "has_collision": false },
+      "minecraft:collision_box": { "width": 0.01, "height": 0.01 },
+      "minecraft:pushable": { "is_pushable": false, "is_pushable_by_piston": false },
+      "minecraft:knockback_resistance": { "value": 1 },
+      "minecraft:fire_immune": {},
+      "minecraft:damage_sensor": {
+        "triggers": [{ "cause": "all", "deals_damage": false }]
+      },
+      "minecraft:rideable": {
+        "seat_count": 1,
+        "family_types": ["player"],
+        "pull_in_entities": false,
+        "rider_can_interact": false,
+        "crouching_skip_interact": true,
+        "seats": [{ "position": [0, 0, 0], "lock_rider_rotation": 90 }]
+      },
+      "minecraft:timer": {
+        "looping": true,
+        "time": 2,
+        "time_down_event": { "event": "moroz:check_empty", "target": "self" }
+      }
+    },
+    "events": {
+      "moroz:check_empty": {
+        "filters": { "test": "rider_count", "subject": "self", "value": 0 },
+        "add": { "component_groups": ["moroz:clear"] }
+      }
+    }
+  }
+}

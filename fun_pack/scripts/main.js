@@ -1,4 +1,9 @@
 import { world, system, ItemStack } from "@minecraft/server";
+import { ID, calendar, mail } from "./calendar.js";
+import { canSit, sit } from "./seats.js";
+import { canUse, useItem } from "./table.js";
+import { canSwitch, toggleLight } from "./lighting.js";
+import { canPlay, play } from "./trinkets.js";
 
 // Each player has independent progress, stored only inside this world.
 const stops = [
@@ -8,11 +13,6 @@ const stops = [
     [26, 26, "у пряничного домика на востоке"],
     [-2, 24, "у крыльца резиденции"]
 ];
-const prizes = ["gift_red", "winter_house", "gift_ice", "squirrel", "ice_stag", "matryoshka",
-    "gift_gold", "star_lamp", "citrus_crate", "blini", "window_amber", "pine_bauble",
-    "bauble_trio", "armchair", "penguin", "caramel_roosters", "scarf_hare", "gift_tower",
-    "firebird", "wall_clock", "plaza_lamp", "gramophone", "midnight_clock", "kids_sled",
-    "fox", "bullfinch", "gift_ender", "gift_pile", "crystal_tree", "carousel", "frost_throne"];
 const progress = p => Number(p.getDynamicProperty("moroz:parcel_mask") || 0);
 const distance = ({x,y,z},a) => (x-a.x)**2+(y-a.y)**2+(z-a.z)**2;
 function gift(p, name, count=1) {
@@ -43,20 +43,6 @@ function stars(p) {
         },t*2);
     }
 }
-function calendar(p) {
-    const day = Math.floor(Date.now()/86400000);
-    if (p.getDynamicProperty("moroz:gift_day") === day) {
-        p.sendMessage("§eСегодня посылка уже получена. Следующая придёт после полуночи по UTC.");
-        return;
-    }
-    const index = Number(p.getDynamicProperty("moroz:gift_index") || 0) % prizes.length;
-    if (gift(p,prizes[index])) {
-        p.setDynamicProperty("moroz:gift_day",day);
-        p.setDynamicProperty("moroz:gift_index",index+1);
-        p.sendMessage("§aНовогодняя почта · Посылка " + (index+1) + " из 31. Возвращайся завтра!");
-        stars(p);
-    }
-}
 const last = new Map();
 function ready(p) {
     if (system.currentTick-(last.get(p.id) ?? -50) < 12) return false;
@@ -64,13 +50,15 @@ function ready(p) {
     return true;
 }
 world.afterEvents.playerLeave.subscribe(e => last.delete(e.playerId));
-world.afterEvents.playerInteractWithBlock.subscribe(e => {
-    const {player:p,block:b} = e;
+function interact(p,b,hit,face) {
     const type=b.typeId;
-    if (type!=="moroz:winter_mail" && !type.startsWith("moroz:gift_")) return;
-    if (e.isFirstEvent===false || !ready(p)) return;
+    if (type===ID) return calendar(p,b,hit,face);
+    if (canSit(type)) return sit(p,b);
+    if (canUse(type)) return useItem(p,b);
+    if (canSwitch(type)) return toggleLight(p,b);
+    if (canPlay(type)) return play(p,b);
     if (type==="moroz:winter_mail") {
-        calendar(p);
+        mail(p,b);
         if (p.hasTag("moroz_town")) p.sendMessage(hint(p));
         return;
     }
@@ -89,12 +77,32 @@ world.afterEvents.playerInteractWithBlock.subscribe(e => {
     p.onScreenDisplay.setTitle("§eПодарки " + total + "/5");
     p.sendMessage("§a"+hint(p));
     stars(p);
+}
+// Capture the real hit position even if the underlying decorative block has no built-in action.
+world.beforeEvents.playerInteractWithBlock.subscribe(e => {
+    if (e.isFirstEvent===false || e.itemStack) return;
+    const p=e.player,b=e.block,id=b.typeId;
+    if (!(id===ID || id==="moroz:winter_mail" || id==="moroz:gift_ender" ||
+        canUse(id) || canSit(id) || canPlay(id) || canSwitch(id))) return;
+    if (p.isSneaking && id!==ID) return;
+    e.cancel=true;
+    if (!ready(p)) return;
+    const loc={...b.location}, dim=b.dimension, hit=e.faceLocation && {...e.faceLocation}, face=e.blockFace;
+    system.run(()=>{
+        try {
+            const current=dim.getBlock(loc);
+            if (p.dimension.id===dim.id && current?.typeId===id && distance(p.location,loc)<64)
+                interact(p,current,hit,face);
+        } catch (err) {
+            console.warn("Moroz interaction "+id+": "+String(err));
+        }
+    });
 });
 world.afterEvents.playerInteractWithEntity.subscribe(e => {
     const {player:p,target:t}=e;
     if (!["anexy:ded_moroz","anexy:snegurochka"].includes(t.typeId) || !ready(p)) return;
     p.sendMessage((t.typeId==="anexy:ded_moroz"?"§cДед Мороз":"§bСнегурочка")+"§r » "+
-        (p.hasTag("moroz_town") ? hint(p) : "С Новым годом! Поставь новогоднюю почту и забирай подарок каждый день."));
+        (p.hasTag("moroz_town") ? hint(p) : "С Новым годом! Открой окошко календаря и забери подарок."));
 });
 system.runInterval(()=>{
     for (const p of world.getAllPlayers()) {
@@ -103,7 +111,7 @@ system.runInterval(()=>{
             const mark=p.dimension.getBlock({x:0,y:60,z:-30});
             if (mark?.typeId==="minecraft:emerald_block" && p.dimension.getBlock({x:2,y:64,z:-28})?.typeId==="moroz:winter_mail") {
                 p.addTag("moroz_town");
-                p.sendMessage("§bЗимний посад §f· Нажми «Использовать» на почтовом ящике у входа. Найди пять подарков по подсказкам!");
+                p.sendMessage("§bЗимний посад §f· Нажми на окошко календаря пустой рукой. У почты получишь подсказку для поиска пяти подарков!");
             }
         }
         if (!p.hasTag("moroz_town")) continue;

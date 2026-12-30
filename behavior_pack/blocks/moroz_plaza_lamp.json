@@ -13,6 +13,12 @@
           ],
           "y_rotation_offset": 180
         }
+      },
+      "states": {
+        "moroz:off": [
+          false,
+          true
+        ]
       }
     },
     "components": {
@@ -106,6 +112,27 @@
               0
             ]
           }
+        }
+      },
+      {
+        "condition": "q.block_state('moroz:off') == true",
+        "components": {
+          "minecraft:geometry": "geometry.moroz_plaza_lamp_off",
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "moroz_plaza_lamp",
+              "render_method": "opaque",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            },
+            "dim": {
+              "texture": "moroz_unlit",
+              "render_method": "opaque",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            }
+          },
+          "minecraft:light_emission": 0
         }
       }
     ]
