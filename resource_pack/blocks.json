@@ -147,5 +147,185 @@
   },
   "moroz:toy_shelf": {
     "sound": "wood"
+  },
+  "moroz:midnight_clock": {
+    "sound": "wood"
+  },
+  "moroz:park_bench": {
+    "sound": "wood"
+  },
+  "moroz:kids_sled": {
+    "sound": "wood"
+  },
+  "moroz:fir_fence": {
+    "sound": "wood"
+  },
+  "moroz:plaza_lamp": {
+    "sound": "wood"
+  },
+  "moroz:ice_stag": {
+    "sound": "wood"
+  },
+  "moroz:trail_sign": {
+    "sound": "wood"
+  },
+  "moroz:fair_stall": {
+    "sound": "wood"
+  },
+  "moroz:bird_feeder": {
+    "sound": "wood"
+  },
+  "moroz:carousel": {
+    "sound": "wood"
+  },
+  "moroz:carved_table": {
+    "sound": "wood"
+  },
+  "moroz:carved_chair": {
+    "sound": "wood"
+  },
+  "moroz:frost_throne": {
+    "sound": "wood"
+  },
+  "moroz:gramophone": {
+    "sound": "wood"
+  },
+  "moroz:accordion": {
+    "sound": "wood"
+  },
+  "moroz:rocking_horse": {
+    "sound": "wood"
+  },
+  "moroz:matryoshka": {
+    "sound": "wood"
+  },
+  "moroz:armchair": {
+    "sound": "wood"
+  },
+  "moroz:painted_cabinet": {
+    "sound": "wood"
+  },
+  "moroz:winter_sofa": {
+    "sound": "wood"
+  },
+  "moroz:olivier": {
+    "sound": "wood"
+  },
+  "moroz:caviar": {
+    "sound": "wood"
+  },
+  "moroz:pirozhki": {
+    "sound": "wood"
+  },
+  "moroz:citrus_crate": {
+    "sound": "wood"
+  },
+  "moroz:shuba": {
+    "sound": "wood"
+  },
+  "moroz:blini": {
+    "sound": "wood"
+  },
+  "moroz:mors": {
+    "sound": "wood"
+  },
+  "moroz:pelmeni": {
+    "sound": "wood"
+  },
+  "moroz:poppy_roll": {
+    "sound": "wood"
+  },
+  "moroz:caramel_roosters": {
+    "sound": "wood"
+  },
+  "moroz:squirrel": {
+    "sound": "wood"
+  },
+  "moroz:bullfinch": {
+    "sound": "wood"
+  },
+  "moroz:ice_swan": {
+    "sound": "wood"
+  },
+  "moroz:scarf_hare": {
+    "sound": "wood"
+  },
+  "moroz:firebird": {
+    "sound": "wood"
+  },
+  "moroz:fox": {
+    "sound": "wood"
+  },
+  "moroz:pine_bauble": {
+    "sound": "wood"
+  },
+  "moroz:polar_bear": {
+    "sound": "wood"
+  },
+  "moroz:chimes": {
+    "sound": "wood"
+  },
+  "moroz:penguin": {
+    "sound": "wood"
+  },
+  "moroz:bauble_trio": {
+    "sound": "wood"
+  },
+  "moroz:winter_print": {
+    "sound": "wood"
+  },
+  "moroz:tinsel_tree": {
+    "sound": "wood"
+  },
+  "moroz:rowan_branch": {
+    "sound": "wood"
+  },
+  "moroz:candy_cross": {
+    "sound": "wood"
+  },
+  "moroz:wall_lantern": {
+    "sound": "wood"
+  },
+  "moroz:northern_star": {
+    "sound": "wood"
+  },
+  "moroz:wall_clock": {
+    "sound": "wood"
+  },
+  "moroz:snow_crystal": {
+    "sound": "wood"
+  },
+  "moroz:gift_bow": {
+    "sound": "wood"
+  },
+  "moroz:window_amber": {
+    "sound": "wood"
+  },
+  "moroz:window_gzhel": {
+    "sound": "wood"
+  },
+  "moroz:window_holly": {
+    "sound": "wood"
+  },
+  "moroz:cedar_logs": {
+    "sound": "wood"
+  },
+  "moroz:carved_post": {
+    "sound": "wood"
+  },
+  "moroz:shingle_red": {
+    "sound": "wood"
+  },
+  "moroz:shingle_snow": {
+    "sound": "wood"
+  },
+  "moroz:lapis_tile": {
+    "sound": "wood"
+  },
+  "moroz:blue_ice": {
+    "sound": "wood"
+  },
+  "moroz:frost_bricks": {
+    "sound": "wood"
   }
 }

@@ -1,0 +1,31 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "moroz:ice_swan"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:snowball"
+      },
+      {
+        "item": "minecraft:clay_ball"
+      },
+      {
+        "item": "minecraft:light_blue_dye"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:snowball"
+      }
+    ],
+    "result": {
+      "item": "moroz:ice_swan",
+      "count": 1
+    }
+  }
+}

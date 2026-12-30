@@ -1,6 +1,6 @@
-# Все 48 блоков
+# Все 108 блоков
 
-[На главную](README.md) · [Скачать каталог для браузера](https://github.com/teanus/ded-moroz-bedrock/releases/download/v2.0.0/Moroz_Catalog.html) · [Открыть общую картинку](preview/Moroz_Catalog.png)
+[На главную](README.md) · [Скачать каталог для браузера](https://github.com/teanus/ded-moroz-bedrock/releases/download/v3.0.0/Moroz_Catalog_108.html) · [Открыть общую картинку](preview/Moroz_Catalog.png)
 
 На верстаке порядок ингредиентов свободный. На каждую единицу материала нужна отдельная ячейка. Число в столбце «Свет» показывает уровень освещения от 0 до 15. Название блока ведёт к его проекту Blockbench, а список ингредиентов — к рецепту в JSON.
 
@@ -107,3 +107,117 @@
 | <img src="preview/blocks/star_tile.png" width="108" alt="Световой блок «Морозко»"> | [**Световой блок «Морозко»**](blockbench/blocks/star_tile.bbmodel)<br>`/give @s moroz:star_tile` | [стекло + факел + бирюзовый краситель](behavior_pack/recipes/moroz_star_tile.json) | 4 | 15 |
 | <img src="preview/blocks/knit_block.png" width="108" alt="Узорчатая шерсть"> | [**Узорчатая шерсть**](blockbench/blocks/knit_block.bbmodel)<br>`/give @s moroz:knit_block` | [2 × нить + бумага + красный краситель](behavior_pack/recipes/moroz_knit_block.json) | 4 | 0 |
 | <img src="preview/blocks/toy_shelf.png" width="108" alt="Полка с игрушками"> | [**Полка с игрушками**](blockbench/blocks/toy_shelf.bbmodel)<br>`/give @s moroz:toy_shelf` | [палка + книга + зелёный краситель](behavior_pack/recipes/moroz_toy_shelf.json) | 1 | 0 |
+
+<a name="street"></a>
+
+## Улица
+
+Выдать всю группу можно командой `/function moroz/street`.
+
+| Превью | Блок и команда выдачи | Ингредиенты | Выход | Свет |
+| :---: | --- | --- | :---: | :---: |
+| <img src="preview/blocks/midnight_clock.png" width="108" alt="Полуночные куранты"> | [**Полуночные куранты**](blockbench/blocks/midnight_clock.bbmodel)<br>`/give @s moroz:midnight_clock` | [палка + кусочек железа + синий краситель](behavior_pack/recipes/moroz_midnight_clock.json) | 1 | 11 |
+| <img src="preview/blocks/park_bench.png" width="108" alt="Заснеженная лавка"> | [**Заснеженная лавка**](blockbench/blocks/park_bench.bbmodel)<br>`/give @s moroz:park_bench` | [палка + кусочек железа + зелёный краситель](behavior_pack/recipes/moroz_park_bench.json) | 1 | 0 |
+| <img src="preview/blocks/kids_sled.png" width="108" alt="Детские санки"> | [**Детские санки**](blockbench/blocks/kids_sled.bbmodel)<br>`/give @s moroz:kids_sled` | [палка + кусочек железа + красный краситель](behavior_pack/recipes/moroz_kids_sled.json) | 1 | 0 |
+| <img src="preview/blocks/fir_fence.png" width="108" alt="Праздничная ограда"> | [**Праздничная ограда**](blockbench/blocks/fir_fence.bbmodel)<br>`/give @s moroz:fir_fence` | [палка + кусочек железа + коричневый краситель](behavior_pack/recipes/moroz_fir_fence.json) | 1 | 7 |
+| <img src="preview/blocks/plaza_lamp.png" width="108" alt="Фонарь на площади"> | [**Фонарь на площади**](blockbench/blocks/plaza_lamp.bbmodel)<br>`/give @s moroz:plaza_lamp` | [палка + кусочек железа + чёрный краситель](behavior_pack/recipes/moroz_plaza_lamp.json) | 1 | 15 |
+| <img src="preview/blocks/ice_stag.png" width="108" alt="Ледяной олень"> | [**Ледяной олень**](blockbench/blocks/ice_stag.bbmodel)<br>`/give @s moroz:ice_stag` | [палка + кусочек железа + голубой краситель](behavior_pack/recipes/moroz_ice_stag.json) | 1 | 9 |
+| <img src="preview/blocks/trail_sign.png" width="108" alt="Зимний указатель"> | [**Зимний указатель**](blockbench/blocks/trail_sign.bbmodel)<br>`/give @s moroz:trail_sign` | [палка + кусочек железа + бирюзовый краситель](behavior_pack/recipes/moroz_trail_sign.json) | 1 | 0 |
+| <img src="preview/blocks/fair_stall.png" width="108" alt="Новогодняя ярмарка"> | [**Новогодняя ярмарка**](blockbench/blocks/fair_stall.bbmodel)<br>`/give @s moroz:fair_stall` | [палка + кусочек железа + оранжевый краситель](behavior_pack/recipes/moroz_fair_stall.json) | 1 | 10 |
+| <img src="preview/blocks/bird_feeder.png" width="108" alt="Кормушка со снегирями"> | [**Кормушка со снегирями**](blockbench/blocks/bird_feeder.bbmodel)<br>`/give @s moroz:bird_feeder` | [палка + кусочек железа + белый краситель](behavior_pack/recipes/moroz_bird_feeder.json) | 1 | 0 |
+| <img src="preview/blocks/carousel.png" width="108" alt="Карусель с лошадками"> | [**Карусель с лошадками**](blockbench/blocks/carousel.bbmodel)<br>`/give @s moroz:carousel` | [палка + кусочек железа + жёлтый краситель](behavior_pack/recipes/moroz_carousel.json) | 1 | 9 |
+
+<a name="furniture"></a>
+
+## Мебель
+
+Выдать всю группу можно командой `/function moroz/furniture`.
+
+| Превью | Блок и команда выдачи | Ингредиенты | Выход | Свет |
+| :---: | --- | --- | :---: | :---: |
+| <img src="preview/blocks/carved_table.png" width="108" alt="Резной стол"> | [**Резной стол**](blockbench/blocks/carved_table.bbmodel)<br>`/give @s moroz:carved_table` | [2 × палка + бумага + коричневый краситель](behavior_pack/recipes/moroz_carved_table.json) | 1 | 0 |
+| <img src="preview/blocks/carved_chair.png" width="108" alt="Резной стул"> | [**Резной стул**](blockbench/blocks/carved_chair.bbmodel)<br>`/give @s moroz:carved_chair` | [2 × палка + бумага + зелёный краситель](behavior_pack/recipes/moroz_carved_chair.json) | 1 | 0 |
+| <img src="preview/blocks/frost_throne.png" width="108" alt="Трон Деда Мороза"> | [**Трон Деда Мороза**](blockbench/blocks/frost_throne.bbmodel)<br>`/give @s moroz:frost_throne` | [2 × палка + бумага + голубой краситель](behavior_pack/recipes/moroz_frost_throne.json) | 1 | 8 |
+| <img src="preview/blocks/gramophone.png" width="108" alt="Граммофон с золотой трубой"> | [**Граммофон с золотой трубой**](blockbench/blocks/gramophone.bbmodel)<br>`/give @s moroz:gramophone` | [2 × палка + бумага + жёлтый краситель](behavior_pack/recipes/moroz_gramophone.json) | 1 | 0 |
+| <img src="preview/blocks/accordion.png" width="108" alt="Праздничная гармонь"> | [**Праздничная гармонь**](blockbench/blocks/accordion.bbmodel)<br>`/give @s moroz:accordion` | [2 × палка + бумага + чёрный краситель](behavior_pack/recipes/moroz_accordion.json) | 1 | 0 |
+| <img src="preview/blocks/rocking_horse.png" width="108" alt="Конь-качалка"> | [**Конь-качалка**](blockbench/blocks/rocking_horse.bbmodel)<br>`/give @s moroz:rocking_horse` | [2 × палка + бумага + оранжевый краситель](behavior_pack/recipes/moroz_rocking_horse.json) | 1 | 0 |
+| <img src="preview/blocks/matryoshka.png" width="108" alt="Зимняя матрёшка"> | [**Зимняя матрёшка**](blockbench/blocks/matryoshka.bbmodel)<br>`/give @s moroz:matryoshka` | [2 × палка + бумага + красный краситель](behavior_pack/recipes/moroz_matryoshka.json) | 1 | 0 |
+| <img src="preview/blocks/armchair.png" width="108" alt="Бархатное кресло"> | [**Бархатное кресло**](blockbench/blocks/armchair.bbmodel)<br>`/give @s moroz:armchair` | [2 × палка + бумага + фиолетовый краситель](behavior_pack/recipes/moroz_armchair.json) | 1 | 0 |
+| <img src="preview/blocks/painted_cabinet.png" width="108" alt="Расписной буфет"> | [**Расписной буфет**](blockbench/blocks/painted_cabinet.bbmodel)<br>`/give @s moroz:painted_cabinet` | [2 × палка + бумага + синий краситель](behavior_pack/recipes/moroz_painted_cabinet.json) | 1 | 0 |
+| <img src="preview/blocks/winter_sofa.png" width="108" alt="Диван «Хвойная сказка»"> | [**Диван «Хвойная сказка»**](blockbench/blocks/winter_sofa.bbmodel)<br>`/give @s moroz:winter_sofa` | [2 × палка + бумага + бирюзовый краситель](behavior_pack/recipes/moroz_winter_sofa.json) | 1 | 0 |
+
+<a name="treats"></a>
+
+## Угощения
+
+Выдать всю группу можно командой `/function moroz/treats`.
+
+| Превью | Блок и команда выдачи | Ингредиенты | Выход | Свет |
+| :---: | --- | --- | :---: | :---: |
+| <img src="preview/blocks/olivier.png" width="108" alt="Салат оливье"> | [**Салат оливье**](blockbench/blocks/olivier.bbmodel)<br>`/give @s moroz:olivier` | [миска + сахар + лаймовый краситель](behavior_pack/recipes/moroz_olivier.json) | 1 | 0 |
+| <img src="preview/blocks/caviar.png" width="108" alt="Бутерброды с красной икрой"> | [**Бутерброды с красной икрой**](blockbench/blocks/caviar.bbmodel)<br>`/give @s moroz:caviar` | [миска + сахар + красный краситель](behavior_pack/recipes/moroz_caviar.json) | 1 | 0 |
+| <img src="preview/blocks/pirozhki.png" width="108" alt="Пирожки с капустой"> | [**Пирожки с капустой**](blockbench/blocks/pirozhki.bbmodel)<br>`/give @s moroz:pirozhki` | [миска + сахар + коричневый краситель](behavior_pack/recipes/moroz_pirozhki.json) | 1 | 0 |
+| <img src="preview/blocks/citrus_crate.png" width="108" alt="Ящик абхазских мандаринов"> | [**Ящик абхазских мандаринов**](blockbench/blocks/citrus_crate.bbmodel)<br>`/give @s moroz:citrus_crate` | [миска + сахар + оранжевый краситель](behavior_pack/recipes/moroz_citrus_crate.json) | 1 | 0 |
+| <img src="preview/blocks/shuba.png" width="108" alt="Селёдка под шубой"> | [**Селёдка под шубой**](blockbench/blocks/shuba.bbmodel)<br>`/give @s moroz:shuba` | [миска + сахар + фиолетовый краситель](behavior_pack/recipes/moroz_shuba.json) | 1 | 0 |
+| <img src="preview/blocks/blini.png" width="108" alt="Блины с мёдом и ягодами"> | [**Блины с мёдом и ягодами**](blockbench/blocks/blini.bbmodel)<br>`/give @s moroz:blini` | [миска + сахар + жёлтый краситель](behavior_pack/recipes/moroz_blini.json) | 1 | 0 |
+| <img src="preview/blocks/mors.png" width="108" alt="Кувшин клюквенного морса"> | [**Кувшин клюквенного морса**](blockbench/blocks/mors.bbmodel)<br>`/give @s moroz:mors` | [миска + сахар + розовый краситель](behavior_pack/recipes/moroz_mors.json) | 1 | 0 |
+| <img src="preview/blocks/pelmeni.png" width="108" alt="Пельмени со сметаной"> | [**Пельмени со сметаной**](blockbench/blocks/pelmeni.bbmodel)<br>`/give @s moroz:pelmeni` | [миска + сахар + белый краситель](behavior_pack/recipes/moroz_pelmeni.json) | 1 | 0 |
+| <img src="preview/blocks/poppy_roll.png" width="108" alt="Рулет с маком"> | [**Рулет с маком**](blockbench/blocks/poppy_roll.bbmodel)<br>`/give @s moroz:poppy_roll` | [миска + сахар + чёрный краситель](behavior_pack/recipes/moroz_poppy_roll.json) | 1 | 0 |
+| <img src="preview/blocks/caramel_roosters.png" width="108" alt="Леденцы-петушки"> | [**Леденцы-петушки**](blockbench/blocks/caramel_roosters.bbmodel)<br>`/give @s moroz:caramel_roosters` | [миска + сахар + бирюзовый краситель](behavior_pack/recipes/moroz_caramel_roosters.json) | 1 | 0 |
+
+<a name="figurines"></a>
+
+## Фигурки
+
+Выдать всю группу можно командой `/function moroz/figurines`.
+
+| Превью | Блок и команда выдачи | Ингредиенты | Выход | Свет |
+| :---: | --- | --- | :---: | :---: |
+| <img src="preview/blocks/squirrel.png" width="108" alt="Белка с золотым орешком"> | [**Белка с золотым орешком**](blockbench/blocks/squirrel.bbmodel)<br>`/give @s moroz:squirrel` | [снежок + комок глины + коричневый краситель](behavior_pack/recipes/moroz_squirrel.json) | 1 | 0 |
+| <img src="preview/blocks/bullfinch.png" width="108" alt="Снегирь на рябине"> | [**Снегирь на рябине**](blockbench/blocks/bullfinch.bbmodel)<br>`/give @s moroz:bullfinch` | [снежок + комок глины + красный краситель](behavior_pack/recipes/moroz_bullfinch.json) | 1 | 0 |
+| <img src="preview/blocks/ice_swan.png" width="108" alt="Ледяной лебедь"> | [**Ледяной лебедь**](blockbench/blocks/ice_swan.bbmodel)<br>`/give @s moroz:ice_swan` | [снежок + комок глины + голубой краситель](behavior_pack/recipes/moroz_ice_swan.json) | 1 | 8 |
+| <img src="preview/blocks/scarf_hare.png" width="108" alt="Заяц в вязаном шарфе"> | [**Заяц в вязаном шарфе**](blockbench/blocks/scarf_hare.bbmodel)<br>`/give @s moroz:scarf_hare` | [снежок + комок глины + белый краситель](behavior_pack/recipes/moroz_scarf_hare.json) | 1 | 0 |
+| <img src="preview/blocks/firebird.png" width="108" alt="Сказочная Жар-птица"> | [**Сказочная Жар-птица**](blockbench/blocks/firebird.bbmodel)<br>`/give @s moroz:firebird` | [снежок + комок глины + оранжевый краситель](behavior_pack/recipes/moroz_firebird.json) | 1 | 12 |
+| <img src="preview/blocks/fox.png" width="108" alt="Лисичка в розовой шали"> | [**Лисичка в розовой шали**](blockbench/blocks/fox.bbmodel)<br>`/give @s moroz:fox` | [снежок + комок глины + розовый краситель](behavior_pack/recipes/moroz_fox.json) | 1 | 0 |
+| <img src="preview/blocks/pine_bauble.png" width="108" alt="Ёлочная игрушка «Шишка»"> | [**Ёлочная игрушка «Шишка»**](blockbench/blocks/pine_bauble.bbmodel)<br>`/give @s moroz:pine_bauble` | [снежок + комок глины + зелёный краситель](behavior_pack/recipes/moroz_pine_bauble.json) | 1 | 6 |
+| <img src="preview/blocks/polar_bear.png" width="108" alt="Медвежонок на льдине"> | [**Медвежонок на льдине**](blockbench/blocks/polar_bear.bbmodel)<br>`/give @s moroz:polar_bear` | [снежок + комок глины + бирюзовый краситель](behavior_pack/recipes/moroz_polar_bear.json) | 1 | 0 |
+| <img src="preview/blocks/chimes.png" width="108" alt="Новогодние куранты"> | [**Новогодние куранты**](blockbench/blocks/chimes.bbmodel)<br>`/give @s moroz:chimes` | [снежок + комок глины + жёлтый краситель](behavior_pack/recipes/moroz_chimes.json) | 1 | 10 |
+| <img src="preview/blocks/penguin.png" width="108" alt="Пингвин на коньках"> | [**Пингвин на коньках**](blockbench/blocks/penguin.bbmodel)<br>`/give @s moroz:penguin` | [снежок + комок глины + чёрный краситель](behavior_pack/recipes/moroz_penguin.json) | 1 | 0 |
+
+<a name="ornaments"></a>
+
+## Настенные украшения
+
+Выдать всю группу можно командой `/function moroz/ornaments`.
+
+| Превью | Блок и команда выдачи | Ингредиенты | Выход | Свет |
+| :---: | --- | --- | :---: | :---: |
+| <img src="preview/blocks/bauble_trio.png" width="108" alt="Подвеска «Три шара»"> | [**Подвеска «Три шара»**](blockbench/blocks/bauble_trio.bbmodel)<br>`/give @s moroz:bauble_trio` | [нить + стекло + фиолетовый краситель](behavior_pack/recipes/moroz_bauble_trio.json) | 1 | 4 |
+| <img src="preview/blocks/winter_print.png" width="108" alt="Плакат «С Новым годом!»"> | [**Плакат «С Новым годом!»**](blockbench/blocks/winter_print.bbmodel)<br>`/give @s moroz:winter_print` | [нить + стекло + синий краситель](behavior_pack/recipes/moroz_winter_print.json) | 1 | 0 |
+| <img src="preview/blocks/tinsel_tree.png" width="108" alt="Ёлка из мишуры"> | [**Ёлка из мишуры**](blockbench/blocks/tinsel_tree.bbmodel)<br>`/give @s moroz:tinsel_tree` | [нить + стекло + лаймовый краситель](behavior_pack/recipes/moroz_tinsel_tree.json) | 1 | 10 |
+| <img src="preview/blocks/rowan_branch.png" width="108" alt="Панно «Снегирь на рябине»"> | [**Панно «Снегирь на рябине»**](blockbench/blocks/rowan_branch.bbmodel)<br>`/give @s moroz:rowan_branch` | [нить + стекло + зелёный краситель](behavior_pack/recipes/moroz_rowan_branch.json) | 1 | 0 |
+| <img src="preview/blocks/candy_cross.png" width="108" alt="Скрещённые леденцы"> | [**Скрещённые леденцы**](blockbench/blocks/candy_cross.bbmodel)<br>`/give @s moroz:candy_cross` | [нить + стекло + розовый краситель](behavior_pack/recipes/moroz_candy_cross.json) | 1 | 0 |
+| <img src="preview/blocks/wall_lantern.png" width="108" alt="Настенный фонарь «Зимний вечер»"> | [**Настенный фонарь «Зимний вечер»**](blockbench/blocks/wall_lantern.bbmodel)<br>`/give @s moroz:wall_lantern` | [нить + стекло + оранжевый краситель](behavior_pack/recipes/moroz_wall_lantern.json) | 1 | 14 |
+| <img src="preview/blocks/northern_star.png" width="108" alt="Полярная звезда"> | [**Полярная звезда**](blockbench/blocks/northern_star.bbmodel)<br>`/give @s moroz:northern_star` | [нить + стекло + жёлтый краситель](behavior_pack/recipes/moroz_northern_star.json) | 1 | 12 |
+| <img src="preview/blocks/wall_clock.png" width="108" alt="Часы с кукушкой"> | [**Часы с кукушкой**](blockbench/blocks/wall_clock.bbmodel)<br>`/give @s moroz:wall_clock` | [нить + стекло + коричневый краситель](behavior_pack/recipes/moroz_wall_clock.json) | 1 | 0 |
+| <img src="preview/blocks/snow_crystal.png" width="108" alt="Подвеска «Хрустальный звон»"> | [**Подвеска «Хрустальный звон»**](blockbench/blocks/snow_crystal.bbmodel)<br>`/give @s moroz:snow_crystal` | [нить + стекло + голубой краситель](behavior_pack/recipes/moroz_snow_crystal.json) | 1 | 7 |
+| <img src="preview/blocks/gift_bow.png" width="108" alt="Бархатный бант с брошью"> | [**Бархатный бант с брошью**](blockbench/blocks/gift_bow.bbmodel)<br>`/give @s moroz:gift_bow` | [нить + стекло + красный краситель](behavior_pack/recipes/moroz_gift_bow.json) | 1 | 0 |
+
+<a name="facades"></a>
+
+## Фасады
+
+Выдать всю группу можно командой `/function moroz/facades`.
+
+| Превью | Блок и команда выдачи | Ингредиенты | Выход | Свет |
+| :---: | --- | --- | :---: | :---: |
+| <img src="preview/blocks/window_amber.png" width="108" alt="Окно «Янтарный огонёк»"> | [**Окно «Янтарный огонёк»**](blockbench/blocks/window_amber.bbmodel)<br>`/give @s moroz:window_amber` | [кирпич + стекло + жёлтый краситель](behavior_pack/recipes/moroz_window_amber.json) | 4 | 11 |
+| <img src="preview/blocks/window_gzhel.png" width="108" alt="Окно «Снегурочка»"> | [**Окно «Снегурочка»**](blockbench/blocks/window_gzhel.bbmodel)<br>`/give @s moroz:window_gzhel` | [кирпич + стекло + синий краситель](behavior_pack/recipes/moroz_window_gzhel.json) | 4 | 10 |
+| <img src="preview/blocks/window_holly.png" width="108" alt="Окно «Святки»"> | [**Окно «Святки»**](blockbench/blocks/window_holly.bbmodel)<br>`/give @s moroz:window_holly` | [кирпич + стекло + зелёный краситель](behavior_pack/recipes/moroz_window_holly.json) | 4 | 12 |
+| <img src="preview/blocks/cedar_logs.png" width="108" alt="Кедровый сруб"> | [**Кедровый сруб**](blockbench/blocks/cedar_logs.bbmodel)<br>`/give @s moroz:cedar_logs` | [кирпич + стекло + коричневый краситель](behavior_pack/recipes/moroz_cedar_logs.json) | 4 | 0 |
+| <img src="preview/blocks/carved_post.png" width="108" alt="Столб «Золотая хохлома»"> | [**Столб «Золотая хохлома»**](blockbench/blocks/carved_post.bbmodel)<br>`/give @s moroz:carved_post` | [кирпич + стекло + оранжевый краситель](behavior_pack/recipes/moroz_carved_post.json) | 4 | 0 |
+| <img src="preview/blocks/shingle_red.png" width="108" alt="Багряная черепица"> | [**Багряная черепица**](blockbench/blocks/shingle_red.bbmodel)<br>`/give @s moroz:shingle_red` | [кирпич + стекло + красный краситель](behavior_pack/recipes/moroz_shingle_red.json) | 4 | 0 |
+| <img src="preview/blocks/shingle_snow.png" width="108" alt="Заснеженный лемех"> | [**Заснеженный лемех**](blockbench/blocks/shingle_snow.bbmodel)<br>`/give @s moroz:shingle_snow` | [кирпич + стекло + белый краситель](behavior_pack/recipes/moroz_shingle_snow.json) | 4 | 0 |
+| <img src="preview/blocks/lapis_tile.png" width="108" alt="Мозаика «Северное сияние»"> | [**Мозаика «Северное сияние»**](blockbench/blocks/lapis_tile.bbmodel)<br>`/give @s moroz:lapis_tile` | [кирпич + стекло + фиолетовый краситель](behavior_pack/recipes/moroz_lapis_tile.json) | 4 | 0 |
+| <img src="preview/blocks/blue_ice.png" width="108" alt="Лёд Байкала"> | [**Лёд Байкала**](blockbench/blocks/blue_ice.bbmodel)<br>`/give @s moroz:blue_ice` | [кирпич + стекло + бирюзовый краситель](behavior_pack/recipes/moroz_blue_ice.json) | 4 | 5 |
+| <img src="preview/blocks/frost_bricks.png" width="108" alt="Кладка Снежной королевы"> | [**Кладка Снежной королевы**](blockbench/blocks/frost_bricks.bbmodel)<br>`/give @s moroz:frost_bricks` | [кирпич + стекло + голубой краситель](behavior_pack/recipes/moroz_frost_bricks.json) | 4 | 0 |

@@ -1,0 +1,40 @@
+{
+  "resource_pack_name": "winter_finishes",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "furnace": {
+      "textures": [
+        "textures/blocks/moroz_furnace_front_off",
+        "textures/blocks/moroz_furnace_front_on",
+        "textures/blocks/moroz_furnace_side",
+        "textures/blocks/moroz_furnace_top"
+      ]
+    },
+    "furnace_front": {
+      "textures": [
+        "textures/blocks/moroz_furnace_front_off",
+        "textures/blocks/moroz_furnace_front_on"
+      ]
+    },
+    "furnace_front_off": {
+      "textures": "textures/blocks/moroz_furnace_front_off"
+    },
+    "furnace_front_on": {
+      "textures": "textures/blocks/moroz_furnace_front_on"
+    },
+    "furnace_side": {
+      "textures": [
+        "textures/blocks/moroz_furnace_side",
+        "textures/blocks/moroz_furnace_side"
+      ]
+    },
+    "furnace_top": {
+      "textures": [
+        "textures/blocks/moroz_furnace_top",
+        "textures/blocks/moroz_furnace_top"
+      ]
+    }
+  }
+}

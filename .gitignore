@@ -6,3 +6,4 @@ desktop.ini
 *.log
 .vscode/
 .idea/
+!world/db/*.log

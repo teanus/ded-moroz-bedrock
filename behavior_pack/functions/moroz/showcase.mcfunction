@@ -60,27 +60,137 @@ setblock ~-1 ~0 ~-15 moroz:blue_tile ["minecraft:cardinal_direction"="south"] ke
 setblock ~1 ~0 ~-15 moroz:star_tile ["minecraft:cardinal_direction"="south"] keep
 setblock ~3 ~0 ~-15 moroz:knit_block ["minecraft:cardinal_direction"="south"] keep
 setblock ~5 ~0 ~-15 moroz:toy_shelf ["minecraft:cardinal_direction"="south"] keep
-setblock ~-5 ~0 ~-19 moroz:izba keep
-setblock ~-5 ~1 ~-19 moroz:izba keep
-setblock ~-5 ~2 ~-19 moroz:izba keep
-setblock ~-5 ~1 ~-18 moroz:wreath ["minecraft:block_face"="south"] keep
-setblock ~-3 ~0 ~-19 moroz:izba keep
-setblock ~-3 ~1 ~-19 moroz:izba keep
-setblock ~-3 ~2 ~-19 moroz:izba keep
-setblock ~-3 ~1 ~-18 moroz:ice_star ["minecraft:block_face"="south"] keep
-setblock ~-1 ~0 ~-19 moroz:izba keep
-setblock ~-1 ~1 ~-19 moroz:izba keep
-setblock ~-1 ~2 ~-19 moroz:izba keep
-setblock ~-1 ~1 ~-18 moroz:stockings ["minecraft:block_face"="south"] keep
-setblock ~1 ~0 ~-19 moroz:izba keep
-setblock ~1 ~1 ~-19 moroz:izba keep
-setblock ~1 ~2 ~-19 moroz:izba keep
-setblock ~1 ~1 ~-18 moroz:bells ["minecraft:block_face"="south"] keep
-setblock ~3 ~0 ~-19 moroz:izba keep
-setblock ~3 ~1 ~-19 moroz:izba keep
-setblock ~3 ~2 ~-19 moroz:izba keep
-setblock ~3 ~1 ~-18 moroz:pine_swags ["minecraft:block_face"="south"] keep
-setblock ~5 ~0 ~-19 moroz:izba keep
-setblock ~5 ~1 ~-19 moroz:izba keep
-setblock ~5 ~2 ~-19 moroz:izba keep
-setblock ~5 ~1 ~-18 moroz:fairy_chain ["minecraft:block_face"="south"] keep
+setblock ~-9 ~0 ~-18 moroz:midnight_clock ["minecraft:cardinal_direction"="south"] keep
+setblock ~-7 ~0 ~-18 moroz:park_bench ["minecraft:cardinal_direction"="south"] keep
+setblock ~-5 ~0 ~-18 moroz:kids_sled ["minecraft:cardinal_direction"="south"] keep
+setblock ~-3 ~0 ~-18 moroz:fir_fence ["minecraft:cardinal_direction"="south"] keep
+setblock ~-1 ~0 ~-18 moroz:plaza_lamp ["minecraft:cardinal_direction"="south"] keep
+setblock ~1 ~0 ~-18 moroz:ice_stag ["minecraft:cardinal_direction"="south"] keep
+setblock ~3 ~0 ~-18 moroz:trail_sign ["minecraft:cardinal_direction"="south"] keep
+setblock ~5 ~0 ~-18 moroz:fair_stall ["minecraft:cardinal_direction"="south"] keep
+setblock ~7 ~0 ~-18 moroz:bird_feeder ["minecraft:cardinal_direction"="south"] keep
+setblock ~9 ~0 ~-18 moroz:carousel ["minecraft:cardinal_direction"="south"] keep
+setblock ~-9 ~0 ~-21 moroz:carved_table ["minecraft:cardinal_direction"="south"] keep
+setblock ~-7 ~0 ~-21 moroz:carved_chair ["minecraft:cardinal_direction"="south"] keep
+setblock ~-5 ~0 ~-21 moroz:frost_throne ["minecraft:cardinal_direction"="south"] keep
+setblock ~-3 ~0 ~-21 moroz:gramophone ["minecraft:cardinal_direction"="south"] keep
+setblock ~-1 ~0 ~-21 moroz:accordion ["minecraft:cardinal_direction"="south"] keep
+setblock ~1 ~0 ~-21 moroz:rocking_horse ["minecraft:cardinal_direction"="south"] keep
+setblock ~3 ~0 ~-21 moroz:matryoshka ["minecraft:cardinal_direction"="south"] keep
+setblock ~5 ~0 ~-21 moroz:armchair ["minecraft:cardinal_direction"="south"] keep
+setblock ~7 ~0 ~-21 moroz:painted_cabinet ["minecraft:cardinal_direction"="south"] keep
+setblock ~9 ~0 ~-21 moroz:winter_sofa ["minecraft:cardinal_direction"="south"] keep
+setblock ~-9 ~0 ~-24 moroz:izba keep
+setblock ~-9 ~1 ~-24 moroz:olivier ["minecraft:cardinal_direction"="south"] keep
+setblock ~-7 ~0 ~-24 moroz:izba keep
+setblock ~-7 ~1 ~-24 moroz:caviar ["minecraft:cardinal_direction"="south"] keep
+setblock ~-5 ~0 ~-24 moroz:izba keep
+setblock ~-5 ~1 ~-24 moroz:pirozhki ["minecraft:cardinal_direction"="south"] keep
+setblock ~-3 ~0 ~-24 moroz:izba keep
+setblock ~-3 ~1 ~-24 moroz:citrus_crate ["minecraft:cardinal_direction"="south"] keep
+setblock ~-1 ~0 ~-24 moroz:izba keep
+setblock ~-1 ~1 ~-24 moroz:shuba ["minecraft:cardinal_direction"="south"] keep
+setblock ~1 ~0 ~-24 moroz:izba keep
+setblock ~1 ~1 ~-24 moroz:blini ["minecraft:cardinal_direction"="south"] keep
+setblock ~3 ~0 ~-24 moroz:izba keep
+setblock ~3 ~1 ~-24 moroz:mors ["minecraft:cardinal_direction"="south"] keep
+setblock ~5 ~0 ~-24 moroz:izba keep
+setblock ~5 ~1 ~-24 moroz:pelmeni ["minecraft:cardinal_direction"="south"] keep
+setblock ~7 ~0 ~-24 moroz:izba keep
+setblock ~7 ~1 ~-24 moroz:poppy_roll ["minecraft:cardinal_direction"="south"] keep
+setblock ~9 ~0 ~-24 moroz:izba keep
+setblock ~9 ~1 ~-24 moroz:caramel_roosters ["minecraft:cardinal_direction"="south"] keep
+setblock ~-9 ~0 ~-27 moroz:blue_tile keep
+setblock ~-9 ~1 ~-27 moroz:squirrel ["minecraft:cardinal_direction"="south"] keep
+setblock ~-7 ~0 ~-27 moroz:blue_tile keep
+setblock ~-7 ~1 ~-27 moroz:bullfinch ["minecraft:cardinal_direction"="south"] keep
+setblock ~-5 ~0 ~-27 moroz:blue_tile keep
+setblock ~-5 ~1 ~-27 moroz:ice_swan ["minecraft:cardinal_direction"="south"] keep
+setblock ~-3 ~0 ~-27 moroz:blue_tile keep
+setblock ~-3 ~1 ~-27 moroz:scarf_hare ["minecraft:cardinal_direction"="south"] keep
+setblock ~-1 ~0 ~-27 moroz:blue_tile keep
+setblock ~-1 ~1 ~-27 moroz:firebird ["minecraft:cardinal_direction"="south"] keep
+setblock ~1 ~0 ~-27 moroz:blue_tile keep
+setblock ~1 ~1 ~-27 moroz:fox ["minecraft:cardinal_direction"="south"] keep
+setblock ~3 ~0 ~-27 moroz:blue_tile keep
+setblock ~3 ~1 ~-27 moroz:pine_bauble ["minecraft:cardinal_direction"="south"] keep
+setblock ~5 ~0 ~-27 moroz:blue_tile keep
+setblock ~5 ~1 ~-27 moroz:polar_bear ["minecraft:cardinal_direction"="south"] keep
+setblock ~7 ~0 ~-27 moroz:blue_tile keep
+setblock ~7 ~1 ~-27 moroz:chimes ["minecraft:cardinal_direction"="south"] keep
+setblock ~9 ~0 ~-27 moroz:blue_tile keep
+setblock ~9 ~1 ~-27 moroz:penguin ["minecraft:cardinal_direction"="south"] keep
+setblock ~-9 ~0 ~-30 moroz:window_amber ["minecraft:cardinal_direction"="south"] keep
+setblock ~-7 ~0 ~-30 moroz:window_gzhel ["minecraft:cardinal_direction"="south"] keep
+setblock ~-5 ~0 ~-30 moroz:window_holly ["minecraft:cardinal_direction"="south"] keep
+setblock ~-3 ~0 ~-30 moroz:cedar_logs ["minecraft:cardinal_direction"="south"] keep
+setblock ~-1 ~0 ~-30 moroz:carved_post ["minecraft:cardinal_direction"="south"] keep
+setblock ~1 ~0 ~-30 moroz:shingle_red ["minecraft:cardinal_direction"="south"] keep
+setblock ~3 ~0 ~-30 moroz:shingle_snow ["minecraft:cardinal_direction"="south"] keep
+setblock ~5 ~0 ~-30 moroz:lapis_tile ["minecraft:cardinal_direction"="south"] keep
+setblock ~7 ~0 ~-30 moroz:blue_ice ["minecraft:cardinal_direction"="south"] keep
+setblock ~9 ~0 ~-30 moroz:frost_bricks ["minecraft:cardinal_direction"="south"] keep
+setblock ~-5 ~0 ~-34 moroz:izba keep
+setblock ~-5 ~1 ~-34 moroz:izba keep
+setblock ~-5 ~2 ~-34 moroz:izba keep
+setblock ~-5 ~1 ~-33 moroz:wreath ["minecraft:block_face"="south"] keep
+setblock ~-3 ~0 ~-34 moroz:izba keep
+setblock ~-3 ~1 ~-34 moroz:izba keep
+setblock ~-3 ~2 ~-34 moroz:izba keep
+setblock ~-3 ~1 ~-33 moroz:ice_star ["minecraft:block_face"="south"] keep
+setblock ~-1 ~0 ~-34 moroz:izba keep
+setblock ~-1 ~1 ~-34 moroz:izba keep
+setblock ~-1 ~2 ~-34 moroz:izba keep
+setblock ~-1 ~1 ~-33 moroz:stockings ["minecraft:block_face"="south"] keep
+setblock ~1 ~0 ~-34 moroz:izba keep
+setblock ~1 ~1 ~-34 moroz:izba keep
+setblock ~1 ~2 ~-34 moroz:izba keep
+setblock ~1 ~1 ~-33 moroz:bells ["minecraft:block_face"="south"] keep
+setblock ~3 ~0 ~-34 moroz:izba keep
+setblock ~3 ~1 ~-34 moroz:izba keep
+setblock ~3 ~2 ~-34 moroz:izba keep
+setblock ~3 ~1 ~-33 moroz:pine_swags ["minecraft:block_face"="south"] keep
+setblock ~5 ~0 ~-34 moroz:izba keep
+setblock ~5 ~1 ~-34 moroz:izba keep
+setblock ~5 ~2 ~-34 moroz:izba keep
+setblock ~5 ~1 ~-33 moroz:fairy_chain ["minecraft:block_face"="south"] keep
+setblock ~-9 ~0 ~-37 moroz:izba keep
+setblock ~-9 ~1 ~-37 moroz:izba keep
+setblock ~-9 ~2 ~-37 moroz:izba keep
+setblock ~-9 ~1 ~-36 moroz:bauble_trio ["minecraft:block_face"="south"] keep
+setblock ~-7 ~0 ~-37 moroz:izba keep
+setblock ~-7 ~1 ~-37 moroz:izba keep
+setblock ~-7 ~2 ~-37 moroz:izba keep
+setblock ~-7 ~1 ~-36 moroz:winter_print ["minecraft:block_face"="south"] keep
+setblock ~-5 ~0 ~-37 moroz:izba keep
+setblock ~-5 ~1 ~-37 moroz:izba keep
+setblock ~-5 ~2 ~-37 moroz:izba keep
+setblock ~-5 ~1 ~-36 moroz:tinsel_tree ["minecraft:block_face"="south"] keep
+setblock ~-3 ~0 ~-37 moroz:izba keep
+setblock ~-3 ~1 ~-37 moroz:izba keep
+setblock ~-3 ~2 ~-37 moroz:izba keep
+setblock ~-3 ~1 ~-36 moroz:rowan_branch ["minecraft:block_face"="south"] keep
+setblock ~-1 ~0 ~-37 moroz:izba keep
+setblock ~-1 ~1 ~-37 moroz:izba keep
+setblock ~-1 ~2 ~-37 moroz:izba keep
+setblock ~-1 ~1 ~-36 moroz:candy_cross ["minecraft:block_face"="south"] keep
+setblock ~1 ~0 ~-37 moroz:izba keep
+setblock ~1 ~1 ~-37 moroz:izba keep
+setblock ~1 ~2 ~-37 moroz:izba keep
+setblock ~1 ~1 ~-36 moroz:wall_lantern ["minecraft:block_face"="south"] keep
+setblock ~3 ~0 ~-37 moroz:izba keep
+setblock ~3 ~1 ~-37 moroz:izba keep
+setblock ~3 ~2 ~-37 moroz:izba keep
+setblock ~3 ~1 ~-36 moroz:northern_star ["minecraft:block_face"="south"] keep
+setblock ~5 ~0 ~-37 moroz:izba keep
+setblock ~5 ~1 ~-37 moroz:izba keep
+setblock ~5 ~2 ~-37 moroz:izba keep
+setblock ~5 ~1 ~-36 moroz:wall_clock ["minecraft:block_face"="south"] keep
+setblock ~7 ~0 ~-37 moroz:izba keep
+setblock ~7 ~1 ~-37 moroz:izba keep
+setblock ~7 ~2 ~-37 moroz:izba keep
+setblock ~7 ~1 ~-36 moroz:snow_crystal ["minecraft:block_face"="south"] keep
+setblock ~9 ~0 ~-37 moroz:izba keep
+setblock ~9 ~1 ~-37 moroz:izba keep
+setblock ~9 ~2 ~-37 moroz:izba keep
+setblock ~9 ~1 ~-36 moroz:gift_bow ["minecraft:block_face"="south"] keep

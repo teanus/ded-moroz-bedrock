@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "moroz:painted_cabinet",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Дед Мороз • Зимняя отделка",
+    "description": "Праздничные бочки, печи, верстаки, воронки, наковальни и рамки портала Края",
+    "uuid": "2e2bb7c3-61f9-585b-9ddb-2a74b07ab009",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      30
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "ef99b383-0ae0-5f01-856d-db2723b18552",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

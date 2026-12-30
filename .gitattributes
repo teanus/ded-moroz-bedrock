@@ -2,3 +2,6 @@
 *.png binary
 *.bbmodel text eol=lf linguist-generated=true
 *.geo.json linguist-generated=true
+world/db/** binary
+*.dat binary
+*.jpeg binary
