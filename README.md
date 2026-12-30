@@ -2,13 +2,13 @@
 
 # Мастерская Деда Мороза
 
+<a href="preview/banner.png"><img src="preview/banner.png" width="100%" alt="Зимний посад 5.0 для Minecraft Bedrock. Дед Мороз и Снегурочка с лисёнком на фоне северного сияния"></a>
+
 <p align="center">
   <a href="https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Zimniy_Posad_5.mcworld"><img src="preview/download-world.png" width="398" alt="Скачать готовый мир (.mcworld, 12,95 МБ)"></a>
   <a href="https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Ded_Moroz_5.mcaddon"><img src="preview/download-addon.png" width="398" alt="Скачать аддон без карты (.mcaddon, 12,23 МБ)"></a>
   <a href="https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Moroz_Blockbench_285.zip"><img src="preview/download-blockbench.png" width="398" alt="Скачать все 285 моделей для Blockbench одним ZIP-архивом (6,08 МБ)"></a>
 </p>
-
-**Minecraft Bedrock · Зимний посад 5.0**
 
 [Смотреть тизер](https://raw.githubusercontent.com/teanus/ded-moroz-bedrock/main/docs/media/teaser.mp4) · [Все файлы выпуска](https://github.com/teanus/ded-moroz-bedrock/releases/tag/v5.0.0) · [Каталог 250 блоков](https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Moroz_Catalog_250.html) · [Саундтрек](https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Zimniy_Posad_5_OST.mp3)
 
