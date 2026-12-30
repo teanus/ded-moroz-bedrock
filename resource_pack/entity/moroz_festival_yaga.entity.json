@@ -17,12 +17,32 @@
         "controller.render.moroz.body"
       ],
       "animations": {
-        "motion": "animation.moroz_festival_yaga.motion"
+        "motion": "animation.moroz_festival_yaga.motion",
+        "hands": "animation.moroz_scenehost.hands",
+        "work": "animation.moroz_scenehost.work",
+        "wave": "animation.moroz_scenehost.wave",
+        "idle": "animation.moroz_scenehost.idle",
+        "stride": "animation.moroz_scenehost.stride"
       },
       "scripts": {
         "animate": [
           {
             "motion": "q.variant == 0"
+          },
+          {
+            "hands": "q.variant >= 2"
+          },
+          {
+            "work": "q.variant == 2"
+          },
+          {
+            "wave": "q.variant == 3"
+          },
+          {
+            "idle": "q.variant == 4"
+          },
+          {
+            "stride": "q.variant == 5"
           }
         ]
       }

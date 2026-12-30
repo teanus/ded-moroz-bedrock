@@ -1,0 +1,327 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.moroz_scene_tula_dough",
+        "texture_width": 32,
+        "texture_height": 16,
+        "visible_bounds_width": 12,
+        "visible_bounds_height": 10,
+        "visible_bounds_offset": [
+          0,
+          1.5,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3.5,
+                0,
+                -3.5
+              ],
+              "size": [
+                7,
+                2,
+                7
+              ],
+              "uv": {
+                "north": {
+                  "uv_size": [
+                    7,
+                    2
+                  ],
+                  "uv": [
+                    12,
+                    12
+                  ]
+                },
+                "south": {
+                  "uv_size": [
+                    7,
+                    2
+                  ],
+                  "uv": [
+                    12,
+                    12
+                  ]
+                },
+                "west": {
+                  "uv_size": [
+                    7,
+                    2
+                  ],
+                  "uv": [
+                    12,
+                    12
+                  ]
+                },
+                "east": {
+                  "uv_size": [
+                    7,
+                    2
+                  ],
+                  "uv": [
+                    12,
+                    12
+                  ]
+                },
+                "up": {
+                  "uv_size": [
+                    7,
+                    7
+                  ],
+                  "uv": [
+                    12,
+                    1
+                  ]
+                },
+                "down": {
+                  "uv_size": [
+                    7,
+                    7
+                  ],
+                  "uv": [
+                    12,
+                    1
+                  ]
+                }
+              }
+            },
+            {
+              "origin": [
+                -4.5,
+                2,
+                -4.5
+              ],
+              "size": [
+                9,
+                2,
+                9
+              ],
+              "uv": {
+                "north": {
+                  "uv_size": [
+                    9,
+                    2
+                  ],
+                  "uv": [
+                    1,
+                    12
+                  ]
+                },
+                "south": {
+                  "uv_size": [
+                    9,
+                    2
+                  ],
+                  "uv": [
+                    1,
+                    12
+                  ]
+                },
+                "west": {
+                  "uv_size": [
+                    9,
+                    2
+                  ],
+                  "uv": [
+                    1,
+                    12
+                  ]
+                },
+                "east": {
+                  "uv_size": [
+                    9,
+                    2
+                  ],
+                  "uv": [
+                    1,
+                    12
+                  ]
+                },
+                "up": {
+                  "uv_size": [
+                    9,
+                    9
+                  ],
+                  "uv": [
+                    1,
+                    1
+                  ]
+                },
+                "down": {
+                  "uv_size": [
+                    9,
+                    9
+                  ],
+                  "uv": [
+                    1,
+                    1
+                  ]
+                }
+              }
+            },
+            {
+              "origin": [
+                -3.5,
+                4,
+                -3.5
+              ],
+              "size": [
+                7,
+                2,
+                7
+              ],
+              "uv": {
+                "north": {
+                  "uv_size": [
+                    7,
+                    2
+                  ],
+                  "uv": [
+                    12,
+                    12
+                  ]
+                },
+                "south": {
+                  "uv_size": [
+                    7,
+                    2
+                  ],
+                  "uv": [
+                    12,
+                    12
+                  ]
+                },
+                "west": {
+                  "uv_size": [
+                    7,
+                    2
+                  ],
+                  "uv": [
+                    12,
+                    12
+                  ]
+                },
+                "east": {
+                  "uv_size": [
+                    7,
+                    2
+                  ],
+                  "uv": [
+                    12,
+                    12
+                  ]
+                },
+                "up": {
+                  "uv_size": [
+                    7,
+                    7
+                  ],
+                  "uv": [
+                    12,
+                    1
+                  ]
+                },
+                "down": {
+                  "uv_size": [
+                    7,
+                    7
+                  ],
+                  "uv": [
+                    12,
+                    1
+                  ]
+                }
+              }
+            },
+            {
+              "origin": [
+                -2,
+                6,
+                -2
+              ],
+              "size": [
+                4,
+                2,
+                4
+              ],
+              "uv": {
+                "north": {
+                  "uv_size": [
+                    4,
+                    2
+                  ],
+                  "uv": [
+                    21,
+                    12
+                  ]
+                },
+                "south": {
+                  "uv_size": [
+                    4,
+                    2
+                  ],
+                  "uv": [
+                    21,
+                    12
+                  ]
+                },
+                "west": {
+                  "uv_size": [
+                    4,
+                    2
+                  ],
+                  "uv": [
+                    21,
+                    12
+                  ]
+                },
+                "east": {
+                  "uv_size": [
+                    4,
+                    2
+                  ],
+                  "uv": [
+                    21,
+                    12
+                  ]
+                },
+                "up": {
+                  "uv_size": [
+                    4,
+                    4
+                  ],
+                  "uv": [
+                    21,
+                    1
+                  ]
+                },
+                "down": {
+                  "uv_size": [
+                    4,
+                    4
+                  ],
+                  "uv": [
+                    21,
+                    1
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "moroz:host_toys",
+      "geometry": {
+        "default": "geometry.moroz_festival_host_toys"
+      },
+      "textures": {
+        "default": "textures/entity/moroz_festival_host_toys"
+      },
+      "materials": {
+        "default": "entity_alphatest",
+        "glow": "entity_emissive_alpha"
+      },
+      "render_controllers": [
+        "controller.render.moroz.body"
+      ],
+      "animations": {
+        "motion": "animation.moroz_festival_vendor.motion",
+        "work": "animation.moroz_scenehost.work",
+        "wave": "animation.moroz_scenehost.wave",
+        "idle": "animation.moroz_scenehost.idle",
+        "stride": "animation.moroz_scenehost.stride"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "motion": "q.variant == 0"
+          },
+          {
+            "work": "q.variant == 2"
+          },
+          {
+            "wave": "q.variant == 3"
+          },
+          {
+            "idle": "q.variant == 4"
+          },
+          {
+            "stride": "q.variant == 5"
+          }
+        ]
+      }
+    }
+  }
+}

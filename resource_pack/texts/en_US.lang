@@ -286,3 +286,23 @@ item.moroz:hat_berry.name=Rowan Night Hat
 item.moroz:coat_berry.name=Rowan Night Coat
 item.moroz:hat_pine.name=Fir Carnival Hat
 item.moroz:coat_pine.name=Fir Carnival Coat
+
+entity.moroz:host_station.name=Проводник Семён
+
+entity.moroz:host_observatory.name=Астроном Ася
+
+entity.moroz:host_circus.name=Фокусник Фома
+
+entity.moroz:host_story.name=Сказочница Ульяна
+
+entity.moroz:host_melody.name=Музыкант Лев
+
+entity.moroz:host_rental.name=Мастер коньков Яша
+
+entity.moroz:host_toys.name=Мастерица Марфа
+
+entity.moroz:host_ginger.name=Пекарь Алёна
+
+entity.moroz:host_citrus.name=Лавочница Злата
+
+entity.moroz:host_bath.name=Банщик Егор

@@ -1,3 +1,5 @@
+import {sceneAt} from './theatre.js'
+import {signAt} from './walk.js'
 import {activate,handles,discover,guide} from "./guide5.js";
 import {fx} from "./music.js";
 import { world, system, ItemStack } from "@minecraft/server";
@@ -55,7 +57,7 @@ world.afterEvents.playerLeave.subscribe(e => last.delete(e.playerId));
 function interact(p,b,hit,face) {
     const type=b.typeId;
     if (type===ID) return calendar(p,b,hit,face);
-    if (handles(type)) return activate(p,b);
+    if (sceneAt(p,b)||handles(type)) return activate(p,b);
     if (type==="moroz:samovar") fx(p,"kettle");
     if (canSit(type)) return sit(p,b);
     if (canUse(type)) return useItem(p,b);
@@ -92,9 +94,15 @@ world.beforeEvents.playerInteractWithBlock.subscribe(e => {
         return;
     }
     if (e.itemStack) return;
+    const sign=signAt(p,b);
+    if(sign){
+        e.cancel=true;
+        if(ready(p))system.run(sign);
+        return;
+    }
     if (id.startsWith("moroz:")) system.run(()=>{try{discover(p,id)}catch{}});
     if (!(id===ID || id==="moroz:winter_mail" || id==="moroz:gift_ender" ||
-        handles(id) || canUse(id) || canSit(id) || canPlay(id) || canSwitch(id))) return;
+        sceneAt(p,b) || handles(id) || canUse(id) || canSit(id) || canPlay(id) || canSwitch(id))) return;
     if (p.isSneaking && id!==ID) return;
     e.cancel=true;
     if (!ready(p)) return;
@@ -122,7 +130,7 @@ system.runInterval(()=>{
             const mark=p.dimension.getBlock({x:0,y:60,z:-30});
             if (mark?.typeId==="minecraft:emerald_block" && p.dimension.getBlock({x:2,y:64,z:-28})?.typeId==="moroz:winter_mail") {
                 p.addTag("moroz_town");
-                p.sendMessage("§bЗимний посад §f· Нажми на окошко календаря пустой рукой. У почты получишь подсказку для поиска пяти подарков!");
+                p.sendMessage("§bЯрмарка §f· Нажми на цифру 1 на календаре. Если потеряешь книгу, коснись указателя и выбери «Книга в инвентарь».");
             }
         }
         if (!p.hasTag("moroz_town")) continue;

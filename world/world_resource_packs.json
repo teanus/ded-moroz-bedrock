@@ -1,26 +1,26 @@
 [
   {
-    "pack_id": "d2dd7a97-1ac7-5634-89a7-2a4b66611109",
-    "version": [
-      1,
-      0,
-      0
-    ]
-  },
-  {
-    "pack_id": "2e2bb7c3-61f9-585b-9ddb-2a74b07ab009",
-    "version": [
-      1,
-      0,
-      0
-    ]
-  },
-  {
-    "pack_id": "67264988-4fa6-5d7b-979c-f296a69e11f6",
+    "pack_id": "7656645d-dddc-5202-bc0c-0198f3b91e12",
     "version": [
       5,
-      0,
-      0
+      2,
+      1
+    ]
+  },
+  {
+    "pack_id": "f8c0353a-a978-5071-9bd6-cc65cb9f2be0",
+    "version": [
+      5,
+      2,
+      1
+    ]
+  },
+  {
+    "pack_id": "0fa69728-1f6d-52f4-8931-b4ea8a5ab973",
+    "version": [
+      5,
+      2,
+      1
     ]
   }
 ]

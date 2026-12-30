@@ -1,0 +1,105 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.moroz_scene_bake_flat",
+        "texture_width": 32,
+        "texture_height": 32,
+        "visible_bounds_width": 12,
+        "visible_bounds_height": 10,
+        "visible_bounds_offset": [
+          0,
+          1.5,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5.5,
+                0,
+                -4.5
+              ],
+              "size": [
+                11,
+                1.1,
+                9
+              ],
+              "uv": {
+                "north": {
+                  "uv_size": [
+                    17,
+                    2
+                  ],
+                  "uv": [
+                    1,
+                    17
+                  ]
+                },
+                "south": {
+                  "uv_size": [
+                    17,
+                    2
+                  ],
+                  "uv": [
+                    1,
+                    17
+                  ]
+                },
+                "west": {
+                  "uv_size": [
+                    14,
+                    2
+                  ],
+                  "uv": [
+                    1,
+                    21
+                  ]
+                },
+                "east": {
+                  "uv_size": [
+                    14,
+                    2
+                  ],
+                  "uv": [
+                    1,
+                    21
+                  ]
+                },
+                "up": {
+                  "uv_size": [
+                    17,
+                    14
+                  ],
+                  "uv": [
+                    1,
+                    1
+                  ]
+                },
+                "down": {
+                  "uv_size": [
+                    17,
+                    14
+                  ],
+                  "uv": [
+                    1,
+                    1
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import {configure,showHost,showBlock,programme} from './theatre.js'
 import {world,system,ItemStack,EquipmentSlot} from '@minecraft/server'
 
 import {tick,day,town,get,put,guard,loc,dist,msg,info,menu,give,take,play,particles,later,stamp,tasks,todays,credit,buy,cooldown,init,host,registerHost,travel} from './common.js'
@@ -8,20 +9,8 @@ import {events,eventName,addOrnament,launchLamp,touchOpponent,fireworks} from '.
 import {jukebox,fx} from './music.js'
 import {sit} from './seats.js'
 import {catalog,phased} from './index5.js'
-const points=[
- ['Ярмарка',0,-30],['Главная ёлка',0,-12],['Дом Деда Мороза',0,24],['Каток',-31,-2],
- ['Русская баня',-89,-61],['Пряничная фабрика',-57,-76],['Почта Деда Мороза',-26,-77],
- ['Ледяной дворец',48,-76],['Вокзал',0,-92],['Посадка на поезд',0,-111],
- ['Чайная «У самовара»',-52,78],['Зимний цирк',87,-70],['Избушка Бабы-яги',-87,-12],
- ['Обсерватория',-86,36],['Гостиница',86,-14],['Снежная арена',83,-55],['Гонки на санках',75,35],
- ['Выставка новинок',0,66],['Старая выставка',17,-21],['Мастерская игрушек',51,31],
- ['Пряничная лавка',-51,33],['Ледяной павильон',-52,-25]
-]
-function route(p){
- if(!town(p)){msg(p,'Путешествия доступны на карте «Зимний посад 5.0».');return}
- menu(p,'Карта посада','Выбери остановку. Координаты указаны в порядке X и Z. Для перемещения спешься.',
- points.map(([name,x,z])=>[name+'\n§8'+x+'  '+z+' · '+Math.round(dist(p,x,z))+' м',()=>travel(p,x,z)]))
-}
+import {routes,people,where,resume,start,card} from './walk.js'
+function route(p){routes(p)}
 function milestones(p){
  const record=get(p,'best',0)
  menu(p,'Мои открытия','§6❄ '+get(p,'flakes')+' снежинок §r· достижений '+get(p,'achievements')+'/12\n'+
@@ -93,7 +82,7 @@ function post(p){
    if(!dest){put(p,'letter',get(p,'delivered')%addresses.length);post(p);return}
    if(dist(p,dest[1],dest[2])>9){msg(p,status);return}
    put(p,'letter',-1);put(p,'delivered',get(p,'delivered')+1);stamp(p,'letter');credit(p,7,'Посылка вручена')
- }],['Маршруты',()=>route(p)]]:[])])
+ }],...(dest?[[ 'Вести к адресату',()=>start(p,['factory','tea','hut','tree'][n])]]:[]),['Маршруты',()=>route(p)]]:[])])
 }
 function maze(p){
  if(!town(p))return
@@ -105,7 +94,7 @@ function maze(p){
 }
 function hotel(p){
  const rooms=[[80,64,-1],[92,64,-1],[80,70,-1],[92,70,-1],[80,70,-7],[92,70,-7]]
- menu(p,'Гостиница «Север»','В комнате можно отдохнуть у камина. Проживание до конца дня UTC стоит 3 ❄.',rooms.map(([x,y,z],i)=>['Номер '+(i+1)+' · '+(y===64?'первый':'второй')+' этаж',()=>{
+ menu(p,'Гостиница «Север»','В комнате можно отдохнуть у камина. Проживание до конца дня UTC стоит 3 ❄.',rooms.map(([x,y,z],i)=>['№ '+(i+1)+' '+['Рябина','Льдинка','Хвойный бор','Куранты','Игрушки','Звездопад'][i]+'\n§8'+(y===64?'первый':'второй')+' этаж',()=>{
   if(!town(p))return
   buy(p,get(p,'hotelDay')===day()?0:3,()=>{
    if(p.getComponent('minecraft:riding'))return false
@@ -205,7 +194,31 @@ function stars(p){
  },j*17+1)
  info(p,'§bПосмотри на север над горизонтом')
 }
+const hosts={"host_station":["station","Проводник Семён","Перрон за залом ожидания. Садись на кольцевой поезд, а на нужной остановке нажми «Присесть».","На поезд",transport],
+"host_observatory":["observatory","Астроном Ася","Покажу, как увидеть северное сияние. Погляди на север, чуть выше горизонта.","Посмотреть на звёзды",stars],
+"host_circus":["circus","Фокусник Фома","Сейчас появятся четыре символа. Запомни их по порядку!","Повторить фокус",circus],
+"host_story":["story","Сказочница Ульяна","С дороги отдохни у огня. С какой сказки начнём?","Послушать сказку",readBook],
+"host_melody":["melody","Музыкант Лев","У каждой улицы свой напев. А здесь можно включить любой из шести.","Выбрать мелодию",jukebox],
+"host_rental":["rental","Мастер коньков Яша","Освободи слот обуви, выбери коньки и выходи на каток. Сани лучше брать снаружи.","Открыть прокат",transport],
+"host_toys":["toys","Мастерица Марфа","Покажу, что мы сделали к празднику. Выбирай подарок или костюм.","Заглянуть в лавку",shop],
+"host_ginger":["ginger","Пекарь Алёна","Подержи мой пряник! Упаковочный стол превратит его в подарок.","Испечь пряник",bake],
+"host_citrus":["citrus","Лавочница Злата","Хочешь мандарин? Выбери его в меню и сними кожуру перед едой.","Угощения",snackShop],
+"host_bath":["bath","Банщик Егор","Каменка в дальней части бани. Нажми на неё, чтобы поддать пару и восстановить здоровье.","Открыть путеводитель",guide]}
 function talk(p,role,name=''){
+ if(showHost(p,role))return
+ if(hosts[role]){
+  const [key,title,line,call,fn]=hosts[role]
+  menu(p,title,line,[[call,()=>fn(p)],['Об этом месте',()=>card(p,key)],['Кто где живёт',()=>people(p)],['Путеводитель',()=>guide(p)]])
+  return
+ }
+ if(name==='Купчиха Агата'){
+  menu(p,'Агата · гостиница «Север»','Покажу свободные комнаты. На втором этаже есть номер с игрушками и комната со звёздами.',[['Выбрать номер',()=>hotel(p)],['Лавка',()=>shop(p)],['Маршруты',()=>route(p)]])
+  return
+ }
+ if(name==='Купчиха Варвара'){
+  menu(p,'Варвара · ледяной дворец','Коснись метки у входа в лабиринт. На развилках ищи золотые звёзды.',[['Моя экспедиция',()=>maze(p)],['Лавка',()=>shop(p)],['Маршруты',()=>route(p)]])
+  return
+ }
  const names={ded:'Дед Мороз',sneg:'Снегурочка',postman:'Почтальон Федя',vendor:'Купчиха Агата',baker:'Пряничница Дарья',yaga:'Баба-яга',snowman:'Снеговик Морковкин',waiter:'Официант Степан',fox:'Лисёнок Огонёк',hare:'Заяц Пушок',squirrel:'Белочка Искра'}
  if(!names[role])return
  const options={
@@ -219,7 +232,7 @@ function talk(p,role,name=''){
   waiter:['С мороза? Выбирай, что подать.','Меню',snackShop]
  }
  const [line,title,fn]=options[role]||['Хочешь взять меня на прогулку?','Питомцы',shop]
- menu(p,name||names[role],line,[[title,()=>fn(p)],['Сдать письмо',()=>post(p)],['Гостиница',()=>hotel(p)],['Путеводитель',()=>guide(p)]])
+ menu(p,name||names[role],line,[[title,()=>fn(p)],['Письма и поручения',()=>post(p)],['Показать дорогу',()=>route(p)],['Путеводитель',()=>guide(p)]])
 }
 const actions={
  festival_board:guide,market_sign:shop,gift_exchange:events,race_start:events,snow_fort:events,prize_cup:events,festival_ticket:events,
@@ -235,11 +248,12 @@ const actions={
  riddle_book:riddle,magic_cauldron:cauldron,crystal_orb:riddle,treasure_vault:maze,maze_marker:maze,
  winter_feeder:countBirds,bird_table:countBirds,bauble_box:addOrnament,
  yard_clock:p=>fx(p,'chime'),station_clock:p=>fx(p,'chime'),snow_angel:p=>p.addEffect('slow_falling',160),
- puppet_stage:circus,ticket_counter:circus,juggling_clubs:circus,magician_hat:circus,striped_drum:circus,circus_ball:circus,
- tea_kettle:p=>{fx(p,'kettle');snackShop(p)},street_arch:route
+ puppet_stage:circus,ticket_counter:(p,b)=>town(p)&&Math.abs(b.location.x)<=10&&b.location.z<=-92?transport(p):circus(p),juggling_clubs:circus,magician_hat:circus,striped_drum:circus,circus_ball:circus,
+ tea_kettle:p=>{fx(p,'kettle');snackShop(p)},street_arch:route,trail_sign:route
 }
 export function handles(id){const k=id.slice(6);return id.startsWith('moroz:')&&(phases.has(k)||typeof actions[k]==='function')}
 export function activate(p,b){
+ if(showBlock(p,b))return
  const k=b.typeId.slice(6)
  if(phases.has(k)){
    animate(b,['fairy_lights','aquarium','retro_tv','snow_lamp'].includes(k)?60:13)
@@ -254,9 +268,15 @@ export function guide(p){
  ['Письма и пожелания',()=>post(p)],['Транспорт',()=>transport(p)],['Лавка и гардероб',()=>shop(p)],
  ['Чайная',()=>snackShop(p)],['Музыка и звуки',()=>jukebox(p)]
  ]
- if(here)arr.push(['Гостиница',()=>hotel(p)])
+ if(here){
+  arr.splice(2,0,['Кто где живёт',()=>people(p),'textures/blocks/moroz_telephone'],['Что рядом со мной?',()=>where(p),'textures/blocks/moroz_compass'])
+  arr.splice(2,0,['Шесть чудес\n§8Цирк, волшебство и ремёсла',()=>programme(p,()=>guide(p)),'textures/blocks/moroz_northern_star'])
+  const active=resume(p)
+  if(active)arr.unshift(active)
+  arr.push(['Гостиница',()=>hotel(p)])
+ }
  if(admin)arr.push(['Герои · '+(actorsLive()?'гуляют':'позируют'),()=>{if(host(p)){setActorsLive(!actorsLive());guide(p)}}])
- menu(p,'Зимний посад · 5.0','§6❄ '+get(p,'flakes')+' снежинок §r· '+get(p,'collected')+'/250 блоков\nНажимай на декор пустой рукой. Вернуться сюда можно через доску или путеводитель.',arr)
+ menu(p,'Зимний посад · 5.2.1','§6❄ '+get(p,'flakes')+' снежинок §r· '+get(p,'collected')+'/250 блоков\nОткрой «Шесть чудес» или выбери маршрут. Нажимай на таблички и предметы пустой рукой.',arr)
 }
 world.beforeEvents.worldInitialize.subscribe(e=>{
  e.itemComponentRegistry.registerCustomComponent('moroz:open_guide',{onUse({source}){later(()=>guide(source))}})
@@ -275,3 +295,11 @@ world.afterEvents.playerInteractWithEntity.subscribe(({player:p,target:t})=>{
 system.runInterval(()=>{
  for(const p of world.getAllPlayers())if(town(p))guard(()=>{registerHost(p);if(!get(p,'book_given'))init(p)})
 },60)
+
+configure({
+ hut:riddle,circus,station:transport,factory:p=>bake(p),toys:shop,post,ginger:p=>bake(p),sweets:snackShop,
+ bath:p=>{
+  const stove=p.dimension.getBlock({x:-85,y:64,z:-47})
+  if(stove?.typeId==='moroz:bath_stove')bath(p,stove)
+ }
+})

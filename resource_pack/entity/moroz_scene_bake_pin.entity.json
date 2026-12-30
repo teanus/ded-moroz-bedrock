@@ -1,0 +1,29 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "moroz:scene_bake_pin",
+      "geometry": {
+        "default": "geometry.moroz_scene_bake_pin"
+      },
+      "textures": {
+        "default": "textures/entity/moroz_scene_bake_pin"
+      },
+      "materials": {
+        "default": "entity_alphatest",
+        "glow": "entity_emissive_alpha"
+      },
+      "render_controllers": [
+        "controller.render.moroz.body"
+      ],
+      "animations": {
+        "motion": "animation.moroz_scene_bake_pin.motion"
+      },
+      "scripts": {
+        "animate": [
+          "motion"
+        ]
+      }
+    }
+  }
+}

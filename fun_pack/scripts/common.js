@@ -116,7 +116,7 @@ export function init(p){
  }
  if(!get(p,'book_given')&&give(p,'guide')){
    put(p,'book_given',true)
-   msg(p,'§6Путеводитель в инвентаре §f· используй его или доску у входа. Торговцы, события и маршруты — внутри.')
+   msg(p,'§6Путеводитель в инвентаре §f· используй его или доску у входа. Открой «Шесть чудес» и загляни на представление.')
  }
 }
 export function host(p){return p.hasTag('moroz_host')||get(world,'host','')===p.id}

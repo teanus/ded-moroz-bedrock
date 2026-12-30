@@ -8,18 +8,18 @@ const cast = [
     ["sneg","Снегурочка",[1,-10],195,5],
     ["snowman","Снеговик Морковкин",[4,-14],105,4],
     ["snowman","Снеговик Сугробкин",[-4,-14],-105,4],
-    ["postman","Почтальон Федя",streets.postman,180,4],
+    ["postman","Почтальон Федя",streets.postman,0,3],
     ["vendor","Купчиха Агата",streets.vendor,90,4],
-    ["vendor","Купчиха Варвара",streets.vendor2,180,4],
+    ["vendor","Купчиха Варвара",streets.vendor2,0,3],
     ["vendor","Купчиха Северина",[7,-21],90,2.5],
     ["vendor","Купчиха Любава",[-7,-29],-90,2.5],
     ["waiter","Официант Степан",streets.waiter,180,4],
-    ["baker","Пряничница Дарья",streets.baker,180,4],
+    ["baker","Пряничница Дарья",streets.baker,0,3],
     ["yaga","Баба-яга",streets.yaga,180,5],
     ["fox",animalNames.fox,[5,10],130,6],
     ["hare",animalNames.hare,[-10,9],-90,5],
     ["squirrel",animalNames.squirrel,[10,-9],80,6]
-].map(([role,name,coords,yaw,radius],i)=>({
+,["host_station", "Проводник Семён", [-2, -97], 0, 2.1], ["host_observatory", "Астроном Ася", [-84, 41], 180, 2.1], ["host_circus", "Фокусник Фома", [85, -75], 0, 2.1], ["host_story", "Сказочница Ульяна", [-32, 31], 180, 2.1], ["host_melody", "Музыкант Лев", [41, -39], 180, 2.1], ["host_rental", "Мастер коньков Яша", [-53, 3], 180, 2.1], ["host_toys", "Мастерица Марфа", [49, 35], 180, 2.1], ["host_ginger", "Пекарь Алёна", [36, 31], 180, 2.1], ["host_citrus", "Лавочница Злата", [-42, -35], 180, 2.1], ["host_bath", "Банщик Егор", [-87, -56], 180, 2.1]].map(([role,name,coords,yaw,radius],i)=>({
     role:String(role),name:String(name),x:Number(coords[0])+.5,y:64,z:Number(coords[1])+.5,
     yaw:Number(yaw),radius:Number(radius),tag:"mf_site_"+i
 }));
@@ -87,6 +87,7 @@ function citizen(dim,site,on){
         }
         residents.set(site.tag,e);
     }
+    if(on&&working.has(site.role))return;
     const here=e.location, gap=distance(here,site);
     if (!on){
         if (gap>.26 || e.getDynamicProperty("moroz:motion")!=="pose")stand(e,site);
@@ -183,6 +184,7 @@ world.afterEvents.playerLeave.subscribe(({playerId})=>{remove(pets.get(playerId)
 world.afterEvents.playerInteractWithEntity.subscribe(({player,target})=>{
     if(!valid(target)||!target.hasTag("mf_citizen")||!actorsLive())return;
     try{
+        if(working.has(actorRole(target)))return;
         paused.set(target.id,system.currentTick+70);
         mode(target,"pose");
         const delta=player.location, from=target.location;
@@ -228,3 +230,31 @@ system.runInterval(()=>{
         }
     }
 },20);
+
+
+// Take over only the named town resident. Manual summons and pets retain their usual AI.
+const working=new Set()
+export function poseCitizen(role,x,y,z,yaw=0,gesture='idle'){
+ if(!actorsLive())return
+ const site=cast.find(a=>a.role===role)
+ if(!site)return
+ working.add(role)
+ const e=residents.get(site.tag)
+ if(!valid(e))return
+ try{
+  const at=e.location,p={x,y,z}
+  const step=Math.hypot(at.x-x,at.z-z)
+  const pose=gesture==='idle'&&step>.038&&step<.6?'stride':gesture
+  mode(e,pose)
+  if(distance(at,p)>.012||Math.abs(e.getRotation().y-yaw)>.3){
+   e.teleport(p,{rotation:{x:0,y:(yaw+540)%360-180},keepVelocity:false})
+  }
+ }catch(err){warn(err)}
+}
+export function releaseCitizen(role){
+ if(!working.delete(role))return
+ const site=cast.find(a=>a.role===role)
+ const e=site&&residents.get(site.tag)
+ if(!valid(e))return
+ try{stand(e,site);if(actorsLive())mode(e,'walk')}catch(err){warn(err)}
+}

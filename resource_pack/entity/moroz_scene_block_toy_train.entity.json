@@ -1,0 +1,21 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "moroz:scene_block_toy_train",
+      "geometry": {
+        "default": "geometry.moroz_scene_block_toy_train"
+      },
+      "textures": {
+        "default": "textures/blocks/moroz_toy_train"
+      },
+      "materials": {
+        "default": "entity_alphatest",
+        "glow": "entity_emissive_alpha"
+      },
+      "render_controllers": [
+        "controller.render.moroz.body"
+      ]
+    }
+  }
+}

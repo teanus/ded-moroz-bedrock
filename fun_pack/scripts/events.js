@@ -314,3 +314,5 @@ export function events(p){
   ...keys.map(k=>[(get(p,'event_'+k)?'§a✓ ':'')+shows[k][0],()=>msg(p,shows[k][2])])
  ])
 }
+
+export function onCourse(p){return !!show&&["fight","race"].includes(show.id)&&show.users.has(p.id)}

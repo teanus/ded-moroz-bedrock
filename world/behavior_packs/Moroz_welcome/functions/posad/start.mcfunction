@@ -8,5 +8,5 @@ summon anexy:moroz_lamp 6 64 -18 180 0
 summon anexy:moroz_gifts -4 64 -8 180 0
 summon anexy:moroz_garland -6 67.42 -18 -90 0 anexy:l24
 setblock 0 61 -30 minecraft:stone
-title @a title §eЗимний посад 5.0
-tellraw @a {"rawtext":[{"text":"§bС Новым годом! §fВоспользуйтесь путеводителем или доской на -3 64 -31. Календарь и самовар перед вами!"}]}
+title @a title §eЗимний посад 5.2.1
+tellraw @a {"rawtext": [{"text": "§6Чудеса посада §f· Открой путеводитель и выбери «Шесть чудес». Для разговора с хозяевами и работы со станками освободи руку."}]}
