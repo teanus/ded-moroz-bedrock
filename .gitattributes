@@ -6,3 +6,7 @@ world/db/** binary
 *.dat binary
 *.jpeg binary
 *.ogg binary
+*.jpg binary
+*.webp binary
+*.mp4 binary
+*.mp3 binary
