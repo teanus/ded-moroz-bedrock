@@ -87,7 +87,8 @@
 | [Moroz_Chests.mcpack](https://github.com/teanus/ded-moroz-bedrock/releases/download/v4.0.0/Moroz_Chests.mcpack) | Только оформление сундуков |
 | [Moroz_Winter.mcpack](https://github.com/teanus/ded-moroz-bedrock/releases/download/v4.0.0/Moroz_Winter.mcpack) | Только зимняя отделка |
 | [Moroz_Catalog_120.html](https://github.com/teanus/ded-moroz-bedrock/releases/download/v4.0.0/Moroz_Catalog_120.html) | Скачайте и откройте в браузере для поиска по названию, идентификатору и ингредиентам. Каталог работает без сети. |
-| [Moroz_Blocks_120.zip](https://github.com/teanus/ded-moroz-bedrock/releases/download/v4.0.0/Moroz_Blocks_120.zip) | Распакуйте и откройте нужный проект `.bbmodel` в Blockbench. Текстуры встроены в каждый проект. |
+| [Moroz_Blockbench_129.zip](https://github.com/teanus/ded-moroz-bedrock/releases/download/v4.0.0/Moroz_Blockbench_129.zip) | Полная коллекция для Blockbench. Распакуйте ZIP и откройте проект `.bbmodel` из папки `blocks` (120 блоков) или `models` (9 моделей сцены). Текстуры встроены. |
+| [Moroz_Blocks_120.zip](https://github.com/teanus/ded-moroz-bedrock/releases/download/v4.0.0/Moroz_Blocks_120.zip) | Только 120 блоков. Все они также входят в полную коллекцию. |
 
 <details>
 <summary>Ручная установка из исходников</summary>

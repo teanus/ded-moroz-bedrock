@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://github.com/teanus/ded-moroz-bedrock/releases/download/v4.0.0/Zimniy_Posad_4.mcworld"><img src="preview/download-world.png" width="398" alt="Скачать готовый мир (.mcworld, 4,14 МБ)"></a>
   <a href="https://github.com/teanus/ded-moroz-bedrock/releases/download/v4.0.0/Ded_Moroz_4.mcaddon"><img src="preview/download-addon.png" width="398" alt="Скачать аддон без карты (.mcaddon, 3,64 МБ)"></a>
+  <a href="https://github.com/teanus/ded-moroz-bedrock/releases/download/v4.0.0/Moroz_Blockbench_129.zip"><img src="preview/download-blockbench.png" width="398" alt="Скачать все 129 моделей для Blockbench одним ZIP-архивом"></a>
 </p>
 
 **Minecraft Bedrock** · **Зимний посад 4.0** · 120 блоков · 9 моделей · 31 подарок · [Все файлы выпуска](https://github.com/teanus/ded-moroz-bedrock/releases/tag/v4.0.0)
@@ -24,7 +25,7 @@
 | [Прогуляться по посаду](https://github.com/teanus/ded-moroz-bedrock/releases/download/v4.0.0/Zimniy_Posad_4.mcworld) | Откройте файл `.mcworld` в Minecraft и выберите **«Зимний посад 4.0»**. Все шесть наборов включены. Новая карта появится как отдельный мир. [Маршрут от входа](WORLD.md#walk) |
 | [Украсить свой мир](https://github.com/teanus/ded-moroz-bedrock/releases/download/v4.0.0/Ded_Moroz_4.mcaddon) | Откройте `.mcaddon`. В настройках мира включите «Дед Мороз • Ресурсы», «Дед Мороз • Поведение» и «Дед Мороз • Интерактив». Внутри также два набора оформления. [Как подключить](INSTALL.md) |
 | [Посмотреть модели и рецепты](https://github.com/teanus/ded-moroz-bedrock/releases/download/v4.0.0/Moroz_Catalog_120.html) | Скачайте HTML-каталог и откройте в браузере. Он работает офлайн. Ищите по названию, ингредиенту или идентификатору и копируйте команды выдачи. [Версия на GitHub](BLOCKS.md) |
-| [Редактировать в Blockbench](https://github.com/teanus/ded-moroz-bedrock/releases/download/v4.0.0/Moroz_Blocks_120.zip) | В архиве 120 проектов блоков. Для персонажей, ёлки, саней и других моделей откройте [галерею исходников](MODELS.md). |
+| [Скачать все 129 моделей для Blockbench](https://github.com/teanus/ded-moroz-bedrock/releases/download/v4.0.0/Moroz_Blockbench_129.zip) | Распакуйте ZIP и откройте нужный файл `.bbmodel`. В папке `blocks` лежат [120 блоков](BLOCKS.md), в `models` — [9 моделей сцены](MODELS.md). Текстуры уже встроены. |
 
 **Совместимость.** В манифестах основных наборов указана Bedrock 1.21.40. Импорт готовой карты с шестью наборами проверен в Minecraft for Windows v26.71. Игровые действия в клиенте и отдельный импорт аддона пока не проверялись. [Установка, обновление с 3.0 и решение проблем](INSTALL.md)
 
