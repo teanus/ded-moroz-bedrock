@@ -1,3 +1,4 @@
+tickingarea add -12 74 -110 12 84 -92 posad_clock true
 summon anexy:moroz_horse -9 64 -6 120 0
 summon anexy:moroz_horse -10.6 64 -7 120 0
 summon anexy:moroz_horse -12.2 64 -8 120 0
@@ -8,5 +9,5 @@ summon anexy:moroz_lamp 6 64 -18 180 0
 summon anexy:moroz_gifts -4 64 -8 180 0
 summon anexy:moroz_garland -6 67.42 -18 -90 0 anexy:l24
 setblock 0 61 -30 minecraft:stone
-title @a title §eЗимний посад 5.2.1
+title @a title §eЗимний посад 5.3
 tellraw @a {"rawtext": [{"text": "§6Чудеса посада §f· Открой путеводитель и выбери «Шесть чудес». Для разговора с хозяевами и работы со станками освободи руку."}]}

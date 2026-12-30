@@ -1,3 +1,4 @@
+import {ringStation} from './clock53.js'
 import {configure,showHost,showBlock,programme} from './theatre.js'
 import {world,system,ItemStack,EquipmentSlot} from '@minecraft/server'
 
@@ -239,7 +240,7 @@ const actions={
  tree_stand:addOrnament,lantern_stand:launchLamp,firework_rack:fireworks,tea_counter:snackShop,table_menu:snackShop,
  vinyl_player:jukebox,music_box:jukebox,gramophone:jukebox,telephone:p=>talk(p,'ded'),toy_train:transport,
  train_stop:p=>{if(town(p)&&boardTrain(p))stamp(p,'ride');else transport(p)},conductor_cap:transport,
- railway_bell:p=>fx(p,'bells'),post_horn:p=>fx(p,'bells'),desk_calendar:p=>milestones(p),fairy_books:readBook,chess,
+ railway_bell:(p,b)=>ringStation(p,b)||fx(p,'bells'),post_horn:p=>fx(p,'bells'),desk_calendar:p=>milestones(p),fairy_books:readBook,chess,
  parcel_box:post,letter_desk:post,postcard_rack:post,mailbag:post,telescope:stars,star_map:stars,orrery:stars,
  bath_stove:bath,steam_tub:bath,bath_broom:bath,steam_bucket:bath,wash_basin:bath,
  gift_bow:shop,plush_bear:shop,ice_throne:(p,b)=>sit(p,b),rocking_chair:(p,b)=>sit(p,b),
@@ -276,7 +277,7 @@ export function guide(p){
   arr.push(['Гостиница',()=>hotel(p)])
  }
  if(admin)arr.push(['Герои · '+(actorsLive()?'гуляют':'позируют'),()=>{if(host(p)){setActorsLive(!actorsLive());guide(p)}}])
- menu(p,'Зимний посад · 5.2.1','§6❄ '+get(p,'flakes')+' снежинок §r· '+get(p,'collected')+'/250 блоков\nОткрой «Шесть чудес» или выбери маршрут. Нажимай на таблички и предметы пустой рукой.',arr)
+ menu(p,'Зимний посад · 5.3','§6❄ '+get(p,'flakes')+' снежинок §r· '+get(p,'collected')+'/250 блоков\nОткрой «Шесть чудес» или выбери маршрут. Нажимай на таблички и предметы пустой рукой.',arr)
 }
 world.beforeEvents.worldInitialize.subscribe(e=>{
  e.itemComponentRegistry.registerCustomComponent('moroz:open_guide',{onUse({source}){later(()=>guide(source))}})

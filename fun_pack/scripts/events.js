@@ -1,9 +1,10 @@
+import {towerStep,townTime,windClock,releaseClock,newYearStrike} from './clock53.js'
 import {world,system} from '@minecraft/server'
 import {guard,menu,stamp,credit,info,play,particles,later,dist,loc,day,tick,visitors,town,get,put,host,give,msg,travel} from './common.js'
 import {ride} from './transport.js'
 import {score,fx} from './music.js'
 const shows={
- clock:['Бой курантов',55,'Куранты пробьют двенадцать раз. Подойди к главной ёлке до конца отсчёта.'],
+ clock:['Бой курантов',55,'Посмотри на север от площади. На вокзале стрелки сойдутся в полночь и зажгутся двенадцать огней.'],
  storm:['Метель',95,'Ищи сияющие снежинки вокруг ёлки. Пройди сквозь них, чтобы собрать.'],
  chase:['Похищенные подарки',100,'Догони воришку на круговой дорожке у главной ёлки. Трижды нажми на него, чтобы вернуть посылки.'],
  fight:['Снежная битва',110,'Вступи через афишу. Бросай снежки в соперников на арене. Можно играть одному против мишеней.'],
@@ -61,6 +62,7 @@ function flakes(){
 }
 function begin(id){
  if(show||!shows[id])return
+ if(id==='clock')windClock()
  show={id,until:tick()+shows[id][1]*20,start:tick(),paid:new Set(),users:new Map(),points:flakes(),total:0,hp:12+Math.min(24,visitors().length*3),mob:null,stage:0}
  score(({clock:'midnight',aurora:'night',storm:'night',boss:'midnight',santa:'palace',race:'market'})[id]||'posad')
  announce('§6'+name()+' §f· '+shows[id][2]+' §bОткрой путеводитель → Афиша.')
@@ -83,6 +85,7 @@ function exchange(players,s){
 function finish(cancel=false){
  const s=show
  if(!s)return
+ if(s.id==='clock')releaseClock(cancel)
  if(!cancel){
  const players=visitors()
  if(s.id==='santa')exchange(players,s)
@@ -229,6 +232,7 @@ function actor(s,people,t){
 }
 function step(){
  const s=show,people=visitors()
+ guard(()=>towerStep(people,s?.id==='clock'?tick()-s.start:-1))
  if(!s){
   if(!people.length||!get(world,'auto',true))return
   rest-=5
@@ -241,13 +245,13 @@ function step(){
  const t=tick()-s.start
  if(left()<=0||!people.length){finish(!people.length);return}
  if(s.id==='clock'){
-   if(t<600 && t%20<5 && t>=400)for(const p of people)p.onScreenDisplay.setTitle('§e'+Math.ceil((600-t)/20),{fadeInDuration:0,stayDuration:17,fadeOutDuration:3})
+   if(t<600 && t>=400)for(const p of people)info(p,'§6До полуночи  §e'+Math.ceil((600-t)/20)+' §fсек.')
    if(t>=600 && t<1080&&s.stage<=Math.floor((t-600)/40)){
     const n=++s.stage
+    newYearStrike(people,n)
     rocket(11*Math.cos(n*2),11*Math.sin(n*2))
     for(const p of people){
-      fx(p,'chime',.73)
-      if(n===1){p.onScreenDisplay.setTitle('§6С Новым годом!');give(p,'gift_gold');prize(p,12,'Бой курантов')}
+      if(n===1){msg(p,'§6С Новым годом!');give(p,'gift_gold');prize(p,12,'Бой курантов')}
       if(dist(p,0,0)>32&&n%2)fireworks(p)
     }
    }
@@ -304,11 +308,11 @@ export function admin(p){
  ])
 }
 export function events(p){
- if(!town(p)){msg(p,'Для фестивальных событий открой мир «Зимний посад 5.0».');return}
+ if(!town(p)){msg(p,'Для фестивальных событий открой мир «Зимний посад 5.3».');return}
  const s=show, record=Number(get(world,'raceTime',0))
  const text=(s?name()+' · '+left()+' с\n'+shows[s.id][2]+(s.id==='fight'?' Мишень для одиночной игры — пол в золотом круге 83 64 -39.':''):(get(world,'auto',true)?'Следом · '+shows[keys[get(world,'program',0)%keys.length]][0]+' через '+Math.ceil(rest/20)+' с':'Ручной запуск у организатора'))+
  (record?'\nРекорд · '+get(world,'raceName','')+' · '+record.toFixed(2)+' с':'')
- menu(p,'Афиша посада',text,[
+ menu(p,'Афиша посада','§6Время посада · '+townTime()+'§r\n'+text,[
   ...(s?[[s.id==='lamps'?'Запустить фонарик':s.id==='santa'?'Выбрать посылку':'Участвовать',()=>{if(s===show)join(p)}]]:[]),
   ...(host(p)?[['§6Пульт организатора',()=>admin(p)]]:[]),
   ...keys.map(k=>[(get(p,'event_'+k)?'§a✓ ':'')+shows[k][0],()=>msg(p,shows[k][2])])

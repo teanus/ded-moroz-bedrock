@@ -2,17 +2,17 @@
 
 # Мастерская Деда Мороза
 
-**Зимний посад 5.2.1** · Minecraft Bedrock · [Интерактивный путеводитель](https://teanus.github.io/ded-moroz-bedrock/wonders.html)
+**Зимний посад 5.3** · Minecraft Bedrock · [Интерактивный путеводитель](https://teanus.github.io/ded-moroz-bedrock/wonders.html)
 
 <a href="https://teanus.github.io/ded-moroz-bedrock/wonders.html"><img src="docs/media/wonders/Hut.png" width="33%" alt="Баба-яга и кот Баюн"><img src="docs/media/wonders/Station.png" width="33%" alt="Вокзал с курантами"><img src="docs/media/wonders/Fox.png" width="33%" alt="Лисёнок на манеже"></a>
 
 <p align="center">
-  <a href="https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.2.1/Zimniy_Posad_5_2_1.mcworld"><img src="preview/download-world.png" width="398" alt="Скачать готовый мир (.mcworld, 13,56 МБ)"></a>
+  <a href="https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.3/Zimniy_Posad_5_3.mcworld"><img src="preview/download-world.png" width="398" alt="Скачать готовый мир (.mcworld, версия 5.3)"></a>
   <a href="https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Ded_Moroz_5.mcaddon"><img src="preview/download-addon.png" width="398" alt="Скачать аддон без карты (.mcaddon, 12,23 МБ)"></a>
   <a href="https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Moroz_Blockbench_285.zip"><img src="preview/download-blockbench.png" width="398" alt="Скачать все 285 моделей для Blockbench одним ZIP-архивом (6,08 МБ)"></a>
 </p>
 
-[Тизер 5.0](https://raw.githubusercontent.com/teanus/ded-moroz-bedrock/main/docs/media/teaser.mp4) · [Выпуск 5.2.1](https://github.com/teanus/ded-moroz-bedrock/releases/tag/v5.2.1) · [Каталог 250 блоков](https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Moroz_Catalog_250.html) · [Саундтрек](https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Zimniy_Posad_5_OST.mp3)
+[Тизер 5.0](https://raw.githubusercontent.com/teanus/ded-moroz-bedrock/main/docs/media/teaser.mp4) · [Выпуск 5.3](https://github.com/teanus/ded-moroz-bedrock/releases/tag/v5.3) · [Каталог 250 блоков](https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Moroz_Catalog_250.html) · [Саундтрек](https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Zimniy_Posad_5_OST.mp3)
 
 <a href="WORLD.md"><img src="preview/town.png" width="920" alt="Панорама Зимнего посада. От северного вокзала дорога ведёт через ярмарку к большой ёлке и резиденции Деда Мороза"></a>
 
@@ -24,9 +24,19 @@
 
 <a name="install"></a>
 
-## Что нового в мире 5.2.1
+## Что нового в мире 5.3
 
-[Откройте карту с маршрутами и 15 видами посада](https://teanus.github.io/ded-moroz-bedrock/wonders.html) или [скачайте путеводитель одним HTML-файлом](https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.2.1/Zimniy_Posad_5_2_1_Guide.html). В игре найдите книгу в инвентаре и выберите **«Шесть чудес»**. Посетите мастерскую, цирк, вокзал, фабрику, баню и избушку. Задержитесь в каждом месте на пять секунд, чтобы собрать шесть звёзд и получить 31 снежинку.
+**На Северном вокзале ожили куранты.** У башни два циферблата и две открытые звонницы. Стрелки показывают время посада, даже когда солнце и луна стоят на месте. Примерно раз в пять минут у башни слышен один удар.
+
+Сверьте часы с **«Афишей»**. В полночь с каждым ударом на циферблате загорается ещё один из двенадцати огней. Чтобы позвонить самим, нажмите пустой рукой на колокол в зале `5 65 -97` или на перроне `-4 64 -110`.
+
+Чтобы увидеть полночь, встаньте перед вокзалом и посмотрите вверх. Организатор может выбрать **«Путеводитель» → «Афиша» → «Пульт организатора» → «Бой курантов»**. Внизу экрана начнётся отсчёт. Стрелки сойдутся на двенадцати, колокола закачаются и прозвучат двенадцать ударов с салютом. [Где встать и как включить звук](WORLD.md#chimes)
+
+**Снег над низкими украшениями** теперь убирается автоматически. На земле и крышах он остаётся. Если вы продолжаете играть в 5.2.1, [скачайте отдельный набор для снега](https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.3/Zimniy_Posad_Snow_5_2_1.mcpack) и [активируйте его на копии мира](INSTALL.md#snow). Слои, уложенные вручную в тех же местах до установки набора, тоже могут исчезнуть. В 5.3 эта функция уже встроена.
+
+## Прогулка «Шесть чудес»
+
+[Откройте карту с маршрутами и 15 видами посада](https://teanus.github.io/ded-moroz-bedrock/wonders.html) или [скачайте путеводитель одним HTML-файлом](https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.3/Zimniy_Posad_5_3_Guide.html). В игре найдите книгу в инвентаре и выберите **«Шесть чудес»**. Посетите мастерскую, цирк, вокзал, фабрику, баню и избушку. Задержитесь в каждом месте на пять секунд, чтобы собрать шесть звёзд и получить 31 снежинку.
 
 | [Пекарня Алёны](docs/media/wonders/Bakery.png) | [Почта Феди](docs/media/wonders/Post.png) | [Пряничная лавка](docs/media/wonders/Sweets.png) |
 | --- | --- | --- |
@@ -39,7 +49,7 @@
 
 Для игры достаточно **одного** из двух файлов. Откройте его в Minecraft Bedrock без распаковки.
 
-- **[Готовый мир · 13,56 МБ](https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.2.1/Zimniy_Posad_5_2_1.mcworld)**. Выберите «Зимний посад 5.2.1» в списке миров. Все шесть наборов уже включены. В этой версии доступны город, маршруты, поезд, доставка писем, поиск тайников и фестиваль по расписанию.
+- **[Готовый мир 5.3](https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.3/Zimniy_Posad_5_3.mcworld)**. Выберите «Зимний посад 5.3» в списке миров. Все шесть наборов уже включены. В этой версии доступны город, маршруты, поезд, доставка писем, поиск тайников и фестиваль по расписанию.
 - **[Аддон без карты 5.0 · 12,23 МБ](https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Ded_Moroz_5.mcaddon)**. В настройках своего мира включите «Дед Мороз • Ресурсы», «Дед Мороз • Поведение» и «Дед Мороз • Интерактив». Оформление сундуков и зимнюю отделку можно подключить по желанию. [Как получить путеводитель и первые блоки](#commands)
 
 **Уже играете в предыдущей версии?** Новая карта появится отдельным сохранением. Постройки и прогресс останутся в старом мире. Перед обновлением аддона сделайте копию своего мира. У основных наборов сохранились прежние идентификаторы.
@@ -100,7 +110,7 @@
 
 | Событие | Что делать |
 | --- | --- |
-| Бой курантов | Встретьте полночь у главной ёлки. Оставьте ячейку для золотого подарка |
+| Бой курантов | Посмотрите на часы и звонницы вокзала или встретьте полночь у главной ёлки. Оставьте ячейку для золотого подарка |
 | Метель | Пройдите через пять голубых искр на площади |
 | Похищенные подарки | Догоните воришку и трижды нажмите на него с паузами |
 | Снежная битва | Бросайте снежки в соперников. В одиночку цельтесь в пол внутри золотого круга |
@@ -255,7 +265,7 @@
 
 ## 285 проектов для Blockbench
 
-Архив содержит модели выпуска 5.0. Новые персонажи и реквизит карты 5.2.1 доступны в [формате Bedrock](resource_pack/models/entity) с [текстурами](resource_pack/textures/entity) и [анимациями](resource_pack/animations/moroz_scene.animation.json).
+Архив содержит модели выпуска 5.0. Новые персонажи и реквизит карты 5.3 доступны в [формате Bedrock](resource_pack/models/entity) с [текстурами](resource_pack/textures/entity) и [анимациями](resource_pack/animations/moroz_scene.animation.json).
 
 **[Скачать все модели одним архивом · 6,08 МБ](https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Moroz_Blockbench_285.zip)** · [Только 250 блоков](https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Moroz_Blocks_250.zip)
 
@@ -292,7 +302,7 @@
 
 ## Совместимость и исходники
 
-В манифестах основных наборов указана минимальная версия **Minecraft Bedrock 1.21.40**. Импорт карты 5.2 с шестью наборами проверен в **Minecraft for Windows v26.71**. В 5.2.1 проверены 256 чанков, 133 таблички и 900 маршрутов. Десять событий проверены на имитации Bedrock API для одного и двух игроков.
+В манифестах основных наборов указана минимальная версия **Minecraft Bedrock 1.21.40**. Импорт карты 5.3 с шестью наборами проверен в **Minecraft for Windows v26.71**. В 5.3 проверены 256 чанков, 133 таблички и 900 маршрутов. Десять событий проверены на имитации Bedrock API для одного и двух игроков.
 
 Воспроизведение музыки и прохождение в клиенте, отдельный импорт аддона, установка на телефоне и открытие моделей в Blockbench пока не проверялись. [Установка и решение проблем](INSTALL.md)
 
@@ -312,4 +322,4 @@
 
 </details>
 
-[К началу](#install) · [Карта с координатами](preview/plan.png) · [Выпуск 5.2.1](https://github.com/teanus/ded-moroz-bedrock/releases/tag/v5.2.1)
+[К началу](#install) · [Карта с координатами](preview/plan.png) · [Выпуск 5.3](https://github.com/teanus/ded-moroz-bedrock/releases/tag/v5.3)

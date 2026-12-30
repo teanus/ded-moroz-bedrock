@@ -1,0 +1,43 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "moroz:belfry",
+      "geometry": {
+        "default": "geometry.moroz_belfry"
+      },
+      "textures": {
+        "default": "textures/entity/moroz_belfry"
+      },
+      "materials": {
+        "default": "entity_alphatest",
+        "glow": "entity_emissive_alpha"
+      },
+      "render_controllers": [
+        "controller.render.moroz.body",
+        "controller.render.moroz.lit"
+      ],
+      "animations": {
+        "ring": "animation.moroz_belfry.ring"
+      },
+      "scripts": {
+        "initialize": [
+          "v.sample = 0.0;",
+          "v.received = 0.0;"
+        ],
+        "pre_animation": [
+          "v.command = q.property('moroz:stroke');",
+          "v.received = v.command != v.sample ? q.life_time : v.received;",
+          "v.sample = v.command;",
+          "v.t = math.clamp(math.abs(v.sample) - 1.0 + 20.0 * (q.life_time - v.received), 0.0, 40.0);",
+          "v.amplitude = (v.sample < 0.0 ? -1.0 : 1.0) * (1.0 - v.t / 40.0);"
+        ],
+        "animate": [
+          {
+            "ring": "v.sample != 0.0 && v.t < 40.0"
+          }
+        ]
+      }
+    }
+  }
+}

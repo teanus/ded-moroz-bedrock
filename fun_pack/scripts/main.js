@@ -1,3 +1,4 @@
+import './snow.js'
 import {sceneAt} from './theatre.js'
 import {signAt} from './walk.js'
 import {activate,handles,discover,guide} from "./guide5.js";

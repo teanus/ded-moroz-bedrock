@@ -1,0 +1,136 @@
+// One shared mechanical clock. It advances by one festival minute every 100 ticks,
+// independently of the daylight rule. Only the original two sockets are writable.
+import {world,system} from '@minecraft/server'
+import {tick,put,get,guard,visitors,town,info,particles} from './common.js'
+import {bells} from './belfry.js'
+
+const ring=[[0,5],[3,4],[4,3],[5,0],[4,-3],[3,-4],[0,-5],[-3,-4],[-4,-3],[-5,0],[-4,3],[-3,4]]
+const gold='minecraft:gold_block',lit='minecraft:sea_lantern',hour='minecraft:red_concrete'
+const minute='minecraft:polished_deepslate',empty='minecraft:air'
+const code=(x,y)=>(x+5)*11+y+5
+function hands(time){
+ const pixels=new Map()
+ function ray(turn,r,color){
+   const a=turn*2*Math.PI
+   for(let i=1;i<=r;i++)pixels.set(code(Math.round(i*Math.sin(a)),Math.round(i*Math.cos(a))),color)
+ }
+ ray((time%60)/60,4,minute)
+ ray(time/720,2,hour)
+ return pixels
+}
+const faces=[1,-1].map(side=>({side,z:-101+side*9,old:null,frame:'',next:0}))
+function draw(dim,f,time,lights,now){
+ const frame=time+','+lights
+ if(f.frame===frame&&now<f.next)return
+ const block=(x,y)=>dim.getBlock({x:f.side*x,y:79+y,z:f.z})
+ // An unloaded half must retry, and removing a hub deliberately disables that face.
+ if(block(0,0)?.typeId!==gold||!block(-5,0)||!block(5,0))return
+ const pixels=hands(time)
+ const reconcile=now>=f.next||!f.old
+ const edits=reconcile?[]:Array.from(new Set([...f.old.keys(),...pixels.keys()]))
+ if(reconcile){
+   for(let x=-4;x<=4;x++)for(let y=-4;y<=4;y++){
+     if(x*x+y*y>0&&x*x+y*y<=21)edits.push(code(x,y))
+   }
+ }
+ for(const key of edits){
+    const b=block(Math.floor(key/11)-5,key%11-5)
+    const want=pixels.get(key)||empty
+    if(!b||b.typeId===want)continue
+    if(b.typeId===hour||b.typeId===minute||b.typeId===empty||b.typeId==='minecraft:snow_layer')b.setType(want)
+ }
+ for(let i=0;i<12;i++){
+    const [x,y]=ring[i],b=block(x,y),v=i<lights?lit:gold
+    if(b&&b.typeId!==v&&(b.typeId===gold||b.typeId===lit))b.setType(v)
+ }
+ if(reconcile)f.next=now+200
+ f.old=pixels
+ f.frame=frame
+}
+let current,previous,wind,lastPulse=-1000,pulseCount=0,litCount=0
+const dimension=()=>world.getDimension('overworld')
+function satime(){
+ if(current===undefined)current=get(world,'clockMinutes',608)
+ return current
+}
+export function townTime(){
+ const min=Math.floor(satime())%720
+ return String(Math.floor(min/60)||12).padStart(2,'0')+':'+String(min%60).padStart(2,'0')
+}
+export function windClock(){
+ const start=satime()
+ wind={start,target:start>710?1440:720}
+}
+export function releaseClock(cancel=false){
+ if(!wind)return
+ if(cancel)current=wind.start
+ wind=undefined
+ current%=720
+ put(world,'clockMinutes',current)
+ litCount=0
+ previous=tick()
+}
+function hit(group,n,festival){
+ const dim=dimension()
+ lastPulse=tick()
+ pulseCount=n
+ bells(dim,0,n)
+ for(const x of [-10.5,11.5]){
+    for(let j=0;j<10;j++){
+       const a=2*Math.PI*j/10
+       particles(dim,{x: x+2*Math.cos(a),y:75.5+.6*Math.sin(a),z:-94.5+2*Math.sin(a)},j%3?'moroz:gold':'moroz:ice')
+    }
+ }
+ for(const p of group)guard(()=>{
+   if(!get(p,'fx',true))return
+   const {x,y,z}=p.location
+   const dx=.5-x,dy=76-y,dz=-94.5-z,d=Math.hypot(dx,dy,dz)
+   if(!festival&&d>=72)return
+   // Project the direction into the audible range of each listener. Never play
+   // a second dimension-wide copy, even when several players share a platform.
+   const k=Math.min(1,4/Math.max(d,1))
+   const volume=festival ? .89-.28*Math.min(d/155,1) : .65*(1-d/72)
+   p.playSound('moroz.fx.tower',{volume,pitch:n%2 ? .94 : .93,location:{x:x+k*dx,y:y+1+k*dy,z:z+k*dz}})
+ })
+}
+export function ringStation(p,b){
+ const {x,y,z}=b.location
+ if(!town(p)||!((x===5&&y===65&&z===-97)||(x===-4&&y===64&&z===-110)))return false
+ if(wind)info(p,'§6Куранты · идёт праздничный бой')
+ else if(tick()-lastPulse<100)info(p,'§eДай звону стихнуть…')
+ else{
+   hit(visitors(),pulseCount+1,false)
+   info(p,'§6Время посада · '+townTime()+' §f✦ Звонницы над перроном')
+ }
+ return true
+}
+export function newYearStrike(group,n){
+ litCount=n
+ for(const f of faces)guard(()=>draw(dimension(),f,0,litCount,tick()))
+ hit(group,n,true)
+ for(const p of group)guard(()=>info(p,'§6'+(n===12?'С Новым годом!  ':'Куранты  ')+'§e'+n+' §fиз 12'))
+}
+export function towerStep(people,elapsed){
+ const now=tick()
+ if(!people.length){previous=undefined;return}
+ const before=satime()
+ if(wind&&elapsed>=0){
+    // Wind forwards, run down the last ten minutes over ten seconds,
+    // then keep both hands together for all twelve strokes.
+    const {start,target}=wind
+    current=elapsed<400 ? start+(target-10-start)*elapsed/400
+           :elapsed<600 ? target-10+(elapsed-400)/20 : target
+ }else if(!wind){
+    current=((Math.round(before*100)+Math.max(0,now-(previous??now)))%72000)/100
+    if(Math.floor(current/60)!==Math.floor(before/60)&&now-lastPulse>=100)hit(people,pulseCount+1,false)
+    if(Math.floor(current)!==Math.floor(before))put(world,'clockMinutes',current)
+ }
+ previous=now
+ const dim=dimension()
+ for(const f of faces)guard(()=>draw(dim,f,Math.floor(current)%720,litCount,now))
+ if(now-lastPulse>=40&&now%20<5)bells(dim,9999)
+}
+system.runInterval(()=>{
+ const elapsed=tick()-lastPulse
+ if(elapsed>0&&elapsed<=42)bells(dimension(),elapsed,pulseCount)
+},2)
