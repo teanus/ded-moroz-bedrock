@@ -1,0 +1,31 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "moroz:bells"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:stick"
+      },
+      {
+        "item": "minecraft:string"
+      },
+      {
+        "item": "minecraft:yellow_dye"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:stick"
+      }
+    ],
+    "result": {
+      "item": "moroz:bells",
+      "count": 1
+    }
+  }
+}

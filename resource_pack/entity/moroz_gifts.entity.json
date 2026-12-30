@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "anexy:moroz_gifts",
+      "geometry": {
+        "default": "geometry.moroz_gifts"
+      },
+      "textures": {
+        "default": "textures/entity/moroz_gifts"
+      },
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "render_controllers": [
+        "controller.render.moroz.body"
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "anexy:moroz_garland",
+      "geometry": {
+        "default": "geometry.moroz_garland"
+      },
+      "textures": {
+        "default": "textures/entity/moroz_garland",
+        "dim": "textures/entity/moroz_garland_dim"
+      },
+      "materials": {
+        "default": "entity_alphatest",
+        "glow": "entity_emissive_alpha"
+      },
+      "render_controllers": [
+        "controller.render.moroz.body",
+        "controller.render.moroz.a",
+        "controller.render.moroz.b"
+      ],
+      "animations": {
+        "idle": "animation.moroz_garland.idle"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ],
+        "initialize": [
+          "v.span=96;",
+          "v.rise=0;",
+          "v.count=6;",
+          "v.step=16;",
+          "v.sag=9;"
+        ],
+        "pre_animation": [
+          "v.span=8*math.clamp(q.variant,4,48);",
+          "v.rise=8*(math.clamp(q.mark_variant,0,48)-24);",
+          "v.count=math.clamp(math.round(v.span/16),2,24);",
+          "v.step=v.span/v.count;",
+          "v.sag=v.span*0.046+3;"
+        ]
+      }
+    }
+  }
+}

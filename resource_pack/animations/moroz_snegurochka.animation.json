@@ -1,0 +1,24 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.moroz_snegurochka.idle": {
+      "loop": true,
+      "bones": {
+        "lantern": {
+          "rotation": [
+            0,
+            0,
+            "math.sin(q.life_time*62)*3.5"
+          ]
+        },
+        "head": {
+          "rotation": [
+            "math.sin(q.life_time*35)*1.5",
+            "-(math.sin(q.life_time*29)*6)",
+            "math.sin(q.life_time*37)*1.5"
+          ]
+        }
+      }
+    }
+  }
+}

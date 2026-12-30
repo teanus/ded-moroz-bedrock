@@ -1,0 +1,17 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.moroz_snowman.idle": {
+      "loop": true,
+      "bones": {
+        "snow_head": {
+          "rotation": [
+            "1.6 * math.sin(q.life_time * 48)",
+            "-(8 * math.sin(q.life_time * 35))",
+            "1.8 * math.sin(q.life_time * 55)"
+          ]
+        }
+      }
+    }
+  }
+}

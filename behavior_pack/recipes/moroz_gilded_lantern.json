@@ -1,0 +1,31 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "moroz:gilded_lantern"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:torch"
+      },
+      {
+        "item": "minecraft:iron_nugget"
+      },
+      {
+        "item": "minecraft:orange_dye"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:torch"
+      }
+    ],
+    "result": {
+      "item": "moroz:gilded_lantern",
+      "count": 1
+    }
+  }
+}

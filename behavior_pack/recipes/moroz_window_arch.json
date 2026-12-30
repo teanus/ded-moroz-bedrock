@@ -1,0 +1,31 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "moroz:window_arch"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:torch"
+      },
+      {
+        "item": "minecraft:iron_nugget"
+      },
+      {
+        "item": "minecraft:brown_dye"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:torch"
+      }
+    ],
+    "result": {
+      "item": "moroz:window_arch",
+      "count": 1
+    }
+  }
+}

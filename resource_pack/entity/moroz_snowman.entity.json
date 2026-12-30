@@ -1,0 +1,28 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "anexy:moroz_snowman",
+      "geometry": {
+        "default": "geometry.moroz_snowman"
+      },
+      "textures": {
+        "default": "textures/entity/moroz_snowman"
+      },
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "render_controllers": [
+        "controller.render.moroz.body"
+      ],
+      "animations": {
+        "idle": "animation.moroz_snowman.idle"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      }
+    }
+  }
+}

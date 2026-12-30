@@ -1,0 +1,7 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_ded_moroz",
+    "metalness_emissive_roughness": "moroz_ded_moroz_mer"
+  }
+}

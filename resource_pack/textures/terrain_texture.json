@@ -1,0 +1,152 @@
+{
+  "resource_pack_name": "moroz_blocks",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "moroz_gift_red": {
+      "textures": "textures/blocks/moroz_gift_red"
+    },
+    "moroz_gift_blue": {
+      "textures": "textures/blocks/moroz_gift_blue"
+    },
+    "moroz_gift_emerald": {
+      "textures": "textures/blocks/moroz_gift_emerald"
+    },
+    "moroz_gift_violet": {
+      "textures": "textures/blocks/moroz_gift_violet"
+    },
+    "moroz_gift_gold": {
+      "textures": "textures/blocks/moroz_gift_gold"
+    },
+    "moroz_gift_ice": {
+      "textures": "textures/blocks/moroz_gift_ice"
+    },
+    "moroz_gift_ender": {
+      "textures": "textures/blocks/moroz_gift_ender"
+    },
+    "moroz_gift_berry": {
+      "textures": "textures/blocks/moroz_gift_berry"
+    },
+    "moroz_gift_tower": {
+      "textures": "textures/blocks/moroz_gift_tower"
+    },
+    "moroz_gift_pile": {
+      "textures": "textures/blocks/moroz_gift_pile"
+    },
+    "moroz_frost_lantern": {
+      "textures": "textures/blocks/moroz_frost_lantern"
+    },
+    "moroz_gilded_lantern": {
+      "textures": "textures/blocks/moroz_gilded_lantern"
+    },
+    "moroz_candle_wreath": {
+      "textures": "textures/blocks/moroz_candle_wreath"
+    },
+    "moroz_star_lamp": {
+      "textures": "textures/blocks/moroz_star_lamp"
+    },
+    "moroz_tabletop_fir": {
+      "textures": "textures/blocks/moroz_tabletop_fir"
+    },
+    "moroz_snowman_lamp": {
+      "textures": "textures/blocks/moroz_snowman_lamp"
+    },
+    "moroz_window_arch": {
+      "textures": "textures/blocks/moroz_window_arch"
+    },
+    "moroz_winter_house": {
+      "textures": "textures/blocks/moroz_winter_house"
+    },
+    "moroz_crystal_tree": {
+      "textures": "textures/blocks/moroz_crystal_tree"
+    },
+    "moroz_northern_brazier": {
+      "textures": "textures/blocks/moroz_northern_brazier"
+    },
+    "moroz_samovar": {
+      "textures": "textures/blocks/moroz_samovar"
+    },
+    "moroz_tea_tray": {
+      "textures": "textures/blocks/moroz_tea_tray"
+    },
+    "moroz_mandarins": {
+      "textures": "textures/blocks/moroz_mandarins"
+    },
+    "moroz_gingerbread": {
+      "textures": "textures/blocks/moroz_gingerbread"
+    },
+    "moroz_hot_cocoa": {
+      "textures": "textures/blocks/moroz_hot_cocoa"
+    },
+    "moroz_holiday_cake": {
+      "textures": "textures/blocks/moroz_holiday_cake"
+    },
+    "moroz_cookies": {
+      "textures": "textures/blocks/moroz_cookies"
+    },
+    "moroz_winter_mail": {
+      "textures": "textures/blocks/moroz_winter_mail"
+    },
+    "moroz_nutcracker": {
+      "textures": "textures/blocks/moroz_nutcracker"
+    },
+    "moroz_felt_boots": {
+      "textures": "textures/blocks/moroz_felt_boots"
+    },
+    "moroz_wreath": {
+      "textures": "textures/blocks/moroz_wreath"
+    },
+    "moroz_ice_star": {
+      "textures": "textures/blocks/moroz_ice_star"
+    },
+    "moroz_stockings": {
+      "textures": "textures/blocks/moroz_stockings"
+    },
+    "moroz_bells": {
+      "textures": "textures/blocks/moroz_bells"
+    },
+    "moroz_pine_swags": {
+      "textures": "textures/blocks/moroz_pine_swags"
+    },
+    "moroz_fairy_chain": {
+      "textures": "textures/blocks/moroz_fairy_chain"
+    },
+    "moroz_rug_red": {
+      "textures": "textures/blocks/moroz_rug_red"
+    },
+    "moroz_rug_blue": {
+      "textures": "textures/blocks/moroz_rug_blue"
+    },
+    "moroz_rug_spruce": {
+      "textures": "textures/blocks/moroz_rug_spruce"
+    },
+    "moroz_rug_cream": {
+      "textures": "textures/blocks/moroz_rug_cream"
+    },
+    "moroz_hearth": {
+      "textures": "textures/blocks/moroz_hearth"
+    },
+    "moroz_log_basket": {
+      "textures": "textures/blocks/moroz_log_basket"
+    },
+    "moroz_izba": {
+      "textures": "textures/blocks/moroz_izba"
+    },
+    "moroz_ginger_wall": {
+      "textures": "textures/blocks/moroz_ginger_wall"
+    },
+    "moroz_blue_tile": {
+      "textures": "textures/blocks/moroz_blue_tile"
+    },
+    "moroz_star_tile": {
+      "textures": "textures/blocks/moroz_star_tile"
+    },
+    "moroz_knit_block": {
+      "textures": "textures/blocks/moroz_knit_block"
+    },
+    "moroz_toy_shelf": {
+      "textures": "textures/blocks/moroz_toy_shelf"
+    }
+  }
+}

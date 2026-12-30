@@ -1,0 +1,994 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.moroz_garland.idle": {
+      "loop": true,
+      "bones": {
+        "cord_0": {
+          "position": [
+            0,
+            "(v.rise*(0/v.count)-4*v.sag*(0/v.count)*(1-(0/v.count)))",
+            "-v.step*0"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(1/v.count)-4*v.sag*(1/v.count)*(1-(1/v.count)))-(v.rise*(0/v.count)-4*v.sag*(0/v.count)*(1-(0/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "0<v.count",
+            "0<v.count",
+            "0<v.count ? math.sqrt(v.step*v.step+((v.rise*(1/v.count)-4*v.sag*(1/v.count)*(1-(1/v.count)))-(v.rise*(0/v.count)-4*v.sag*(0/v.count)*(1-(0/v.count))))*((v.rise*(1/v.count)-4*v.sag*(1/v.count)*(1-(1/v.count)))-(v.rise*(0/v.count)-4*v.sag*(0/v.count)*(1-(0/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_0": {
+          "position": [
+            0,
+            "((v.rise*(0/v.count)-4*v.sag*(0/v.count)*(1-(0/v.count)))+(v.rise*(1/v.count)-4*v.sag*(1/v.count)*(1-(1/v.count))))/2",
+            "-v.step*0.5"
+          ],
+          "scale": [
+            "0<v.count",
+            "0<v.count",
+            "0<v.count"
+          ]
+        },
+        "glowa_0": {
+          "position": [
+            0,
+            "((v.rise*(0/v.count)-4*v.sag*(0/v.count)*(1-(0/v.count)))+(v.rise*(1/v.count)-4*v.sag*(1/v.count)*(1-(1/v.count))))/2",
+            "-v.step*0.5"
+          ],
+          "scale": [
+            "0<v.count",
+            "0<v.count",
+            "0<v.count"
+          ]
+        },
+        "cord_1": {
+          "position": [
+            0,
+            "(v.rise*(1/v.count)-4*v.sag*(1/v.count)*(1-(1/v.count)))",
+            "-v.step*1"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(2/v.count)-4*v.sag*(2/v.count)*(1-(2/v.count)))-(v.rise*(1/v.count)-4*v.sag*(1/v.count)*(1-(1/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "1<v.count",
+            "1<v.count",
+            "1<v.count ? math.sqrt(v.step*v.step+((v.rise*(2/v.count)-4*v.sag*(2/v.count)*(1-(2/v.count)))-(v.rise*(1/v.count)-4*v.sag*(1/v.count)*(1-(1/v.count))))*((v.rise*(2/v.count)-4*v.sag*(2/v.count)*(1-(2/v.count)))-(v.rise*(1/v.count)-4*v.sag*(1/v.count)*(1-(1/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_1": {
+          "position": [
+            0,
+            "((v.rise*(1/v.count)-4*v.sag*(1/v.count)*(1-(1/v.count)))+(v.rise*(2/v.count)-4*v.sag*(2/v.count)*(1-(2/v.count))))/2",
+            "-v.step*1.5"
+          ],
+          "scale": [
+            "1<v.count",
+            "1<v.count",
+            "1<v.count"
+          ]
+        },
+        "glowb_1": {
+          "position": [
+            0,
+            "((v.rise*(1/v.count)-4*v.sag*(1/v.count)*(1-(1/v.count)))+(v.rise*(2/v.count)-4*v.sag*(2/v.count)*(1-(2/v.count))))/2",
+            "-v.step*1.5"
+          ],
+          "scale": [
+            "1<v.count",
+            "1<v.count",
+            "1<v.count"
+          ]
+        },
+        "cord_2": {
+          "position": [
+            0,
+            "(v.rise*(2/v.count)-4*v.sag*(2/v.count)*(1-(2/v.count)))",
+            "-v.step*2"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(3/v.count)-4*v.sag*(3/v.count)*(1-(3/v.count)))-(v.rise*(2/v.count)-4*v.sag*(2/v.count)*(1-(2/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "2<v.count",
+            "2<v.count",
+            "2<v.count ? math.sqrt(v.step*v.step+((v.rise*(3/v.count)-4*v.sag*(3/v.count)*(1-(3/v.count)))-(v.rise*(2/v.count)-4*v.sag*(2/v.count)*(1-(2/v.count))))*((v.rise*(3/v.count)-4*v.sag*(3/v.count)*(1-(3/v.count)))-(v.rise*(2/v.count)-4*v.sag*(2/v.count)*(1-(2/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_2": {
+          "position": [
+            0,
+            "((v.rise*(2/v.count)-4*v.sag*(2/v.count)*(1-(2/v.count)))+(v.rise*(3/v.count)-4*v.sag*(3/v.count)*(1-(3/v.count))))/2",
+            "-v.step*2.5"
+          ],
+          "scale": [
+            "2<v.count",
+            "2<v.count",
+            "2<v.count"
+          ]
+        },
+        "glowa_2": {
+          "position": [
+            0,
+            "((v.rise*(2/v.count)-4*v.sag*(2/v.count)*(1-(2/v.count)))+(v.rise*(3/v.count)-4*v.sag*(3/v.count)*(1-(3/v.count))))/2",
+            "-v.step*2.5"
+          ],
+          "scale": [
+            "2<v.count",
+            "2<v.count",
+            "2<v.count"
+          ]
+        },
+        "cord_3": {
+          "position": [
+            0,
+            "(v.rise*(3/v.count)-4*v.sag*(3/v.count)*(1-(3/v.count)))",
+            "-v.step*3"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(4/v.count)-4*v.sag*(4/v.count)*(1-(4/v.count)))-(v.rise*(3/v.count)-4*v.sag*(3/v.count)*(1-(3/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "3<v.count",
+            "3<v.count",
+            "3<v.count ? math.sqrt(v.step*v.step+((v.rise*(4/v.count)-4*v.sag*(4/v.count)*(1-(4/v.count)))-(v.rise*(3/v.count)-4*v.sag*(3/v.count)*(1-(3/v.count))))*((v.rise*(4/v.count)-4*v.sag*(4/v.count)*(1-(4/v.count)))-(v.rise*(3/v.count)-4*v.sag*(3/v.count)*(1-(3/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_3": {
+          "position": [
+            0,
+            "((v.rise*(3/v.count)-4*v.sag*(3/v.count)*(1-(3/v.count)))+(v.rise*(4/v.count)-4*v.sag*(4/v.count)*(1-(4/v.count))))/2",
+            "-v.step*3.5"
+          ],
+          "scale": [
+            "3<v.count",
+            "3<v.count",
+            "3<v.count"
+          ]
+        },
+        "glowb_3": {
+          "position": [
+            0,
+            "((v.rise*(3/v.count)-4*v.sag*(3/v.count)*(1-(3/v.count)))+(v.rise*(4/v.count)-4*v.sag*(4/v.count)*(1-(4/v.count))))/2",
+            "-v.step*3.5"
+          ],
+          "scale": [
+            "3<v.count",
+            "3<v.count",
+            "3<v.count"
+          ]
+        },
+        "cord_4": {
+          "position": [
+            0,
+            "(v.rise*(4/v.count)-4*v.sag*(4/v.count)*(1-(4/v.count)))",
+            "-v.step*4"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(5/v.count)-4*v.sag*(5/v.count)*(1-(5/v.count)))-(v.rise*(4/v.count)-4*v.sag*(4/v.count)*(1-(4/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "4<v.count",
+            "4<v.count",
+            "4<v.count ? math.sqrt(v.step*v.step+((v.rise*(5/v.count)-4*v.sag*(5/v.count)*(1-(5/v.count)))-(v.rise*(4/v.count)-4*v.sag*(4/v.count)*(1-(4/v.count))))*((v.rise*(5/v.count)-4*v.sag*(5/v.count)*(1-(5/v.count)))-(v.rise*(4/v.count)-4*v.sag*(4/v.count)*(1-(4/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_4": {
+          "position": [
+            0,
+            "((v.rise*(4/v.count)-4*v.sag*(4/v.count)*(1-(4/v.count)))+(v.rise*(5/v.count)-4*v.sag*(5/v.count)*(1-(5/v.count))))/2",
+            "-v.step*4.5"
+          ],
+          "scale": [
+            "4<v.count",
+            "4<v.count",
+            "4<v.count"
+          ]
+        },
+        "glowa_4": {
+          "position": [
+            0,
+            "((v.rise*(4/v.count)-4*v.sag*(4/v.count)*(1-(4/v.count)))+(v.rise*(5/v.count)-4*v.sag*(5/v.count)*(1-(5/v.count))))/2",
+            "-v.step*4.5"
+          ],
+          "scale": [
+            "4<v.count",
+            "4<v.count",
+            "4<v.count"
+          ]
+        },
+        "cord_5": {
+          "position": [
+            0,
+            "(v.rise*(5/v.count)-4*v.sag*(5/v.count)*(1-(5/v.count)))",
+            "-v.step*5"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(6/v.count)-4*v.sag*(6/v.count)*(1-(6/v.count)))-(v.rise*(5/v.count)-4*v.sag*(5/v.count)*(1-(5/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "5<v.count",
+            "5<v.count",
+            "5<v.count ? math.sqrt(v.step*v.step+((v.rise*(6/v.count)-4*v.sag*(6/v.count)*(1-(6/v.count)))-(v.rise*(5/v.count)-4*v.sag*(5/v.count)*(1-(5/v.count))))*((v.rise*(6/v.count)-4*v.sag*(6/v.count)*(1-(6/v.count)))-(v.rise*(5/v.count)-4*v.sag*(5/v.count)*(1-(5/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_5": {
+          "position": [
+            0,
+            "((v.rise*(5/v.count)-4*v.sag*(5/v.count)*(1-(5/v.count)))+(v.rise*(6/v.count)-4*v.sag*(6/v.count)*(1-(6/v.count))))/2",
+            "-v.step*5.5"
+          ],
+          "scale": [
+            "5<v.count",
+            "5<v.count",
+            "5<v.count"
+          ]
+        },
+        "glowb_5": {
+          "position": [
+            0,
+            "((v.rise*(5/v.count)-4*v.sag*(5/v.count)*(1-(5/v.count)))+(v.rise*(6/v.count)-4*v.sag*(6/v.count)*(1-(6/v.count))))/2",
+            "-v.step*5.5"
+          ],
+          "scale": [
+            "5<v.count",
+            "5<v.count",
+            "5<v.count"
+          ]
+        },
+        "cord_6": {
+          "position": [
+            0,
+            "(v.rise*(6/v.count)-4*v.sag*(6/v.count)*(1-(6/v.count)))",
+            "-v.step*6"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(7/v.count)-4*v.sag*(7/v.count)*(1-(7/v.count)))-(v.rise*(6/v.count)-4*v.sag*(6/v.count)*(1-(6/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "6<v.count",
+            "6<v.count",
+            "6<v.count ? math.sqrt(v.step*v.step+((v.rise*(7/v.count)-4*v.sag*(7/v.count)*(1-(7/v.count)))-(v.rise*(6/v.count)-4*v.sag*(6/v.count)*(1-(6/v.count))))*((v.rise*(7/v.count)-4*v.sag*(7/v.count)*(1-(7/v.count)))-(v.rise*(6/v.count)-4*v.sag*(6/v.count)*(1-(6/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_6": {
+          "position": [
+            0,
+            "((v.rise*(6/v.count)-4*v.sag*(6/v.count)*(1-(6/v.count)))+(v.rise*(7/v.count)-4*v.sag*(7/v.count)*(1-(7/v.count))))/2",
+            "-v.step*6.5"
+          ],
+          "scale": [
+            "6<v.count",
+            "6<v.count",
+            "6<v.count"
+          ]
+        },
+        "glowa_6": {
+          "position": [
+            0,
+            "((v.rise*(6/v.count)-4*v.sag*(6/v.count)*(1-(6/v.count)))+(v.rise*(7/v.count)-4*v.sag*(7/v.count)*(1-(7/v.count))))/2",
+            "-v.step*6.5"
+          ],
+          "scale": [
+            "6<v.count",
+            "6<v.count",
+            "6<v.count"
+          ]
+        },
+        "cord_7": {
+          "position": [
+            0,
+            "(v.rise*(7/v.count)-4*v.sag*(7/v.count)*(1-(7/v.count)))",
+            "-v.step*7"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(8/v.count)-4*v.sag*(8/v.count)*(1-(8/v.count)))-(v.rise*(7/v.count)-4*v.sag*(7/v.count)*(1-(7/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "7<v.count",
+            "7<v.count",
+            "7<v.count ? math.sqrt(v.step*v.step+((v.rise*(8/v.count)-4*v.sag*(8/v.count)*(1-(8/v.count)))-(v.rise*(7/v.count)-4*v.sag*(7/v.count)*(1-(7/v.count))))*((v.rise*(8/v.count)-4*v.sag*(8/v.count)*(1-(8/v.count)))-(v.rise*(7/v.count)-4*v.sag*(7/v.count)*(1-(7/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_7": {
+          "position": [
+            0,
+            "((v.rise*(7/v.count)-4*v.sag*(7/v.count)*(1-(7/v.count)))+(v.rise*(8/v.count)-4*v.sag*(8/v.count)*(1-(8/v.count))))/2",
+            "-v.step*7.5"
+          ],
+          "scale": [
+            "7<v.count",
+            "7<v.count",
+            "7<v.count"
+          ]
+        },
+        "glowb_7": {
+          "position": [
+            0,
+            "((v.rise*(7/v.count)-4*v.sag*(7/v.count)*(1-(7/v.count)))+(v.rise*(8/v.count)-4*v.sag*(8/v.count)*(1-(8/v.count))))/2",
+            "-v.step*7.5"
+          ],
+          "scale": [
+            "7<v.count",
+            "7<v.count",
+            "7<v.count"
+          ]
+        },
+        "cord_8": {
+          "position": [
+            0,
+            "(v.rise*(8/v.count)-4*v.sag*(8/v.count)*(1-(8/v.count)))",
+            "-v.step*8"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(9/v.count)-4*v.sag*(9/v.count)*(1-(9/v.count)))-(v.rise*(8/v.count)-4*v.sag*(8/v.count)*(1-(8/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "8<v.count",
+            "8<v.count",
+            "8<v.count ? math.sqrt(v.step*v.step+((v.rise*(9/v.count)-4*v.sag*(9/v.count)*(1-(9/v.count)))-(v.rise*(8/v.count)-4*v.sag*(8/v.count)*(1-(8/v.count))))*((v.rise*(9/v.count)-4*v.sag*(9/v.count)*(1-(9/v.count)))-(v.rise*(8/v.count)-4*v.sag*(8/v.count)*(1-(8/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_8": {
+          "position": [
+            0,
+            "((v.rise*(8/v.count)-4*v.sag*(8/v.count)*(1-(8/v.count)))+(v.rise*(9/v.count)-4*v.sag*(9/v.count)*(1-(9/v.count))))/2",
+            "-v.step*8.5"
+          ],
+          "scale": [
+            "8<v.count",
+            "8<v.count",
+            "8<v.count"
+          ]
+        },
+        "glowa_8": {
+          "position": [
+            0,
+            "((v.rise*(8/v.count)-4*v.sag*(8/v.count)*(1-(8/v.count)))+(v.rise*(9/v.count)-4*v.sag*(9/v.count)*(1-(9/v.count))))/2",
+            "-v.step*8.5"
+          ],
+          "scale": [
+            "8<v.count",
+            "8<v.count",
+            "8<v.count"
+          ]
+        },
+        "cord_9": {
+          "position": [
+            0,
+            "(v.rise*(9/v.count)-4*v.sag*(9/v.count)*(1-(9/v.count)))",
+            "-v.step*9"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(10/v.count)-4*v.sag*(10/v.count)*(1-(10/v.count)))-(v.rise*(9/v.count)-4*v.sag*(9/v.count)*(1-(9/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "9<v.count",
+            "9<v.count",
+            "9<v.count ? math.sqrt(v.step*v.step+((v.rise*(10/v.count)-4*v.sag*(10/v.count)*(1-(10/v.count)))-(v.rise*(9/v.count)-4*v.sag*(9/v.count)*(1-(9/v.count))))*((v.rise*(10/v.count)-4*v.sag*(10/v.count)*(1-(10/v.count)))-(v.rise*(9/v.count)-4*v.sag*(9/v.count)*(1-(9/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_9": {
+          "position": [
+            0,
+            "((v.rise*(9/v.count)-4*v.sag*(9/v.count)*(1-(9/v.count)))+(v.rise*(10/v.count)-4*v.sag*(10/v.count)*(1-(10/v.count))))/2",
+            "-v.step*9.5"
+          ],
+          "scale": [
+            "9<v.count",
+            "9<v.count",
+            "9<v.count"
+          ]
+        },
+        "glowb_9": {
+          "position": [
+            0,
+            "((v.rise*(9/v.count)-4*v.sag*(9/v.count)*(1-(9/v.count)))+(v.rise*(10/v.count)-4*v.sag*(10/v.count)*(1-(10/v.count))))/2",
+            "-v.step*9.5"
+          ],
+          "scale": [
+            "9<v.count",
+            "9<v.count",
+            "9<v.count"
+          ]
+        },
+        "cord_10": {
+          "position": [
+            0,
+            "(v.rise*(10/v.count)-4*v.sag*(10/v.count)*(1-(10/v.count)))",
+            "-v.step*10"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(11/v.count)-4*v.sag*(11/v.count)*(1-(11/v.count)))-(v.rise*(10/v.count)-4*v.sag*(10/v.count)*(1-(10/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "10<v.count",
+            "10<v.count",
+            "10<v.count ? math.sqrt(v.step*v.step+((v.rise*(11/v.count)-4*v.sag*(11/v.count)*(1-(11/v.count)))-(v.rise*(10/v.count)-4*v.sag*(10/v.count)*(1-(10/v.count))))*((v.rise*(11/v.count)-4*v.sag*(11/v.count)*(1-(11/v.count)))-(v.rise*(10/v.count)-4*v.sag*(10/v.count)*(1-(10/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_10": {
+          "position": [
+            0,
+            "((v.rise*(10/v.count)-4*v.sag*(10/v.count)*(1-(10/v.count)))+(v.rise*(11/v.count)-4*v.sag*(11/v.count)*(1-(11/v.count))))/2",
+            "-v.step*10.5"
+          ],
+          "scale": [
+            "10<v.count",
+            "10<v.count",
+            "10<v.count"
+          ]
+        },
+        "glowa_10": {
+          "position": [
+            0,
+            "((v.rise*(10/v.count)-4*v.sag*(10/v.count)*(1-(10/v.count)))+(v.rise*(11/v.count)-4*v.sag*(11/v.count)*(1-(11/v.count))))/2",
+            "-v.step*10.5"
+          ],
+          "scale": [
+            "10<v.count",
+            "10<v.count",
+            "10<v.count"
+          ]
+        },
+        "cord_11": {
+          "position": [
+            0,
+            "(v.rise*(11/v.count)-4*v.sag*(11/v.count)*(1-(11/v.count)))",
+            "-v.step*11"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(12/v.count)-4*v.sag*(12/v.count)*(1-(12/v.count)))-(v.rise*(11/v.count)-4*v.sag*(11/v.count)*(1-(11/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "11<v.count",
+            "11<v.count",
+            "11<v.count ? math.sqrt(v.step*v.step+((v.rise*(12/v.count)-4*v.sag*(12/v.count)*(1-(12/v.count)))-(v.rise*(11/v.count)-4*v.sag*(11/v.count)*(1-(11/v.count))))*((v.rise*(12/v.count)-4*v.sag*(12/v.count)*(1-(12/v.count)))-(v.rise*(11/v.count)-4*v.sag*(11/v.count)*(1-(11/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_11": {
+          "position": [
+            0,
+            "((v.rise*(11/v.count)-4*v.sag*(11/v.count)*(1-(11/v.count)))+(v.rise*(12/v.count)-4*v.sag*(12/v.count)*(1-(12/v.count))))/2",
+            "-v.step*11.5"
+          ],
+          "scale": [
+            "11<v.count",
+            "11<v.count",
+            "11<v.count"
+          ]
+        },
+        "glowb_11": {
+          "position": [
+            0,
+            "((v.rise*(11/v.count)-4*v.sag*(11/v.count)*(1-(11/v.count)))+(v.rise*(12/v.count)-4*v.sag*(12/v.count)*(1-(12/v.count))))/2",
+            "-v.step*11.5"
+          ],
+          "scale": [
+            "11<v.count",
+            "11<v.count",
+            "11<v.count"
+          ]
+        },
+        "cord_12": {
+          "position": [
+            0,
+            "(v.rise*(12/v.count)-4*v.sag*(12/v.count)*(1-(12/v.count)))",
+            "-v.step*12"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(13/v.count)-4*v.sag*(13/v.count)*(1-(13/v.count)))-(v.rise*(12/v.count)-4*v.sag*(12/v.count)*(1-(12/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "12<v.count",
+            "12<v.count",
+            "12<v.count ? math.sqrt(v.step*v.step+((v.rise*(13/v.count)-4*v.sag*(13/v.count)*(1-(13/v.count)))-(v.rise*(12/v.count)-4*v.sag*(12/v.count)*(1-(12/v.count))))*((v.rise*(13/v.count)-4*v.sag*(13/v.count)*(1-(13/v.count)))-(v.rise*(12/v.count)-4*v.sag*(12/v.count)*(1-(12/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_12": {
+          "position": [
+            0,
+            "((v.rise*(12/v.count)-4*v.sag*(12/v.count)*(1-(12/v.count)))+(v.rise*(13/v.count)-4*v.sag*(13/v.count)*(1-(13/v.count))))/2",
+            "-v.step*12.5"
+          ],
+          "scale": [
+            "12<v.count",
+            "12<v.count",
+            "12<v.count"
+          ]
+        },
+        "glowa_12": {
+          "position": [
+            0,
+            "((v.rise*(12/v.count)-4*v.sag*(12/v.count)*(1-(12/v.count)))+(v.rise*(13/v.count)-4*v.sag*(13/v.count)*(1-(13/v.count))))/2",
+            "-v.step*12.5"
+          ],
+          "scale": [
+            "12<v.count",
+            "12<v.count",
+            "12<v.count"
+          ]
+        },
+        "cord_13": {
+          "position": [
+            0,
+            "(v.rise*(13/v.count)-4*v.sag*(13/v.count)*(1-(13/v.count)))",
+            "-v.step*13"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(14/v.count)-4*v.sag*(14/v.count)*(1-(14/v.count)))-(v.rise*(13/v.count)-4*v.sag*(13/v.count)*(1-(13/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "13<v.count",
+            "13<v.count",
+            "13<v.count ? math.sqrt(v.step*v.step+((v.rise*(14/v.count)-4*v.sag*(14/v.count)*(1-(14/v.count)))-(v.rise*(13/v.count)-4*v.sag*(13/v.count)*(1-(13/v.count))))*((v.rise*(14/v.count)-4*v.sag*(14/v.count)*(1-(14/v.count)))-(v.rise*(13/v.count)-4*v.sag*(13/v.count)*(1-(13/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_13": {
+          "position": [
+            0,
+            "((v.rise*(13/v.count)-4*v.sag*(13/v.count)*(1-(13/v.count)))+(v.rise*(14/v.count)-4*v.sag*(14/v.count)*(1-(14/v.count))))/2",
+            "-v.step*13.5"
+          ],
+          "scale": [
+            "13<v.count",
+            "13<v.count",
+            "13<v.count"
+          ]
+        },
+        "glowb_13": {
+          "position": [
+            0,
+            "((v.rise*(13/v.count)-4*v.sag*(13/v.count)*(1-(13/v.count)))+(v.rise*(14/v.count)-4*v.sag*(14/v.count)*(1-(14/v.count))))/2",
+            "-v.step*13.5"
+          ],
+          "scale": [
+            "13<v.count",
+            "13<v.count",
+            "13<v.count"
+          ]
+        },
+        "cord_14": {
+          "position": [
+            0,
+            "(v.rise*(14/v.count)-4*v.sag*(14/v.count)*(1-(14/v.count)))",
+            "-v.step*14"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(15/v.count)-4*v.sag*(15/v.count)*(1-(15/v.count)))-(v.rise*(14/v.count)-4*v.sag*(14/v.count)*(1-(14/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "14<v.count",
+            "14<v.count",
+            "14<v.count ? math.sqrt(v.step*v.step+((v.rise*(15/v.count)-4*v.sag*(15/v.count)*(1-(15/v.count)))-(v.rise*(14/v.count)-4*v.sag*(14/v.count)*(1-(14/v.count))))*((v.rise*(15/v.count)-4*v.sag*(15/v.count)*(1-(15/v.count)))-(v.rise*(14/v.count)-4*v.sag*(14/v.count)*(1-(14/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_14": {
+          "position": [
+            0,
+            "((v.rise*(14/v.count)-4*v.sag*(14/v.count)*(1-(14/v.count)))+(v.rise*(15/v.count)-4*v.sag*(15/v.count)*(1-(15/v.count))))/2",
+            "-v.step*14.5"
+          ],
+          "scale": [
+            "14<v.count",
+            "14<v.count",
+            "14<v.count"
+          ]
+        },
+        "glowa_14": {
+          "position": [
+            0,
+            "((v.rise*(14/v.count)-4*v.sag*(14/v.count)*(1-(14/v.count)))+(v.rise*(15/v.count)-4*v.sag*(15/v.count)*(1-(15/v.count))))/2",
+            "-v.step*14.5"
+          ],
+          "scale": [
+            "14<v.count",
+            "14<v.count",
+            "14<v.count"
+          ]
+        },
+        "cord_15": {
+          "position": [
+            0,
+            "(v.rise*(15/v.count)-4*v.sag*(15/v.count)*(1-(15/v.count)))",
+            "-v.step*15"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(16/v.count)-4*v.sag*(16/v.count)*(1-(16/v.count)))-(v.rise*(15/v.count)-4*v.sag*(15/v.count)*(1-(15/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "15<v.count",
+            "15<v.count",
+            "15<v.count ? math.sqrt(v.step*v.step+((v.rise*(16/v.count)-4*v.sag*(16/v.count)*(1-(16/v.count)))-(v.rise*(15/v.count)-4*v.sag*(15/v.count)*(1-(15/v.count))))*((v.rise*(16/v.count)-4*v.sag*(16/v.count)*(1-(16/v.count)))-(v.rise*(15/v.count)-4*v.sag*(15/v.count)*(1-(15/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_15": {
+          "position": [
+            0,
+            "((v.rise*(15/v.count)-4*v.sag*(15/v.count)*(1-(15/v.count)))+(v.rise*(16/v.count)-4*v.sag*(16/v.count)*(1-(16/v.count))))/2",
+            "-v.step*15.5"
+          ],
+          "scale": [
+            "15<v.count",
+            "15<v.count",
+            "15<v.count"
+          ]
+        },
+        "glowb_15": {
+          "position": [
+            0,
+            "((v.rise*(15/v.count)-4*v.sag*(15/v.count)*(1-(15/v.count)))+(v.rise*(16/v.count)-4*v.sag*(16/v.count)*(1-(16/v.count))))/2",
+            "-v.step*15.5"
+          ],
+          "scale": [
+            "15<v.count",
+            "15<v.count",
+            "15<v.count"
+          ]
+        },
+        "cord_16": {
+          "position": [
+            0,
+            "(v.rise*(16/v.count)-4*v.sag*(16/v.count)*(1-(16/v.count)))",
+            "-v.step*16"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(17/v.count)-4*v.sag*(17/v.count)*(1-(17/v.count)))-(v.rise*(16/v.count)-4*v.sag*(16/v.count)*(1-(16/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "16<v.count",
+            "16<v.count",
+            "16<v.count ? math.sqrt(v.step*v.step+((v.rise*(17/v.count)-4*v.sag*(17/v.count)*(1-(17/v.count)))-(v.rise*(16/v.count)-4*v.sag*(16/v.count)*(1-(16/v.count))))*((v.rise*(17/v.count)-4*v.sag*(17/v.count)*(1-(17/v.count)))-(v.rise*(16/v.count)-4*v.sag*(16/v.count)*(1-(16/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_16": {
+          "position": [
+            0,
+            "((v.rise*(16/v.count)-4*v.sag*(16/v.count)*(1-(16/v.count)))+(v.rise*(17/v.count)-4*v.sag*(17/v.count)*(1-(17/v.count))))/2",
+            "-v.step*16.5"
+          ],
+          "scale": [
+            "16<v.count",
+            "16<v.count",
+            "16<v.count"
+          ]
+        },
+        "glowa_16": {
+          "position": [
+            0,
+            "((v.rise*(16/v.count)-4*v.sag*(16/v.count)*(1-(16/v.count)))+(v.rise*(17/v.count)-4*v.sag*(17/v.count)*(1-(17/v.count))))/2",
+            "-v.step*16.5"
+          ],
+          "scale": [
+            "16<v.count",
+            "16<v.count",
+            "16<v.count"
+          ]
+        },
+        "cord_17": {
+          "position": [
+            0,
+            "(v.rise*(17/v.count)-4*v.sag*(17/v.count)*(1-(17/v.count)))",
+            "-v.step*17"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(18/v.count)-4*v.sag*(18/v.count)*(1-(18/v.count)))-(v.rise*(17/v.count)-4*v.sag*(17/v.count)*(1-(17/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "17<v.count",
+            "17<v.count",
+            "17<v.count ? math.sqrt(v.step*v.step+((v.rise*(18/v.count)-4*v.sag*(18/v.count)*(1-(18/v.count)))-(v.rise*(17/v.count)-4*v.sag*(17/v.count)*(1-(17/v.count))))*((v.rise*(18/v.count)-4*v.sag*(18/v.count)*(1-(18/v.count)))-(v.rise*(17/v.count)-4*v.sag*(17/v.count)*(1-(17/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_17": {
+          "position": [
+            0,
+            "((v.rise*(17/v.count)-4*v.sag*(17/v.count)*(1-(17/v.count)))+(v.rise*(18/v.count)-4*v.sag*(18/v.count)*(1-(18/v.count))))/2",
+            "-v.step*17.5"
+          ],
+          "scale": [
+            "17<v.count",
+            "17<v.count",
+            "17<v.count"
+          ]
+        },
+        "glowb_17": {
+          "position": [
+            0,
+            "((v.rise*(17/v.count)-4*v.sag*(17/v.count)*(1-(17/v.count)))+(v.rise*(18/v.count)-4*v.sag*(18/v.count)*(1-(18/v.count))))/2",
+            "-v.step*17.5"
+          ],
+          "scale": [
+            "17<v.count",
+            "17<v.count",
+            "17<v.count"
+          ]
+        },
+        "cord_18": {
+          "position": [
+            0,
+            "(v.rise*(18/v.count)-4*v.sag*(18/v.count)*(1-(18/v.count)))",
+            "-v.step*18"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(19/v.count)-4*v.sag*(19/v.count)*(1-(19/v.count)))-(v.rise*(18/v.count)-4*v.sag*(18/v.count)*(1-(18/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "18<v.count",
+            "18<v.count",
+            "18<v.count ? math.sqrt(v.step*v.step+((v.rise*(19/v.count)-4*v.sag*(19/v.count)*(1-(19/v.count)))-(v.rise*(18/v.count)-4*v.sag*(18/v.count)*(1-(18/v.count))))*((v.rise*(19/v.count)-4*v.sag*(19/v.count)*(1-(19/v.count)))-(v.rise*(18/v.count)-4*v.sag*(18/v.count)*(1-(18/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_18": {
+          "position": [
+            0,
+            "((v.rise*(18/v.count)-4*v.sag*(18/v.count)*(1-(18/v.count)))+(v.rise*(19/v.count)-4*v.sag*(19/v.count)*(1-(19/v.count))))/2",
+            "-v.step*18.5"
+          ],
+          "scale": [
+            "18<v.count",
+            "18<v.count",
+            "18<v.count"
+          ]
+        },
+        "glowa_18": {
+          "position": [
+            0,
+            "((v.rise*(18/v.count)-4*v.sag*(18/v.count)*(1-(18/v.count)))+(v.rise*(19/v.count)-4*v.sag*(19/v.count)*(1-(19/v.count))))/2",
+            "-v.step*18.5"
+          ],
+          "scale": [
+            "18<v.count",
+            "18<v.count",
+            "18<v.count"
+          ]
+        },
+        "cord_19": {
+          "position": [
+            0,
+            "(v.rise*(19/v.count)-4*v.sag*(19/v.count)*(1-(19/v.count)))",
+            "-v.step*19"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(20/v.count)-4*v.sag*(20/v.count)*(1-(20/v.count)))-(v.rise*(19/v.count)-4*v.sag*(19/v.count)*(1-(19/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "19<v.count",
+            "19<v.count",
+            "19<v.count ? math.sqrt(v.step*v.step+((v.rise*(20/v.count)-4*v.sag*(20/v.count)*(1-(20/v.count)))-(v.rise*(19/v.count)-4*v.sag*(19/v.count)*(1-(19/v.count))))*((v.rise*(20/v.count)-4*v.sag*(20/v.count)*(1-(20/v.count)))-(v.rise*(19/v.count)-4*v.sag*(19/v.count)*(1-(19/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_19": {
+          "position": [
+            0,
+            "((v.rise*(19/v.count)-4*v.sag*(19/v.count)*(1-(19/v.count)))+(v.rise*(20/v.count)-4*v.sag*(20/v.count)*(1-(20/v.count))))/2",
+            "-v.step*19.5"
+          ],
+          "scale": [
+            "19<v.count",
+            "19<v.count",
+            "19<v.count"
+          ]
+        },
+        "glowb_19": {
+          "position": [
+            0,
+            "((v.rise*(19/v.count)-4*v.sag*(19/v.count)*(1-(19/v.count)))+(v.rise*(20/v.count)-4*v.sag*(20/v.count)*(1-(20/v.count))))/2",
+            "-v.step*19.5"
+          ],
+          "scale": [
+            "19<v.count",
+            "19<v.count",
+            "19<v.count"
+          ]
+        },
+        "cord_20": {
+          "position": [
+            0,
+            "(v.rise*(20/v.count)-4*v.sag*(20/v.count)*(1-(20/v.count)))",
+            "-v.step*20"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(21/v.count)-4*v.sag*(21/v.count)*(1-(21/v.count)))-(v.rise*(20/v.count)-4*v.sag*(20/v.count)*(1-(20/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "20<v.count",
+            "20<v.count",
+            "20<v.count ? math.sqrt(v.step*v.step+((v.rise*(21/v.count)-4*v.sag*(21/v.count)*(1-(21/v.count)))-(v.rise*(20/v.count)-4*v.sag*(20/v.count)*(1-(20/v.count))))*((v.rise*(21/v.count)-4*v.sag*(21/v.count)*(1-(21/v.count)))-(v.rise*(20/v.count)-4*v.sag*(20/v.count)*(1-(20/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_20": {
+          "position": [
+            0,
+            "((v.rise*(20/v.count)-4*v.sag*(20/v.count)*(1-(20/v.count)))+(v.rise*(21/v.count)-4*v.sag*(21/v.count)*(1-(21/v.count))))/2",
+            "-v.step*20.5"
+          ],
+          "scale": [
+            "20<v.count",
+            "20<v.count",
+            "20<v.count"
+          ]
+        },
+        "glowa_20": {
+          "position": [
+            0,
+            "((v.rise*(20/v.count)-4*v.sag*(20/v.count)*(1-(20/v.count)))+(v.rise*(21/v.count)-4*v.sag*(21/v.count)*(1-(21/v.count))))/2",
+            "-v.step*20.5"
+          ],
+          "scale": [
+            "20<v.count",
+            "20<v.count",
+            "20<v.count"
+          ]
+        },
+        "cord_21": {
+          "position": [
+            0,
+            "(v.rise*(21/v.count)-4*v.sag*(21/v.count)*(1-(21/v.count)))",
+            "-v.step*21"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(22/v.count)-4*v.sag*(22/v.count)*(1-(22/v.count)))-(v.rise*(21/v.count)-4*v.sag*(21/v.count)*(1-(21/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "21<v.count",
+            "21<v.count",
+            "21<v.count ? math.sqrt(v.step*v.step+((v.rise*(22/v.count)-4*v.sag*(22/v.count)*(1-(22/v.count)))-(v.rise*(21/v.count)-4*v.sag*(21/v.count)*(1-(21/v.count))))*((v.rise*(22/v.count)-4*v.sag*(22/v.count)*(1-(22/v.count)))-(v.rise*(21/v.count)-4*v.sag*(21/v.count)*(1-(21/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_21": {
+          "position": [
+            0,
+            "((v.rise*(21/v.count)-4*v.sag*(21/v.count)*(1-(21/v.count)))+(v.rise*(22/v.count)-4*v.sag*(22/v.count)*(1-(22/v.count))))/2",
+            "-v.step*21.5"
+          ],
+          "scale": [
+            "21<v.count",
+            "21<v.count",
+            "21<v.count"
+          ]
+        },
+        "glowb_21": {
+          "position": [
+            0,
+            "((v.rise*(21/v.count)-4*v.sag*(21/v.count)*(1-(21/v.count)))+(v.rise*(22/v.count)-4*v.sag*(22/v.count)*(1-(22/v.count))))/2",
+            "-v.step*21.5"
+          ],
+          "scale": [
+            "21<v.count",
+            "21<v.count",
+            "21<v.count"
+          ]
+        },
+        "cord_22": {
+          "position": [
+            0,
+            "(v.rise*(22/v.count)-4*v.sag*(22/v.count)*(1-(22/v.count)))",
+            "-v.step*22"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(23/v.count)-4*v.sag*(23/v.count)*(1-(23/v.count)))-(v.rise*(22/v.count)-4*v.sag*(22/v.count)*(1-(22/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "22<v.count",
+            "22<v.count",
+            "22<v.count ? math.sqrt(v.step*v.step+((v.rise*(23/v.count)-4*v.sag*(23/v.count)*(1-(23/v.count)))-(v.rise*(22/v.count)-4*v.sag*(22/v.count)*(1-(22/v.count))))*((v.rise*(23/v.count)-4*v.sag*(23/v.count)*(1-(23/v.count)))-(v.rise*(22/v.count)-4*v.sag*(22/v.count)*(1-(22/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_22": {
+          "position": [
+            0,
+            "((v.rise*(22/v.count)-4*v.sag*(22/v.count)*(1-(22/v.count)))+(v.rise*(23/v.count)-4*v.sag*(23/v.count)*(1-(23/v.count))))/2",
+            "-v.step*22.5"
+          ],
+          "scale": [
+            "22<v.count",
+            "22<v.count",
+            "22<v.count"
+          ]
+        },
+        "glowa_22": {
+          "position": [
+            0,
+            "((v.rise*(22/v.count)-4*v.sag*(22/v.count)*(1-(22/v.count)))+(v.rise*(23/v.count)-4*v.sag*(23/v.count)*(1-(23/v.count))))/2",
+            "-v.step*22.5"
+          ],
+          "scale": [
+            "22<v.count",
+            "22<v.count",
+            "22<v.count"
+          ]
+        },
+        "cord_23": {
+          "position": [
+            0,
+            "(v.rise*(23/v.count)-4*v.sag*(23/v.count)*(1-(23/v.count)))",
+            "-v.step*23"
+          ],
+          "rotation": [
+            "-math.atan2(((v.rise*(24/v.count)-4*v.sag*(24/v.count)*(1-(24/v.count)))-(v.rise*(23/v.count)-4*v.sag*(23/v.count)*(1-(23/v.count)))),v.step)",
+            0,
+            0
+          ],
+          "scale": [
+            "23<v.count",
+            "23<v.count",
+            "23<v.count ? math.sqrt(v.step*v.step+((v.rise*(24/v.count)-4*v.sag*(24/v.count)*(1-(24/v.count)))-(v.rise*(23/v.count)-4*v.sag*(23/v.count)*(1-(23/v.count))))*((v.rise*(24/v.count)-4*v.sag*(24/v.count)*(1-(24/v.count)))-(v.rise*(23/v.count)-4*v.sag*(23/v.count)*(1-(23/v.count)))))/16 : 0"
+          ]
+        },
+        "socket_23": {
+          "position": [
+            0,
+            "((v.rise*(23/v.count)-4*v.sag*(23/v.count)*(1-(23/v.count)))+(v.rise*(24/v.count)-4*v.sag*(24/v.count)*(1-(24/v.count))))/2",
+            "-v.step*23.5"
+          ],
+          "scale": [
+            "23<v.count",
+            "23<v.count",
+            "23<v.count"
+          ]
+        },
+        "glowb_23": {
+          "position": [
+            0,
+            "((v.rise*(23/v.count)-4*v.sag*(23/v.count)*(1-(23/v.count)))+(v.rise*(24/v.count)-4*v.sag*(24/v.count)*(1-(24/v.count))))/2",
+            "-v.step*23.5"
+          ],
+          "scale": [
+            "23<v.count",
+            "23<v.count",
+            "23<v.count"
+          ]
+        }
+      }
+    }
+  }
+}

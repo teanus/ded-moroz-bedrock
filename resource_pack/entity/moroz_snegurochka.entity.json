@@ -1,0 +1,30 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "anexy:snegurochka",
+      "geometry": {
+        "default": "geometry.moroz_snegurochka"
+      },
+      "textures": {
+        "default": "textures/entity/moroz_snegurochka"
+      },
+      "materials": {
+        "default": "entity_alphatest",
+        "glow": "entity_emissive_alpha"
+      },
+      "render_controllers": [
+        "controller.render.moroz.body",
+        "controller.render.moroz.lit"
+      ],
+      "animations": {
+        "idle": "animation.moroz_snegurochka.idle"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "format_version": [
+    1,
+    1,
+    0
+  ],
+  "moroz:gift_red": {
+    "sound": "cloth"
+  },
+  "moroz:gift_blue": {
+    "sound": "cloth"
+  },
+  "moroz:gift_emerald": {
+    "sound": "cloth"
+  },
+  "moroz:gift_violet": {
+    "sound": "cloth"
+  },
+  "moroz:gift_gold": {
+    "sound": "cloth"
+  },
+  "moroz:gift_ice": {
+    "sound": "cloth"
+  },
+  "moroz:gift_ender": {
+    "sound": "cloth"
+  },
+  "moroz:gift_berry": {
+    "sound": "cloth"
+  },
+  "moroz:gift_tower": {
+    "sound": "cloth"
+  },
+  "moroz:gift_pile": {
+    "sound": "cloth"
+  },
+  "moroz:frost_lantern": {
+    "sound": "metal"
+  },
+  "moroz:gilded_lantern": {
+    "sound": "metal"
+  },
+  "moroz:candle_wreath": {
+    "sound": "metal"
+  },
+  "moroz:star_lamp": {
+    "sound": "metal"
+  },
+  "moroz:tabletop_fir": {
+    "sound": "grass"
+  },
+  "moroz:snowman_lamp": {
+    "sound": "metal"
+  },
+  "moroz:window_arch": {
+    "sound": "wood"
+  },
+  "moroz:winter_house": {
+    "sound": "wood"
+  },
+  "moroz:crystal_tree": {
+    "sound": "glass"
+  },
+  "moroz:northern_brazier": {
+    "sound": "metal"
+  },
+  "moroz:samovar": {
+    "sound": "metal"
+  },
+  "moroz:tea_tray": {
+    "sound": "glass"
+  },
+  "moroz:mandarins": {
+    "sound": "wood"
+  },
+  "moroz:gingerbread": {
+    "sound": "wood"
+  },
+  "moroz:hot_cocoa": {
+    "sound": "wood"
+  },
+  "moroz:holiday_cake": {
+    "sound": "wood"
+  },
+  "moroz:cookies": {
+    "sound": "wood"
+  },
+  "moroz:winter_mail": {
+    "sound": "wood"
+  },
+  "moroz:nutcracker": {
+    "sound": "wood"
+  },
+  "moroz:felt_boots": {
+    "sound": "cloth"
+  },
+  "moroz:wreath": {
+    "sound": "grass"
+  },
+  "moroz:ice_star": {
+    "sound": "glass"
+  },
+  "moroz:stockings": {
+    "sound": "cloth"
+  },
+  "moroz:bells": {
+    "sound": "metal"
+  },
+  "moroz:pine_swags": {
+    "sound": "grass"
+  },
+  "moroz:fairy_chain": {
+    "sound": "wood"
+  },
+  "moroz:rug_red": {
+    "sound": "cloth"
+  },
+  "moroz:rug_blue": {
+    "sound": "cloth"
+  },
+  "moroz:rug_spruce": {
+    "sound": "cloth"
+  },
+  "moroz:rug_cream": {
+    "sound": "cloth"
+  },
+  "moroz:hearth": {
+    "sound": "stone"
+  },
+  "moroz:log_basket": {
+    "sound": "wood"
+  },
+  "moroz:izba": {
+    "sound": "wood"
+  },
+  "moroz:ginger_wall": {
+    "sound": "stone"
+  },
+  "moroz:blue_tile": {
+    "sound": "glass"
+  },
+  "moroz:star_tile": {
+    "sound": "glass"
+  },
+  "moroz:knit_block": {
+    "sound": "cloth"
+  },
+  "moroz:toy_shelf": {
+    "sound": "wood"
+  }
+}

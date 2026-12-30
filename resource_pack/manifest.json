@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Дед Мороз • Ресурсы",
+    "description": "48 зимних блоков, Дед Мороз и Снегурочка. Текстуры и модели",
+    "version": [
+      2,
+      0,
+      0
+    ],
+    "uuid": "67264988-4fa6-5d7b-979c-f296a69e11f6",
+    "min_engine_version": [
+      1,
+      21,
+      30
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "e9f9bb3a-4cfc-5577-aa0f-5918e3c042b1",
+      "version": [
+        2,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}

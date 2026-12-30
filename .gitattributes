@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+*.bbmodel text eol=lf linguist-generated=true
+*.geo.json linguist-generated=true

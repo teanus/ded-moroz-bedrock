@@ -1,0 +1,100 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.moroz.body": {
+      "geometry": "Geometry.default",
+      "textures": [
+        "Texture.default"
+      ],
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "part_visibility": [
+        {
+          "*": true
+        },
+        {
+          "glow*": false
+        }
+      ]
+    },
+    "controller.render.moroz.lit": {
+      "geometry": "Geometry.default",
+      "textures": [
+        "Texture.default"
+      ],
+      "materials": [
+        {
+          "*": "Material.glow"
+        }
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "glow*": true
+        }
+      ],
+      "ignore_lighting": true
+    },
+    "controller.render.moroz.a": {
+      "geometry": "Geometry.default",
+      "textures": [
+        "Array.blink[math.mod(q.life_time + 0, 3.6) < 2.35 ? 1 : 0]"
+      ],
+      "materials": [
+        {
+          "*": "Material.glow"
+        }
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "glowa*": true
+        }
+      ],
+      "ignore_lighting": true,
+      "arrays": {
+        "textures": {
+          "Array.blink": [
+            "Texture.dim",
+            "Texture.default"
+          ]
+        }
+      }
+    },
+    "controller.render.moroz.b": {
+      "geometry": "Geometry.default",
+      "textures": [
+        "Array.blink[math.mod(q.life_time + 1.8, 3.6) < 2.35 ? 1 : 0]"
+      ],
+      "materials": [
+        {
+          "*": "Material.glow"
+        }
+      ],
+      "part_visibility": [
+        {
+          "*": false
+        },
+        {
+          "glowb*": true
+        }
+      ],
+      "ignore_lighting": true,
+      "arrays": {
+        "textures": {
+          "Array.blink": [
+            "Texture.dim",
+            "Texture.default"
+          ]
+        }
+      }
+    }
+  }
+}

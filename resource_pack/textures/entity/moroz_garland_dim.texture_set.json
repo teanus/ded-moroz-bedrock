@@ -1,0 +1,7 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_garland_dim",
+    "metalness_emissive_roughness": "moroz_garland_dim_mer"
+  }
+}
