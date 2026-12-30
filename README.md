@@ -2,9 +2,12 @@
 
 # Мастерская Деда Мороза
 
-**Minecraft Bedrock** · **Зимний посад 4.0** · 120 блоков · 9 моделей · 31 подарок
+<p align="center">
+  <a href="https://github.com/teanus/ded-moroz-bedrock/releases/download/v4.0.0/Zimniy_Posad_4.mcworld"><img src="preview/download-world.png" width="398" alt="Скачать готовый мир (.mcworld, 4,14 МБ)"></a>
+  <a href="https://github.com/teanus/ded-moroz-bedrock/releases/download/v4.0.0/Ded_Moroz_4.mcaddon"><img src="preview/download-addon.png" width="398" alt="Скачать аддон без карты (.mcaddon, 3,64 МБ)"></a>
+</p>
 
-**[Скачать готовый мир](https://github.com/teanus/ded-moroz-bedrock/releases/download/v4.0.0/Zimniy_Posad_4.mcworld)**　·　**[Скачать аддон для своего мира](https://github.com/teanus/ded-moroz-bedrock/releases/download/v4.0.0/Ded_Moroz_4.mcaddon)**　·　[Все файлы выпуска](https://github.com/teanus/ded-moroz-bedrock/releases/tag/v4.0.0)
+**Minecraft Bedrock** · **Зимний посад 4.0** · 120 блоков · 9 моделей · 31 подарок · [Все файлы выпуска](https://github.com/teanus/ded-moroz-bedrock/releases/tag/v4.0.0)
 
 <a href="WORLD.md"><img src="preview/town.png" width="920" alt="Зимний посад с ярмаркой, катком, выставкой, ёлкой и резиденцией Деда Мороза"></a>
 
