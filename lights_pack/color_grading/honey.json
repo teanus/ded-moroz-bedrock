@@ -7,43 +7,14 @@
     "color_grading": {
       "midtones": {
         "contrast": [
-          1.12,
-          1.12,
-          1.12
+          1.115,
+          1.115,
+          1.115
         ],
         "gain": [
-          1.025,
+          1.02,
           1.002,
-          1.0
-        ],
-        "gamma": [
-          2.2,
-          2.2,
-          2.2
-        ],
-        "offset": [
-          0,
-          0,
-          0
-        ],
-        "saturation": [
-          1.04,
-          1.04,
-          1.04
-        ]
-      },
-      "highlights": {
-        "enabled": true,
-        "highlightsMin": 1.38,
-        "contrast": [
-          1.07,
-          1.07,
-          1.07
-        ],
-        "gain": [
-          1.03,
-          1.006,
-          0.976
+          1.012
         ],
         "gamma": [
           2.18,
@@ -56,38 +27,67 @@
           0
         ],
         "saturation": [
+          1.045,
+          1.045,
+          1.045
+        ]
+      },
+      "highlights": {
+        "enabled": true,
+        "highlightsMin": 1.38,
+        "contrast": [
           1.025,
           1.025,
           1.025
-        ]
-      },
-      "shadows": {
-        "enabled": true,
-        "shadowsMax": 0.66,
-        "contrast": [
-          1.075,
-          1.075,
-          1.075
         ],
         "gain": [
-          0.98,
           1.005,
-          1.048
+          0.99,
+          0.975
         ],
         "gamma": [
-          2.24,
-          2.24,
-          2.24
+          2.17,
+          2.17,
+          2.17
         ],
         "offset": [
-          0.001,
-          0.002,
-          0.005
+          0,
+          0,
+          0
         ],
         "saturation": [
           1.02,
           1.02,
           1.02
+        ]
+      },
+      "shadows": {
+        "enabled": true,
+        "shadowsMax": 0.62,
+        "contrast": [
+          1.055,
+          1.055,
+          1.055
+        ],
+        "gain": [
+          0.967,
+          1.005,
+          1.09
+        ],
+        "gamma": [
+          2.19,
+          2.19,
+          2.19
+        ],
+        "offset": [
+          0,
+          0,
+          0.002
+        ],
+        "saturation": [
+          1.04,
+          1.04,
+          1.04
         ]
       },
       "temperature": {

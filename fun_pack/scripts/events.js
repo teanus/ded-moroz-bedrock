@@ -1,6 +1,6 @@
 import {soloButton,playing,soloTouch,soloProjectile} from './solo.js'
 import {letterMidnight} from './letter.js'
-import {minuteOfDay,towerStep,townTime,windClock,releaseClock,newYearStrike} from './clock53.js'
+import {minuteOfDay,isTownNight,towerStep,townTime,festivalTime,windClock,releaseClock,newYearStrike} from './clock53.js'
 import {world,system} from '@minecraft/server'
 import {guard,menu,stamp,credit,info,play,particles,later,dist,loc,day,tick,visitors,town,get,put,host,give,msg,travel} from './common.js'
 import {ride} from './transport.js'
@@ -12,7 +12,7 @@ const shows={
  fight:['Снежная битва',110,'Вступи через афишу. Бросай снежки в соперников на арене. Можно играть одному против мишеней.'],
  race:['Гонки на санках',160,'На старте сядь в сани. Езжай на восток, проезжай светящиеся ворота по порядку и вернись на старт.'],
  spruce:['Нарядите ёлку',140,'Подбирайте игрушки у сияющих точек вокруг ёлки. Отнесите их к подставке на 0 64 -8. Нужно шесть.'],
- aurora:['Северное сияние',90,'Посмотри на север над площадью или в телескоп у обсерватории.'],
+ aurora:['Северное сияние',90,'С 19:00 до 05:00 посмотри на север над площадью или в телескоп у обсерватории.'],
  lamps:['Фестиваль фонариков',100,'Запускай бумажные фонарики через путеводитель или на подставке 2 64 -14.'],
  santa:['Тайный Дед Мороз',95,'Выбери подарок в меню до конца события. Посылки получат случайные участники. Если ты один, обмен пройдёт с Дедом Морозом.'],
  boss:['Снежный голем',130,'На арене бросай снежки в голема или нажимай на него с близкого расстояния. Уклоняйся от морозных волн.']
@@ -20,11 +20,19 @@ const shows={
 const keys=Object.keys(shows),course=[[101,35],[101,63],[101,91],[75,91],[75,63],[75,35]]
 let show,rest=4800
 const ordinary=keys.filter(k=>k!=='clock')
-const nextEvent=()=>ordinary[get(world,'program',0)%ordinary.length]
+function nextSlot(at){
+ const slot=get(world,'program',0)%ordinary.length
+ // Postpone a daytime aurora instead of losing it for an entire rotation.
+ if(isTownNight(at)&&get(world,'auroraPending',false)&&ordinary[slot]!=='aurora'){
+   return {id:'aurora',next:slot}
+ }
+ const index=ordinary[slot]==='aurora'&&!isTownNight(at)?(slot+1)%ordinary.length:slot
+ return {id:ordinary[index],next:(index+1)%ordinary.length,postpone:index!==slot}
+}
 const beforeParade=()=>get(world,'skipTonight',false)?2820-minuteOfDay():Math.max(0,1380-minuteOfDay())
 function scheduleText(){
  if(!get(world,'auto',true))return 'Ручной запуск у организатора'
- const next=nextEvent(),left=beforeParade()
+ const next=nextSlot((minuteOfDay()+rest/20)%1440).id,left=beforeParade()
  if(left<=Math.ceil(rest/20)+shows[next][1]+2)return 'Шествие от резиденции в 23:00 · через '+Math.ceil(left)+' с'
  return 'Следом · '+shows[next][0]+' через '+Math.ceil(rest/20)+' с'
 }
@@ -71,14 +79,20 @@ function flakes(){
  }
  return points
 }
-function begin(id){
+function begin(id,offset=0){
  if(show||!shows[id])return
+ if(id==='aurora'&&!isTownNight()){
+   announce('Северное сияние видно только ночью, с 19:00 до 05:00 по часам посада.')
+   return
+ }
  if(id!=='clock'&&get(world,'auto',true)&&beforeParade()<=shows[id][1]+2){
    announce('Скоро шествие. Дождись праздника или отключи расписание на пульте, чтобы начать другой раунд.')
    return
  }
- if(id==='clock')windClock()
- show={id,until:tick()+shows[id][1]*20,start:tick(),paid:new Set(),users:new Map(),points:flakes(),total:0,hp:12+Math.min(24,visitors().length*3),mob:null,stage:0}
+ if(id==='clock')windClock(offset)
+ const start=tick()-offset
+ const duration=id==='aurora'&&minuteOfDay()<300?Math.min(shows[id][1],300-minuteOfDay()):shows[id][1]
+ show={id,until:start+Math.ceil(duration*20),start,paid:new Set(),users:new Map(),points:flakes(),total:0,hp:12+Math.min(24,visitors().length*3),mob:null,stage:0}
  score(({clock:'midnight',aurora:'night',storm:'night',boss:'midnight',santa:'palace',race:'market'})[id]||'posad')
  announce('§6'+name()+' §f· '+shows[id][2]+' §bОткрой путеводитель → Афиша.')
 }
@@ -151,7 +165,7 @@ function join(p){
   menu(p,name(),'Выбери одну бесплатную посылку для другого участника. До конца обмена оставайся в мире.',[
     ...[['gift_red','Алая звезда'],['plush_bear','Плюшевый мишка'],['toy_train','Паровозик'],['amber_tea','Янтарный чай']].map(([k,v])=>[v,()=>{if(token===show){u.gift=k;msg(p,'Подарок упакован · '+v)}}])])
  }else if(id==='lamps')launchLamp(p)
- else if(id==='aurora'){travel(p,-86,36);prize(p,8,'Звёздный вечер')}
+ else if(id==='aurora'){if(isTownNight()){travel(p,-86,36);prize(p,8,'Звёздный вечер')}}
  else if(dist(p,0,0)>16)travel(p,0,-12)
 }
 export function launchLamp(p){
@@ -250,19 +264,37 @@ function actor(s,people,t){
  }
 }
 function step(){
- const s=show,people=visitors()
- guard(()=>towerStep(people,s?.id==='clock'?tick()-s.start:-1))
- if(!s){
-  if(!people.length||!get(world,'auto',true))return
-  if(beforeParade()===0){begin('clock');return}
+ const people=visitors()
+ const changed=guard(()=>towerStep(people,show?.id==='clock'?tick()-show.start:-1))
+ if(!people.length){if(show)finish(true);return}
+ if(changed&&show?.id==='clock'){
+   const position=festivalTime()
+   if(position<0){finish(true);return}
+   show.start=tick()-position
+   show.until=show.start+Number(shows.clock[1])*20
+ }
+ if(show?.id==='aurora'&&!isTownNight())finish()
+ const m=minuteOfDay()
+ const atMidnight=changed&&m===0&&!get(world,'clockGifted',false)
+ if(show?.id!=='clock'&&get(world,'auto',true)&&(beforeParade()===0||atMidnight)){
+   if(show)finish()
+   begin('clock',atMidnight?1200:Math.round((m-1380)*20))
+ }
+ if(!show){
+  if(!get(world,'auto',true))return
   rest=Math.max(0,rest-5)
-  if(!rest&&!people.every(playing)&&beforeParade()>shows[nextEvent()][1]+2){
-   begin(nextEvent());put(world,'program',(get(world,'program',0)+1)%ordinary.length)
+  if(rest||people.every(playing))return
+  const slot=nextSlot(m)
+  if(beforeParade()>shows[slot.id][1]+2){
+   begin(slot.id)
+   put(world,'program',slot.next)
+   if(slot.postpone||slot.id==='aurora')put(world,'auroraPending',!!slot.postpone)
   }
   return
  }
+ const s=show
  const t=tick()-s.start
- if(left()<=0||!people.length){finish(!people.length);return}
+ if(left()<=0){finish();return}
  if(s.id==='clock'){
    if(t>=480&&!s.half){s.half=true;announce('§bДед Мороз §r· Жду вас у ёлки! В «Жизни посада» можно присоединиться к шествию.')}
    if(t<1200 && t>=1000)for(const p of people)info(p,'§6До полуночи  §e'+Math.ceil((1200-t)/20)+' §fсек.')
@@ -337,7 +369,7 @@ export function admin(p){
  ])
 }
 export function events(p){
- if(!town(p)){msg(p,'Для фестивальных событий открой мир «Зимний посад 5.4».');return}
+ if(!town(p)){msg(p,'Для фестивальных событий открой мир «Зимний посад».');return}
  const s=show, record=Number(get(world,'raceTime',0))
  const text=(s?name()+' · '+left()+' с\n'+shows[s.id][2]+(s.id==='fight'?' Целься в сияющую звезду на полу в центре арены 83 64 -39.':''):scheduleText())+
  (record?'\nРекорд · '+get(world,'raceName','')+' · '+record.toFixed(2)+' с':'')

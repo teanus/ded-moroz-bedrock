@@ -1,9 +1,8 @@
 import {soloButton,solo} from './solo.js'
 import {dayBook,meetResident} from './life54.js'
-import {townTime} from './clock53.js'
+import {townTime,ringStation,isTownNight} from './clock53.js'
 import {letterAt,letterButton,configureLetter} from './letter.js'
 import {sceneAt as letterSite} from './theatre.js'
-import {ringStation} from './clock53.js'
 import {configure,showHost,showBlock,programme} from './theatre.js'
 import {world,system,ItemStack,EquipmentSlot} from '@minecraft/server'
 
@@ -193,15 +192,23 @@ function bath(p,b){
  p.addEffect('regeneration',160);stamp(p,'bath');fx(p,'kettle');info(p,'§bС лёгким паром! Восстановление на 8 с')
 }
 function stars(p){
- stamp(p,'star');p.addEffect('night_vision',700,{showParticles:false})
+ stamp(p,'star')
+ if(!isTownNight()){
+  info(p,'§bАся §f· Сияние видно с 19:00 до 05:00. Сейчас '+townTime()+'.')
+  return
+ }
  const {x,z}=p.location
- for(let j=0;j<9;j++)later(()=>{
+ // Recheck each pulse so a time command can end the observation.
+ function wave(j){
+  if(!isTownNight()||p.dimension.id!=='minecraft:overworld')return
   for(let i=-10;i<=10;i++)particles(p.dimension,{x:x+2*i,y:p.location.y+19+Math.sin(i*.5+j*.55)*3,z:z-19},i%5?'moroz:aurora':'moroz:violet')
- },j*17+1)
+  if(j<8)later(()=>wave(j+1),17)
+ }
+ later(()=>wave(0),1)
  info(p,'§bПосмотри на север над горизонтом')
 }
 const hosts={"host_station":["station","Проводник Семён","Перрон за залом ожидания. Садись на кольцевой поезд, а на нужной остановке нажми «Присесть».","На поезд",transport],
-"host_observatory":["observatory","Астроном Ася","Покажу, как увидеть северное сияние. Погляди на север, чуть выше горизонта.","Посмотреть на звёзды",stars],
+"host_observatory":["observatory","Астроном Ася","С 19:00 до 05:00 посмотри на север, чуть выше горизонта. Там появляются ленты северного сияния.","Посмотреть на звёзды",stars],
 "host_circus":["circus","Фокусник Фома","Сейчас появятся четыре символа. Запомни их по порядку!","Повторить фокус",circus],
 "host_story":["story","Сказочница Ульяна","С дороги отдохни у огня. С какой сказки начнём?","Послушать сказку",readBook],
 "host_melody":["melody","Музыкант Лев","У каждой улицы свой напев. А здесь можно включить любой из шести.","Выбрать мелодию",jukebox],
@@ -293,7 +300,7 @@ export function guide(p){
    arr.unshift(soloButton(p))
    arr.splice(4,0,['Жизнь посада\n§8'+townTime()+' · жители и шествие',()=>dayBook(p,events,guide),'textures/blocks/moroz_clock_tower'],letterButton(p))
  }
- menu(p,'Зимний посад · 5.4','§6❄ '+get(p,'flakes')+' снежинок §r· '+get(p,'collected')+'/250 блоков\n«Жизнь посада» покажет, где сейчас жители. Нажимай на таблички и предметы пустой рукой.',arr)
+ menu(p,'Зимний посад · 5.4.1','§6❄ '+get(p,'flakes')+' снежинок §r· '+get(p,'collected')+'/250 блоков\n«Жизнь посада» покажет, где сейчас жители. Нажимай на таблички и предметы пустой рукой.',arr)
 }
 world.beforeEvents.worldInitialize.subscribe(e=>{
  e.itemComponentRegistry.registerCustomComponent('moroz:open_guide',{onUse({source}){later(()=>guide(source))}})

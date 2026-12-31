@@ -1,0 +1,26 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:cubemap_settings": {
+    "description": {
+      "identifier": "teanus:winter_frost_aurora"
+    },
+    "lighting": {
+      "ambient_light_illuminance": {
+        "0.00000": 0,
+        "0.25000": 0,
+        "0.29163": 0,
+        "0.29166": 41.8,
+        "0.34000": 142.5,
+        "0.50000": 190,
+        "0.66000": 142.5,
+        "0.70833": 0,
+        "0.75000": 0,
+        "1.00000": 0
+      },
+      "sky_light_contribution": 0.0,
+      "directional_light_contribution": 0.0,
+      "affected_by_atmospheric_scattering": false,
+      "affected_by_volumetric_scattering": false
+    }
+  }
+}

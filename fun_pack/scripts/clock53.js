@@ -1,5 +1,5 @@
-// One shared mechanical clock. It advances by one festival minute every 100 ticks,
-// independently of the daylight rule. Only the original two sockets are writable.
+// One shared mechanical clock. Each festival minute takes 20 server ticks.
+// Only the original two sockets are writable.
 import {world,system} from '@minecraft/server'
 import {tick,put,get,guard,visitors,town,info,particles} from './common.js'
 import {bells} from './belfry.js'
@@ -49,11 +49,19 @@ function draw(dim,f,time,lights,now){
 }
 // Minutes on the dial are shared by the sky, the shops and the festival.
 // World time in ticks is offset from dawn, town time from midnight.
-let current,previous,wind,lastPulse=-1000,pulseCount=0,litCount=0,sky=-1
+let current,previous,wind,lastPulse=-1000,pulseCount=0,litCount=0
+let sky,displayed
+const skyTicks=m=>(18000+Math.round(Math.floor(m)*1000/60))%24000
+const dialMinutes=t=>Math.round(((t+6000)%24000)*6/5)/20
 const dimension=()=>world.getDimension('overworld')
 export function minuteOfDay(){
  if(current===undefined)current=get(world,'townMinute',1230)
  return current%1440
+}
+// UI actions can run between two tower updates. Consult the actual sky for
+// those checks. The program may also ask about a future festival minute.
+export function isTownNight(m=dialMinutes(world.getTimeOfDay())){
+ return m>=1140||m<300
 }
 export function townTime(){
  const min=Math.floor(minuteOfDay())
@@ -62,11 +70,12 @@ export function townTime(){
 export function festivalTime(){
  return wind?tick()-wind.at:-1
 }
-export function windClock(){
+export function windClock(offset=0){
  const start=minuteOfDay()
- // Manual performances can start in daylight. Fast-forward to the evening.
- wind={start,at:tick()}
- current=1380
+ if(sky===undefined)sky=world.getTimeOfDay()
+ // The organizer starts a full parade. A time command can join one in progress.
+ wind={start,at:tick()-offset}
+ current=offset>=1200?0:1380+offset/20
  put(world,'midnightSerial',get(world,'midnightSerial')+1)
 }
 export function releaseClock(cancel=false){
@@ -115,33 +124,68 @@ export function ringStation(p,b){
  return true
 }
 export function newYearStrike(group,n){
+ if(n===1)put(world,'clockGifted',true)
  litCount=n
  for(const f of faces)guard(()=>draw(dimension(),f,0,litCount,tick()))
  hit(group,n,true)
  for(const p of group)guard(()=>info(p,'§6'+(n===12?'С Новым годом!  ':'Куранты  ')+'§e'+n+' §fиз 12'))
 }
+// Check the actual sky BEFORE writing it. A command or sleep supersedes the
+// schedule, including during a manual show. Preserve non-round command values
+// until the next dial minute rather than snapping them back to its beginning.
+function followSky(now,before){
+ const raw=world.getTimeOfDay()
+ const expected=sky??skyTicks(before)
+ const natural=previous!==undefined&&raw!==expected&&world.gameRules?.doDayLightCycle&&
+   raw===(expected+now-previous)%24000
+ sky=raw
+ if(raw===expected||natural)return false
+ current=dialMinutes(raw)
+ // A rewind across midnight must not award another gift or start a second
+ // automatic performance. Leave the organizer's explicit replay available.
+ const replay=get(world,'clockGifted',false)
+ put(world,'skipTonight',replay&&current>=1380)
+ put(world,'afterParty',false)
+ if(wind){
+   if(!replay&&(current>=1380||current===0)){
+     wind.start=current
+     wind.at=now-(current===0?1200:Math.round((current-1380)*20))
+   }else{
+     wind=undefined
+     litCount=0
+   }
+ }
+ return true
+}
 export function towerStep(people,elapsed){
  const now=tick()
  if(!people.length){previous=undefined;return}
  const before=minuteOfDay()
- if(wind&&elapsed>=0){
+ const changed=followSky(now,before)
+ if(!changed&&wind&&elapsed>=0){
     current=elapsed>=1200 ? 0 : 1380+elapsed/20
- }else if(!wind){
+ }else if(!changed&&!wind){
     current=((Math.round(before*20)+Math.max(0,now-(previous??now)))%28800)/20
     if(current<before)put(world,'skipTonight',false)
     if(before<100&&current>=100)put(world,'afterParty',false)
     if(Math.floor(current/60)!==Math.floor(before/60)&&now-lastPulse>=100)hit(people,pulseCount+1,false)
-    if(Math.floor(current)!==Math.floor(before))put(world,'townMinute',current)
  }
  const light=Math.floor(current)
- if(sky!==light){
-   guard(()=>world.setTimeOfDay((18000+Math.round(light*1000/60))%24000))
-   sky=light
+ if(changed||displayed!==light){
+   if(light>=100&&light<1380&&get(world,'clockGifted',false))put(world,'clockGifted',false)
+   if(!changed){
+     const target=skyTicks(light)
+     world.setTimeOfDay(target)
+     sky=target
+   }
+   displayed=light
+   put(world,'townMinute',current)
  }
  previous=now
  const dim=dimension()
  for(const f of faces)guard(()=>draw(dim,f,Math.floor(current)%720,litCount,now))
  if(now-lastPulse>=40&&now%20<5)bells(dim,9999)
+ return changed
 }
 system.runInterval(()=>{
  const elapsed=tick()-lastPulse
