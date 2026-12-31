@@ -12,7 +12,7 @@
   <a href="https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Moroz_Blockbench_285.zip"><img src="preview/download-blockbench.png" width="398" alt="Скачать все 285 моделей для Blockbench одним ZIP-архивом (6,08 МБ)"></a>
 </p>
 
-[Тизер 5.0](https://raw.githubusercontent.com/teanus/ded-moroz-bedrock/main/docs/media/teaser.mp4) · [Выпуск 5.4](https://github.com/teanus/ded-moroz-bedrock/releases/tag/v5.4) · [Каталог 250 блоков](https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Moroz_Catalog_250.html) · [Саундтрек](https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Zimniy_Posad_5_OST.mp3)
+[Выпуск 5.4](https://github.com/teanus/ded-moroz-bedrock/releases/tag/v5.4) · [Каталог 250 блоков](https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Moroz_Catalog_250.html) · [Саундтрек](https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Zimniy_Posad_5_OST.mp3)
 
 <a href="WORLD.md"><img src="preview/town.png" width="920" alt="Панорама Зимнего посада. От северного вокзала дорога ведёт через ярмарку к большой ёлке и резиденции Деда Мороза"></a>
 
