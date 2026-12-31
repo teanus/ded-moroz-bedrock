@@ -131,7 +131,7 @@ system.runInterval(()=>{
             const mark=p.dimension.getBlock({x:0,y:60,z:-30});
             if (mark?.typeId==="minecraft:emerald_block" && p.dimension.getBlock({x:2,y:64,z:-28})?.typeId==="moroz:winter_mail") {
                 p.addTag("moroz_town");
-                p.sendMessage("§bЯрмарка §f· Нажми на цифру 1 на календаре. Если потеряешь книгу, коснись указателя и выбери «Книга в инвентарь».");
+                p.sendMessage("§bЯрмарка §f· Нажми на цифру 1 на календаре. Открой в книге «Жизнь посада». В 23:00 выходи к дому Деда Мороза на 0 64 24.");
             }
         }
         if (!p.hasTag("moroz_town")) continue;

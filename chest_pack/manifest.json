@@ -1,12 +1,12 @@
 {
   "format_version": 2,
   "header": {
-    "name": "Дед Мороз • Праздничные сундуки · Посад 5.3",
+    "name": "Дед Мороз • Праздничные сундуки · Посад 5.4",
     "description": "Снежные крышки, хвоя и огни для сундуков, ловушек и эндер-сундуков",
-    "uuid": "0a0bbb39-f386-584b-9265-bc0cbfc426ef",
+    "uuid": "49ce63dc-a6ce-56df-8dc0-8d7be46c4a8b",
     "version": [
       5,
-      3,
+      4,
       0
     ],
     "min_engine_version": [
@@ -18,10 +18,10 @@
   "modules": [
     {
       "type": "resources",
-      "uuid": "c0872357-c961-5ce7-a01e-f1b3724f1cb6",
+      "uuid": "e5c874f4-48ac-59dc-ba42-c509f580c006",
       "version": [
         5,
-        3,
+        4,
         0
       ]
     }

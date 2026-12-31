@@ -17,12 +17,36 @@
         "controller.render.moroz.body"
       ],
       "animations": {
-        "motion": "animation.moroz_festival_fox.motion"
+        "motion": "animation.moroz_festival_fox.motion",
+        "parade": "animation.posad.fox.parade",
+        "salute": "animation.posad.fox.salute",
+        "dance": "animation.posad.fox.dance",
+        "look_up": "animation.posad.fox.look_up",
+        "resting": "animation.posad.fox.resting",
+        "exchange": "animation.posad.fox.exchange"
       },
       "scripts": {
         "animate": [
           {
             "motion": "q.variant == 0"
+          },
+          {
+            "parade": "q.variant == 11"
+          },
+          {
+            "salute": "q.variant == 12"
+          },
+          {
+            "dance": "q.variant == 13"
+          },
+          {
+            "look_up": "q.variant == 14"
+          },
+          {
+            "resting": "q.variant == 15"
+          },
+          {
+            "exchange": "q.variant == 16"
           }
         ]
       }

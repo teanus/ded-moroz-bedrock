@@ -18,12 +18,36 @@
         "controller.render.moroz.lit"
       ],
       "animations": {
-        "motion": "animation.moroz_festival_sneg.motion"
+        "motion": "animation.moroz_festival_sneg.motion",
+        "parade": "animation.posad.sneg.parade",
+        "salute": "animation.posad.sneg.salute",
+        "dance": "animation.posad.sneg.dance",
+        "look_up": "animation.posad.sneg.look_up",
+        "resting": "animation.posad.sneg.resting",
+        "exchange": "animation.posad.sneg.exchange"
       },
       "scripts": {
         "animate": [
           {
             "motion": "q.variant == 0"
+          },
+          {
+            "parade": "q.variant == 11"
+          },
+          {
+            "salute": "q.variant == 12"
+          },
+          {
+            "dance": "q.variant == 13"
+          },
+          {
+            "look_up": "q.variant == 14"
+          },
+          {
+            "resting": "q.variant == 15"
+          },
+          {
+            "exchange": "q.variant == 16"
           }
         ]
       }

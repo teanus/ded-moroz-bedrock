@@ -1,12 +1,12 @@
 {
   "format_version": 2,
   "header": {
-    "name": "Дед Мороз • Интерактив · Посад 5.3",
+    "name": "Дед Мороз • Интерактив · Посад 5.4",
     "description": "События, музыка, жители, транспорт, костюмы, угощения и путеводитель",
-    "uuid": "3e545914-7fe1-576c-8eab-779ddbcb089f",
+    "uuid": "65d37ffd-d9ac-5be3-88fe-ac301dff31e2",
     "version": [
       5,
-      3,
+      4,
       0
     ],
     "min_engine_version": [
@@ -18,10 +18,10 @@
   "modules": [
     {
       "type": "data",
-      "uuid": "fcb38ebe-a2c6-5268-8e96-a7b8b50542b8",
+      "uuid": "2e11885e-0702-5a10-abf0-5fca34405cf5",
       "version": [
         5,
-        3,
+        4,
         0
       ]
     },
@@ -29,20 +29,20 @@
       "type": "script",
       "language": "javascript",
       "entry": "scripts/main.js",
-      "uuid": "03efb0b7-0f7c-5ac4-889e-206727e9b5b4",
+      "uuid": "651107f6-c428-5908-a9ec-669ee97bf9a6",
       "version": [
         5,
-        3,
+        4,
         0
       ]
     }
   ],
   "dependencies": [
     {
-      "uuid": "12fb2148-7fd5-5e73-add9-91be421ed321",
+      "uuid": "6c667faf-99cd-581c-9a30-cd90a262fd32",
       "version": [
         5,
-        3,
+        4,
         0
       ]
     },

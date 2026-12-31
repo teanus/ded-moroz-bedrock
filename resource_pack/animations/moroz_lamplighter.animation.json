@@ -1,0 +1,59 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.moroz_lamplighter.rounds": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "position": [
+            0,
+            "0.52 * math.abs(v.stride)",
+            0
+          ]
+        },
+        "leg_l": {
+          "rotation": [
+            "-33.0 * v.stride",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "33.0 * v.stride",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "19.0 * v.stride",
+            0,
+            3
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-v.tilt",
+            0,
+            0
+          ]
+        },
+        "bail": {
+          "rotation": [
+            "v.tilt + v.stride * 9.0",
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-25.0 * v.lift",
+            "v.step == 4.0 ? 0.0 : math.sin(q.life_time * 52.0) * 7.0",
+            0
+          ]
+        }
+      }
+    }
+  }
+}

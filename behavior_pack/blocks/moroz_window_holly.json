@@ -13,6 +13,16 @@
           ],
           "y_rotation_offset": 180
         }
+      },
+      "states": {
+        "moroz:light": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
       }
     },
     "components": {
@@ -83,6 +93,111 @@
               -90,
               0
             ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('moroz:light') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.moroz_window_holly_twilight",
+          "minecraft:light_emission": 0,
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "moroz_window_holly",
+              "render_method": "opaque",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            },
+            "pane": {
+              "texture": "moroz_daylight",
+              "render_method": "opaque",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('moroz:light') == 2",
+        "components": {
+          "minecraft:geometry": "geometry.moroz_window_holly_twilight",
+          "minecraft:light_emission": 14,
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "moroz_window_holly",
+              "render_method": "opaque",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            },
+            "pane": {
+              "texture": "moroz_warmth",
+              "render_method": "opaque",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('moroz:light') == 3",
+        "components": {
+          "minecraft:geometry": "geometry.moroz_window_holly_twilight",
+          "minecraft:light_emission": 14,
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "moroz_window_holly",
+              "render_method": "opaque",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            },
+            "pane": {
+              "texture": "moroz_neighbour",
+              "render_method": "opaque",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('moroz:light') == 4",
+        "components": {
+          "minecraft:geometry": "geometry.moroz_window_holly_twilight",
+          "minecraft:light_emission": 14,
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "moroz_window_holly",
+              "render_method": "opaque",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            },
+            "pane": {
+              "texture": "moroz_wave",
+              "render_method": "opaque",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('moroz:light') == 5",
+        "components": {
+          "minecraft:geometry": "geometry.moroz_window_holly_twilight",
+          "minecraft:light_emission": 14,
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "moroz_window_holly",
+              "render_method": "opaque",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            },
+            "pane": {
+              "texture": "moroz_cat",
+              "render_method": "opaque",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
           }
         }
       }

@@ -87,7 +87,7 @@ function citizen(dim,site,on){
         }
         residents.set(site.tag,e);
     }
-    if(on&&working.has(site.role))return;
+    if(on&&(working.has(site.role)||journeys.has(site.tag)))return;
     const here=e.location, gap=distance(here,site);
     if (!on){
         if (gap>.26 || e.getDynamicProperty("moroz:motion")!=="pose")stand(e,site);
@@ -184,7 +184,7 @@ world.afterEvents.playerLeave.subscribe(({playerId})=>{remove(pets.get(playerId)
 world.afterEvents.playerInteractWithEntity.subscribe(({player,target})=>{
     if(!valid(target)||!target.hasTag("mf_citizen")||!actorsLive())return;
     try{
-        if(working.has(actorRole(target)))return;
+        if(working.has(actorRole(target))||journeys.has("mf_site_"+citizenNumber(target)))return;
         paused.set(target.id,system.currentTick+70);
         mode(target,"pose");
         const delta=player.location, from=target.location;
@@ -212,6 +212,7 @@ system.runInterval(()=>{
     for(const site of cast){
         try {
             const e=residents.get(site.tag);
+            if(on&&journeys.has(site.tag))continue;
             if(!near.some(p=>distance(site,p.location)<(valid(e)?46:31))){
                 if (valid(e))remove(e);
                 residents.delete(site.tag);
@@ -225,7 +226,7 @@ system.runInterval(()=>{
     turn++;
     if(turn%4===0){
         const a=residents.get(cast[2].tag),b=residents.get(cast[3].tag);
-        if(valid(a)&&valid(b)&&!paused.has(a.id)&&!paused.has(b.id)){
+        if(!journeys.has(cast[2].tag)&&valid(a)&&valid(b)&&!paused.has(a.id)&&!paused.has(b.id)){
             try{ if(turn%8===0)toss(a,b);else toss(b,a); }catch{}
         }
     }
@@ -238,6 +239,7 @@ export function poseCitizen(role,x,y,z,yaw=0,gesture='idle'){
  if(!actorsLive())return
  const site=cast.find(a=>a.role===role)
  if(!site)return
+ if(journeys.has(site.tag))return
  working.add(role)
  const e=residents.get(site.tag)
  if(!valid(e))return
@@ -254,7 +256,79 @@ export function poseCitizen(role,x,y,z,yaw=0,gesture='idle'){
 export function releaseCitizen(role){
  if(!working.delete(role))return
  const site=cast.find(a=>a.role===role)
- const e=site&&residents.get(site.tag)
+ if(!site||journeys.has(site.tag))return
+ const e=residents.get(site.tag)
  if(!valid(e))return
  try{stand(e,site);if(actorsLive())mode(e,'walk')}catch(err){warn(err)}
+}
+
+
+// This registry owns the same transient citizens as the shop routines.
+// A traveller has one entity and one home tag, including duplicate roles.
+const journeys=new Map()
+export function castNames(){return cast.map(s=>s.name)}
+export function citizenNumber(e){
+ if(!valid(e)||!e.hasTag('mf_citizen'))return -1
+ return cast.findIndex(s=>e.hasTag(s.tag))
+}
+export function whereNow(i){
+ const s=cast[i],e=residents.get(s.tag)
+ if(valid(e))return e.location
+ return journeys.get(s.tag)||s
+}
+export function choreograph(targets,guests){
+ const d=world.getDimension('overworld')
+ const ok=actorsLive()
+ for(let i=0;i<cast.length;i++){
+   const s=cast[i],next=ok&&targets[i],last=journeys.get(s.tag)
+   let e=residents.get(s.tag)
+   try{
+     if(!next){
+       if(!last)continue
+       journeys.delete(s.tag)
+       if(valid(e)){
+         if(!guests.some(p=>distance(p.location,s)<46)){
+           remove(e);residents.delete(s.tag)
+         }else{
+           stand(e,s)
+           if(ok)mode(e,'walk')
+         }
+       }
+       continue
+     }
+     journeys.set(s.tag,next)
+     if(!guests.some(p=>distance(p.location,next)<(valid(e)?52:45))){
+       if(valid(e))remove(e)
+       residents.delete(s.tag)
+       continue
+     }
+     const cell=Math.floor(next.x)+','+Math.floor(next.z)
+     if(!valid(e)||last?.cell!==cell||system.currentTick%20<2){
+       const b=d.getBlock({x:Math.floor(next.x),y:64,z:Math.floor(next.z)})
+       const above=d.getBlock({x:Math.floor(next.x),y:65,z:Math.floor(next.z)})
+       if(!b||!above||(!b.isAir&&b.typeId!=='minecraft:air'&&b.typeId!=='minecraft:snow_layer'&&!b.typeId.startsWith('moroz:rug_'))||(!above.isAir&&above.typeId!=='minecraft:air')){
+         if(valid(e))remove(e)
+         residents.delete(s.tag)
+         continue
+       }
+       next.floor=b.typeId==='minecraft:snow_layer' ? ((Number(b.permutation?.getState('height'))||0)+1)/8 : b.typeId.startsWith('moroz:rug_') ? .055 : 0
+     }else next.floor=last.floor
+     next.cell=cell
+     next.y=64+next.floor
+     if(!valid(e)){
+       citizen(d,{...s,...xyz(next)},true)
+       e=residents.get(s.tag)
+       if(!valid(e))continue
+     }
+     const spin=(next.yaw+540)%360-180
+     mode(e,next.action)
+     if(distance(e.location,next)>.01||Math.abs(e.getRotation().y-spin)>.8){
+       e.teleport(xyz(next),{rotation:{x:0,y:spin},keepVelocity:false})
+     }
+   }catch(err){
+     // A train or a teleport may have unloaded the viewer's last chunk.
+     if(!valid(e))residents.delete(s.tag)
+     else warn(err)
+   }
+ }
 }

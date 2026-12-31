@@ -1,12 +1,12 @@
 {
   "format_version": 2,
   "header": {
-    "name": "Зимний посад • Встреча на площади · Посад 5.3",
+    "name": "Зимний посад • Встреча на площади · Посад 5.4",
     "description": "Однократная расстановка персонажей на карте",
-    "uuid": "6644c9f6-3faa-57c2-902f-b8d36a892954",
+    "uuid": "b281e55b-24ef-503a-a78b-2771fdaafcf4",
     "version": [
       5,
-      3,
+      4,
       0
     ],
     "min_engine_version": [
@@ -18,10 +18,10 @@
   "modules": [
     {
       "type": "data",
-      "uuid": "3cb0d5cd-48e5-5337-8d79-b851c4fd3b25",
+      "uuid": "a7581689-02c4-5feb-bad2-1a5df8713b2d",
       "version": [
         5,
-        3,
+        4,
         0
       ]
     }

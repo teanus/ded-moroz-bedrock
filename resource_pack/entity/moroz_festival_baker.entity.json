@@ -21,7 +21,13 @@
         "work": "animation.moroz_scenehost.work",
         "wave": "animation.moroz_scenehost.wave",
         "idle": "animation.moroz_scenehost.idle",
-        "stride": "animation.moroz_scenehost.stride"
+        "stride": "animation.moroz_scenehost.stride",
+        "parade": "animation.posad.baker.parade",
+        "salute": "animation.posad.baker.salute",
+        "dance": "animation.posad.baker.dance",
+        "look_up": "animation.posad.baker.look_up",
+        "resting": "animation.posad.baker.resting",
+        "exchange": "animation.posad.baker.exchange"
       },
       "scripts": {
         "animate": [
@@ -39,6 +45,24 @@
           },
           {
             "stride": "q.variant == 5"
+          },
+          {
+            "parade": "q.variant == 11"
+          },
+          {
+            "salute": "q.variant == 12"
+          },
+          {
+            "dance": "q.variant == 13"
+          },
+          {
+            "look_up": "q.variant == 14"
+          },
+          {
+            "resting": "q.variant == 15"
+          },
+          {
+            "exchange": "q.variant == 16"
           }
         ]
       }

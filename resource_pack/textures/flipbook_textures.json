@@ -1,0 +1,17 @@
+[
+  {
+    "flipbook_texture": "textures/blocks/moroz_neighbour",
+    "atlas_tile": "moroz_neighbour",
+    "ticks_per_frame": 4
+  },
+  {
+    "flipbook_texture": "textures/blocks/moroz_wave",
+    "atlas_tile": "moroz_wave",
+    "ticks_per_frame": 3
+  },
+  {
+    "flipbook_texture": "textures/blocks/moroz_cat",
+    "atlas_tile": "moroz_cat",
+    "ticks_per_frame": 5
+  }
+]

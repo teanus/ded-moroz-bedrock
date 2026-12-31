@@ -882,6 +882,21 @@
     },
     "moroz_maze_marker": {
       "textures": "textures/blocks/moroz_maze_marker"
+    },
+    "moroz_daylight": {
+      "textures": "textures/blocks/moroz_daylight"
+    },
+    "moroz_warmth": {
+      "textures": "textures/blocks/moroz_warmth"
+    },
+    "moroz_neighbour": {
+      "textures": "textures/blocks/moroz_neighbour"
+    },
+    "moroz_wave": {
+      "textures": "textures/blocks/moroz_wave"
+    },
+    "moroz_cat": {
+      "textures": "textures/blocks/moroz_cat"
     }
   }
 }

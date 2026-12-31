@@ -1,0 +1,40 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "moroz:lamplighter",
+      "geometry": {
+        "default": "geometry.moroz_lamplighter"
+      },
+      "textures": {
+        "default": "textures/entity/moroz_lamplighter"
+      },
+      "materials": {
+        "default": "entity_alphatest",
+        "glow": "entity_emissive_alpha"
+      },
+      "render_controllers": [
+        "controller.render.moroz.body",
+        "controller.render.moroz.lit"
+      ],
+      "scripts": {
+        "initialize": [
+          "v.lift = 0.0;"
+        ],
+        "pre_animation": [
+          "v.step = q.property('moroz:step');",
+          "v.pace = v.step == 1.0 ? 490.0 : 425.0;",
+          "v.stride = (v.step == 1.0 || v.step == 2.0) ? math.sin(v.pace * q.life_time) : 0.0;",
+          "v.lift = v.step == 4.0 ? 0.0 : math.clamp(v.lift + q.delta_time * (v.step == 3.0 ? 1.75 : -1.75), 0.0, 1.0);",
+          "v.tilt = 48.0 + v.lift * 67.0 + 7.0 * v.stride;"
+        ],
+        "animate": [
+          "rounds"
+        ]
+      },
+      "animations": {
+        "rounds": "animation.moroz_lamplighter.rounds"
+      }
+    }
+  }
+}

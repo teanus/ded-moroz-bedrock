@@ -82,6 +82,9 @@
     },
     "moroz_guide": {
       "textures": "textures/items/moroz_guide"
+    },
+    "moroz_midnight_locket": {
+      "textures": "textures/items/moroz_midnight_locket"
     }
   }
 }

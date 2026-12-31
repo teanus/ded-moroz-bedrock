@@ -47,26 +47,36 @@ function draw(dim,f,time,lights,now){
  f.old=pixels
  f.frame=frame
 }
-let current,previous,wind,lastPulse=-1000,pulseCount=0,litCount=0
+// Minutes on the dial are shared by the sky, the shops and the festival.
+// World time in ticks is offset from dawn, town time from midnight.
+let current,previous,wind,lastPulse=-1000,pulseCount=0,litCount=0,sky=-1
 const dimension=()=>world.getDimension('overworld')
-function satime(){
- if(current===undefined)current=get(world,'clockMinutes',608)
- return current
+export function minuteOfDay(){
+ if(current===undefined)current=get(world,'townMinute',1230)
+ return current%1440
 }
 export function townTime(){
- const min=Math.floor(satime())%720
- return String(Math.floor(min/60)||12).padStart(2,'0')+':'+String(min%60).padStart(2,'0')
+ const min=Math.floor(minuteOfDay())
+ return String(Math.floor(min/60)).padStart(2,'0')+':'+String(min%60).padStart(2,'0')
+}
+export function festivalTime(){
+ return wind?tick()-wind.at:-1
 }
 export function windClock(){
- const start=satime()
- wind={start,target:start>710?1440:720}
+ const start=minuteOfDay()
+ // Manual performances can start in daylight. Fast-forward to the evening.
+ wind={start,at:tick()}
+ current=1380
+ put(world,'midnightSerial',get(world,'midnightSerial')+1)
 }
 export function releaseClock(cancel=false){
  if(!wind)return
- if(cancel)current=wind.start
+ if(cancel&&wind.start>=1380)put(world,'skipTonight',true)
+ put(world,'afterParty',!cancel)
+ current=cancel?wind.start:0
+ if(!cancel)put(world,'skipTonight',false)
  wind=undefined
- current%=720
- put(world,'clockMinutes',current)
+ put(world,'townMinute',current)
  litCount=0
  previous=tick()
 }
@@ -113,17 +123,20 @@ export function newYearStrike(group,n){
 export function towerStep(people,elapsed){
  const now=tick()
  if(!people.length){previous=undefined;return}
- const before=satime()
+ const before=minuteOfDay()
  if(wind&&elapsed>=0){
-    // Wind forwards, run down the last ten minutes over ten seconds,
-    // then keep both hands together for all twelve strokes.
-    const {start,target}=wind
-    current=elapsed<400 ? start+(target-10-start)*elapsed/400
-           :elapsed<600 ? target-10+(elapsed-400)/20 : target
+    current=elapsed>=1200 ? 0 : 1380+elapsed/20
  }else if(!wind){
-    current=((Math.round(before*100)+Math.max(0,now-(previous??now)))%72000)/100
+    current=((Math.round(before*20)+Math.max(0,now-(previous??now)))%28800)/20
+    if(current<before)put(world,'skipTonight',false)
+    if(before<100&&current>=100)put(world,'afterParty',false)
     if(Math.floor(current/60)!==Math.floor(before/60)&&now-lastPulse>=100)hit(people,pulseCount+1,false)
-    if(Math.floor(current)!==Math.floor(before))put(world,'clockMinutes',current)
+    if(Math.floor(current)!==Math.floor(before))put(world,'townMinute',current)
+ }
+ const light=Math.floor(current)
+ if(sky!==light){
+   guard(()=>world.setTimeOfDay((18000+Math.round(light*1000/60))%24000))
+   sky=light
  }
  previous=now
  const dim=dimension()

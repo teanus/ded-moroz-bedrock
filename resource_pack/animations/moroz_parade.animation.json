@@ -1,0 +1,4177 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.posad.baker.parade": {
+      "loop": true,
+      "bones": {
+        "leg_l": {
+          "rotation": [
+            "0 + (25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "0 + (-17) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "0 + (16) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*131)",
+            "0 + (14) * math.sin(q.life_time*87)",
+            0
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "0.86*math.abs(math.sin(q.life_time*527))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.baker.salute": {
+      "loop": true,
+      "bones": {
+        "arm_l": {
+          "rotation": [
+            -137,
+            0,
+            "20 + (22) * math.sin(q.life_time*375)"
+          ]
+        },
+        "head": {
+          "rotation": [
+            -8,
+            "0 + (13) * math.sin(q.life_time*133)",
+            6
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.1*math.abs(math.sin(q.life_time*211))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.baker.dance": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "0 + (13) * math.sin(q.life_time*150)",
+            "0 + (5) * math.sin(q.life_time*292)"
+          ],
+          "position": [
+            0,
+            "2.65*math.abs(math.sin(q.life_time*292))",
+            0
+          ]
+        },
+        "leg_l": {
+          "rotation": [
+            "0 + (21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-96 + (26) * math.sin(q.life_time*291)",
+            0,
+            34
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-82 + (-26) * math.sin(q.life_time*291)",
+            0,
+            -34
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-9 + (11) * math.sin(q.life_time*290)",
+            "0 + (19) * math.sin(q.life_time*115)",
+            "0 + (7) * math.sin(q.life_time*181)"
+          ]
+        }
+      }
+    },
+    "animation.posad.baker.look_up": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "-31 + (5) * math.sin(q.life_time*70)",
+            "0 + (18) * math.sin(q.life_time*89)",
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            -39,
+            0,
+            14
+          ]
+        }
+      }
+    },
+    "animation.posad.baker.resting": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "5 + (4) * math.sin(q.life_time*66)",
+            "0 + (22) * math.sin(q.life_time*52)",
+            "0 + (3) * math.sin(q.life_time*82)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-10 + (9) * math.sin(q.life_time*90)",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.baker.exchange": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            12,
+            0,
+            "0 + (4) * math.sin(q.life_time*97)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            -15,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            15,
+            0
+          ]
+        },
+        "root": {
+          "rotation": [
+            "4 + (5) * math.sin(q.life_time*151)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "0.53*math.abs(math.sin(q.life_time*145))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.ded.parade": {
+      "loop": true,
+      "bones": {
+        "leg_l": {
+          "rotation": [
+            "0 + (25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "free_arm": {
+          "rotation": [
+            "0 + (-17) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "staff": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*131)",
+            "0 + (14) * math.sin(q.life_time*87)",
+            0
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "0.86*math.abs(math.sin(q.life_time*527))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.ded.salute": {
+      "loop": true,
+      "bones": {
+        "free_arm": {
+          "rotation": [
+            -137,
+            0,
+            "20 + (22) * math.sin(q.life_time*375)"
+          ]
+        },
+        "head": {
+          "rotation": [
+            -8,
+            "0 + (13) * math.sin(q.life_time*133)",
+            6
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.1*math.abs(math.sin(q.life_time*211))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.ded.dance": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "0 + (13) * math.sin(q.life_time*150)",
+            "0 + (5) * math.sin(q.life_time*292)"
+          ],
+          "position": [
+            0,
+            "2.65*math.abs(math.sin(q.life_time*292))",
+            0
+          ]
+        },
+        "leg_l": {
+          "rotation": [
+            "0 + (21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "free_arm": {
+          "rotation": [
+            "-96 + (26) * math.sin(q.life_time*291)",
+            0,
+            34
+          ]
+        },
+        "staff": {
+          "rotation": [
+            -2,
+            0,
+            -2
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-9 + (11) * math.sin(q.life_time*290)",
+            "0 + (19) * math.sin(q.life_time*115)",
+            "0 + (7) * math.sin(q.life_time*181)"
+          ]
+        }
+      }
+    },
+    "animation.posad.ded.look_up": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "-31 + (5) * math.sin(q.life_time*70)",
+            "0 + (18) * math.sin(q.life_time*89)",
+            0
+          ]
+        },
+        "free_arm": {
+          "rotation": [
+            -39,
+            0,
+            14
+          ]
+        }
+      }
+    },
+    "animation.posad.ded.resting": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "5 + (4) * math.sin(q.life_time*66)",
+            "0 + (22) * math.sin(q.life_time*52)",
+            "0 + (3) * math.sin(q.life_time*82)"
+          ]
+        },
+        "free_arm": {
+          "rotation": [
+            "-10 + (9) * math.sin(q.life_time*90)",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.ded.exchange": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            12,
+            0,
+            "0 + (4) * math.sin(q.life_time*97)"
+          ]
+        },
+        "free_arm": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            -15,
+            0
+          ]
+        },
+        "root": {
+          "rotation": [
+            "4 + (5) * math.sin(q.life_time*151)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "0.53*math.abs(math.sin(q.life_time*145))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.sneg.parade": {
+      "loop": true,
+      "bones": {
+        "leg_l": {
+          "rotation": [
+            "0 + (25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "sleeve_l": {
+          "rotation": [
+            "0 + (-17) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "sleeve_r": {
+          "rotation": [
+            "0 + (16) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*131)",
+            "0 + (14) * math.sin(q.life_time*87)",
+            0
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "0.86*math.abs(math.sin(q.life_time*527))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.sneg.salute": {
+      "loop": true,
+      "bones": {
+        "sleeve_l": {
+          "rotation": [
+            -137,
+            0,
+            "20 + (22) * math.sin(q.life_time*375)"
+          ]
+        },
+        "head": {
+          "rotation": [
+            -8,
+            "0 + (13) * math.sin(q.life_time*133)",
+            6
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.1*math.abs(math.sin(q.life_time*211))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.sneg.dance": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "0 + (13) * math.sin(q.life_time*150)",
+            "0 + (5) * math.sin(q.life_time*292)"
+          ],
+          "position": [
+            0,
+            "2.65*math.abs(math.sin(q.life_time*292))",
+            0
+          ]
+        },
+        "leg_l": {
+          "rotation": [
+            "0 + (21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "sleeve_l": {
+          "rotation": [
+            "-96 + (26) * math.sin(q.life_time*291)",
+            0,
+            34
+          ]
+        },
+        "sleeve_r": {
+          "rotation": [
+            "-82 + (-26) * math.sin(q.life_time*291)",
+            0,
+            -34
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-9 + (11) * math.sin(q.life_time*290)",
+            "0 + (19) * math.sin(q.life_time*115)",
+            "0 + (7) * math.sin(q.life_time*181)"
+          ]
+        }
+      }
+    },
+    "animation.posad.sneg.look_up": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "-31 + (5) * math.sin(q.life_time*70)",
+            "0 + (18) * math.sin(q.life_time*89)",
+            0
+          ]
+        },
+        "sleeve_l": {
+          "rotation": [
+            -39,
+            0,
+            14
+          ]
+        }
+      }
+    },
+    "animation.posad.sneg.resting": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "5 + (4) * math.sin(q.life_time*66)",
+            "0 + (22) * math.sin(q.life_time*52)",
+            "0 + (3) * math.sin(q.life_time*82)"
+          ]
+        },
+        "sleeve_l": {
+          "rotation": [
+            "-10 + (9) * math.sin(q.life_time*90)",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.sneg.exchange": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            12,
+            0,
+            "0 + (4) * math.sin(q.life_time*97)"
+          ]
+        },
+        "sleeve_l": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            -15,
+            0
+          ]
+        },
+        "sleeve_r": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            15,
+            0
+          ]
+        },
+        "root": {
+          "rotation": [
+            "4 + (5) * math.sin(q.life_time*151)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "0.53*math.abs(math.sin(q.life_time*145))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.snowman.parade": {
+      "loop": true,
+      "bones": {
+        "snow_head": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*131)",
+            "0 + (14) * math.sin(q.life_time*87)",
+            0
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "0.86*math.abs(math.sin(q.life_time*527))",
+            0
+          ]
+        },
+        "broom": {
+          "rotation": [
+            "0 + (5) * math.sin(q.life_time*295)",
+            0,
+            "0 + (9) * math.sin(q.life_time*211)"
+          ]
+        },
+        "scarf_tip": {
+          "rotation": [
+            "0 + (8) * math.sin(q.life_time*168)",
+            0,
+            "0 + (9) * math.sin(q.life_time*170)"
+          ]
+        }
+      }
+    },
+    "animation.posad.snowman.salute": {
+      "loop": true,
+      "bones": {
+        "snow_head": {
+          "rotation": [
+            -8,
+            "0 + (13) * math.sin(q.life_time*133)",
+            6
+          ]
+        },
+        "broom": {
+          "rotation": [
+            0,
+            0,
+            "0 + (19) * math.sin(q.life_time*293)"
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.1*math.abs(math.sin(q.life_time*211))",
+            0
+          ]
+        },
+        "scarf_tip": {
+          "rotation": [
+            "0 + (8) * math.sin(q.life_time*168)",
+            0,
+            "0 + (9) * math.sin(q.life_time*170)"
+          ]
+        }
+      }
+    },
+    "animation.posad.snowman.dance": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "0 + (13) * math.sin(q.life_time*150)",
+            "0 + (5) * math.sin(q.life_time*292)"
+          ],
+          "position": [
+            0,
+            "2.65*math.abs(math.sin(q.life_time*292))",
+            0
+          ]
+        },
+        "snow_head": {
+          "rotation": [
+            "-9 + (11) * math.sin(q.life_time*290)",
+            "0 + (19) * math.sin(q.life_time*115)",
+            "0 + (7) * math.sin(q.life_time*181)"
+          ]
+        },
+        "broom": {
+          "rotation": [
+            0,
+            0,
+            "0 + (23) * math.sin(q.life_time*294)"
+          ]
+        },
+        "scarf_tip": {
+          "rotation": [
+            "0 + (8) * math.sin(q.life_time*168)",
+            0,
+            "0 + (9) * math.sin(q.life_time*170)"
+          ]
+        }
+      }
+    },
+    "animation.posad.snowman.look_up": {
+      "loop": true,
+      "bones": {
+        "snow_head": {
+          "rotation": [
+            "-31 + (5) * math.sin(q.life_time*70)",
+            "0 + (18) * math.sin(q.life_time*89)",
+            0
+          ]
+        },
+        "broom": {
+          "rotation": [
+            -7,
+            0,
+            12
+          ]
+        },
+        "scarf_tip": {
+          "rotation": [
+            "0 + (8) * math.sin(q.life_time*168)",
+            0,
+            "0 + (9) * math.sin(q.life_time*170)"
+          ]
+        }
+      }
+    },
+    "animation.posad.snowman.resting": {
+      "loop": true,
+      "bones": {
+        "snow_head": {
+          "rotation": [
+            "5 + (4) * math.sin(q.life_time*66)",
+            "0 + (22) * math.sin(q.life_time*52)",
+            "0 + (3) * math.sin(q.life_time*82)"
+          ]
+        },
+        "broom": {
+          "rotation": [
+            0,
+            0,
+            "0 + (4) * math.sin(q.life_time*74)"
+          ]
+        },
+        "scarf_tip": {
+          "rotation": [
+            "0 + (8) * math.sin(q.life_time*168)",
+            0,
+            "0 + (9) * math.sin(q.life_time*170)"
+          ]
+        }
+      }
+    },
+    "animation.posad.snowman.exchange": {
+      "loop": true,
+      "bones": {
+        "snow_head": {
+          "rotation": [
+            12,
+            0,
+            "0 + (4) * math.sin(q.life_time*97)"
+          ]
+        },
+        "root": {
+          "rotation": [
+            "4 + (5) * math.sin(q.life_time*151)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "0.53*math.abs(math.sin(q.life_time*145))",
+            0
+          ]
+        },
+        "scarf_tip": {
+          "rotation": [
+            "0 + (8) * math.sin(q.life_time*168)",
+            0,
+            "0 + (9) * math.sin(q.life_time*170)"
+          ]
+        }
+      }
+    },
+    "animation.posad.fox.parade": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*131)",
+            "0 + (14) * math.sin(q.life_time*87)",
+            0
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.9*math.abs(math.sin(q.life_time*527))",
+            0
+          ]
+        },
+        "pad00": {
+          "rotation": [
+            "0 + (-24) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "pad01": {
+          "rotation": [
+            "0 + (24) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "pad10": {
+          "rotation": [
+            "0 + (24) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "pad11": {
+          "rotation": [
+            "0 + (-24) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "tail": {
+          "rotation": [
+            "0 + (10) * math.sin(q.life_time*171)",
+            "0 + (20) * math.sin(q.life_time*207)",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.fox.salute": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            -8,
+            "0 + (13) * math.sin(q.life_time*133)",
+            6
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.1*math.abs(math.sin(q.life_time*211))",
+            0
+          ]
+        },
+        "tail": {
+          "rotation": [
+            "0 + (10) * math.sin(q.life_time*171)",
+            "0 + (20) * math.sin(q.life_time*207)",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.fox.dance": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "0 + (13) * math.sin(q.life_time*150)",
+            "0 + (5) * math.sin(q.life_time*292)"
+          ],
+          "position": [
+            0,
+            "2.65*math.abs(math.sin(q.life_time*292))",
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-9 + (11) * math.sin(q.life_time*290)",
+            "0 + (19) * math.sin(q.life_time*115)",
+            "0 + (7) * math.sin(q.life_time*181)"
+          ]
+        },
+        "tail": {
+          "rotation": [
+            "0 + (10) * math.sin(q.life_time*171)",
+            "0 + (20) * math.sin(q.life_time*207)",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.fox.look_up": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "-31 + (5) * math.sin(q.life_time*70)",
+            "0 + (18) * math.sin(q.life_time*89)",
+            0
+          ]
+        },
+        "tail": {
+          "rotation": [
+            "0 + (10) * math.sin(q.life_time*171)",
+            "0 + (20) * math.sin(q.life_time*207)",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.fox.resting": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "5 + (4) * math.sin(q.life_time*66)",
+            "0 + (22) * math.sin(q.life_time*52)",
+            "0 + (3) * math.sin(q.life_time*82)"
+          ]
+        },
+        "tail": {
+          "rotation": [
+            "0 + (10) * math.sin(q.life_time*171)",
+            "0 + (20) * math.sin(q.life_time*207)",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.fox.exchange": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            12,
+            0,
+            "0 + (4) * math.sin(q.life_time*97)"
+          ]
+        },
+        "root": {
+          "rotation": [
+            "4 + (5) * math.sin(q.life_time*151)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "0.53*math.abs(math.sin(q.life_time*145))",
+            0
+          ]
+        },
+        "tail": {
+          "rotation": [
+            "0 + (10) * math.sin(q.life_time*171)",
+            "0 + (20) * math.sin(q.life_time*207)",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.squirrel.parade": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*131)",
+            "0 + (14) * math.sin(q.life_time*87)",
+            0
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.9*math.abs(math.sin(q.life_time*527))",
+            0
+          ]
+        },
+        "pad00": {
+          "rotation": [
+            "0 + (-24) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "pad01": {
+          "rotation": [
+            "0 + (24) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "pad10": {
+          "rotation": [
+            "0 + (24) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "pad11": {
+          "rotation": [
+            "0 + (-24) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "tail": {
+          "rotation": [
+            "0 + (10) * math.sin(q.life_time*171)",
+            "0 + (20) * math.sin(q.life_time*207)",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.squirrel.salute": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            -8,
+            "0 + (13) * math.sin(q.life_time*133)",
+            6
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.1*math.abs(math.sin(q.life_time*211))",
+            0
+          ]
+        },
+        "tail": {
+          "rotation": [
+            "0 + (10) * math.sin(q.life_time*171)",
+            "0 + (20) * math.sin(q.life_time*207)",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.squirrel.dance": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "0 + (13) * math.sin(q.life_time*150)",
+            "0 + (5) * math.sin(q.life_time*292)"
+          ],
+          "position": [
+            0,
+            "2.65*math.abs(math.sin(q.life_time*292))",
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-9 + (11) * math.sin(q.life_time*290)",
+            "0 + (19) * math.sin(q.life_time*115)",
+            "0 + (7) * math.sin(q.life_time*181)"
+          ]
+        },
+        "tail": {
+          "rotation": [
+            "0 + (10) * math.sin(q.life_time*171)",
+            "0 + (20) * math.sin(q.life_time*207)",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.squirrel.look_up": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "-31 + (5) * math.sin(q.life_time*70)",
+            "0 + (18) * math.sin(q.life_time*89)",
+            0
+          ]
+        },
+        "tail": {
+          "rotation": [
+            "0 + (10) * math.sin(q.life_time*171)",
+            "0 + (20) * math.sin(q.life_time*207)",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.squirrel.resting": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "5 + (4) * math.sin(q.life_time*66)",
+            "0 + (22) * math.sin(q.life_time*52)",
+            "0 + (3) * math.sin(q.life_time*82)"
+          ]
+        },
+        "tail": {
+          "rotation": [
+            "0 + (10) * math.sin(q.life_time*171)",
+            "0 + (20) * math.sin(q.life_time*207)",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.squirrel.exchange": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            12,
+            0,
+            "0 + (4) * math.sin(q.life_time*97)"
+          ]
+        },
+        "root": {
+          "rotation": [
+            "4 + (5) * math.sin(q.life_time*151)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "0.53*math.abs(math.sin(q.life_time*145))",
+            0
+          ]
+        },
+        "tail": {
+          "rotation": [
+            "0 + (10) * math.sin(q.life_time*171)",
+            "0 + (20) * math.sin(q.life_time*207)",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.hare.parade": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*131)",
+            "0 + (14) * math.sin(q.life_time*87)",
+            0
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.9*math.abs(math.sin(q.life_time*527))",
+            0
+          ]
+        },
+        "pad00": {
+          "rotation": [
+            "0 + (-24) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "pad01": {
+          "rotation": [
+            "0 + (24) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "pad10": {
+          "rotation": [
+            "0 + (24) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "pad11": {
+          "rotation": [
+            "0 + (-24) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "tail": {
+          "rotation": [
+            "0 + (10) * math.sin(q.life_time*171)",
+            "0 + (20) * math.sin(q.life_time*207)",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.hare.salute": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            -8,
+            "0 + (13) * math.sin(q.life_time*133)",
+            6
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.1*math.abs(math.sin(q.life_time*211))",
+            0
+          ]
+        },
+        "tail": {
+          "rotation": [
+            "0 + (10) * math.sin(q.life_time*171)",
+            "0 + (20) * math.sin(q.life_time*207)",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.hare.dance": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "0 + (13) * math.sin(q.life_time*150)",
+            "0 + (5) * math.sin(q.life_time*292)"
+          ],
+          "position": [
+            0,
+            "2.65*math.abs(math.sin(q.life_time*292))",
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-9 + (11) * math.sin(q.life_time*290)",
+            "0 + (19) * math.sin(q.life_time*115)",
+            "0 + (7) * math.sin(q.life_time*181)"
+          ]
+        },
+        "tail": {
+          "rotation": [
+            "0 + (10) * math.sin(q.life_time*171)",
+            "0 + (20) * math.sin(q.life_time*207)",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.hare.look_up": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "-31 + (5) * math.sin(q.life_time*70)",
+            "0 + (18) * math.sin(q.life_time*89)",
+            0
+          ]
+        },
+        "tail": {
+          "rotation": [
+            "0 + (10) * math.sin(q.life_time*171)",
+            "0 + (20) * math.sin(q.life_time*207)",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.hare.resting": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "5 + (4) * math.sin(q.life_time*66)",
+            "0 + (22) * math.sin(q.life_time*52)",
+            "0 + (3) * math.sin(q.life_time*82)"
+          ]
+        },
+        "tail": {
+          "rotation": [
+            "0 + (10) * math.sin(q.life_time*171)",
+            "0 + (20) * math.sin(q.life_time*207)",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.hare.exchange": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            12,
+            0,
+            "0 + (4) * math.sin(q.life_time*97)"
+          ]
+        },
+        "root": {
+          "rotation": [
+            "4 + (5) * math.sin(q.life_time*151)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "0.53*math.abs(math.sin(q.life_time*145))",
+            0
+          ]
+        },
+        "tail": {
+          "rotation": [
+            "0 + (10) * math.sin(q.life_time*171)",
+            "0 + (20) * math.sin(q.life_time*207)",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.vendor.parade": {
+      "loop": true,
+      "bones": {
+        "leg_l": {
+          "rotation": [
+            "0 + (25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "0 + (-17) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "0 + (16) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*131)",
+            "0 + (14) * math.sin(q.life_time*87)",
+            0
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "0.86*math.abs(math.sin(q.life_time*527))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.vendor.salute": {
+      "loop": true,
+      "bones": {
+        "arm_l": {
+          "rotation": [
+            -137,
+            0,
+            "20 + (22) * math.sin(q.life_time*375)"
+          ]
+        },
+        "head": {
+          "rotation": [
+            -8,
+            "0 + (13) * math.sin(q.life_time*133)",
+            6
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.1*math.abs(math.sin(q.life_time*211))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.vendor.dance": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "0 + (13) * math.sin(q.life_time*150)",
+            "0 + (5) * math.sin(q.life_time*292)"
+          ],
+          "position": [
+            0,
+            "2.65*math.abs(math.sin(q.life_time*292))",
+            0
+          ]
+        },
+        "leg_l": {
+          "rotation": [
+            "0 + (21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-96 + (26) * math.sin(q.life_time*291)",
+            0,
+            34
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-82 + (-26) * math.sin(q.life_time*291)",
+            0,
+            -34
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-9 + (11) * math.sin(q.life_time*290)",
+            "0 + (19) * math.sin(q.life_time*115)",
+            "0 + (7) * math.sin(q.life_time*181)"
+          ]
+        }
+      }
+    },
+    "animation.posad.vendor.look_up": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "-31 + (5) * math.sin(q.life_time*70)",
+            "0 + (18) * math.sin(q.life_time*89)",
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            -39,
+            0,
+            14
+          ]
+        }
+      }
+    },
+    "animation.posad.vendor.resting": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "5 + (4) * math.sin(q.life_time*66)",
+            "0 + (22) * math.sin(q.life_time*52)",
+            "0 + (3) * math.sin(q.life_time*82)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-10 + (9) * math.sin(q.life_time*90)",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.vendor.exchange": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            12,
+            0,
+            "0 + (4) * math.sin(q.life_time*97)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            -15,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            15,
+            0
+          ]
+        },
+        "root": {
+          "rotation": [
+            "4 + (5) * math.sin(q.life_time*151)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "0.53*math.abs(math.sin(q.life_time*145))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.postman.parade": {
+      "loop": true,
+      "bones": {
+        "leg_l": {
+          "rotation": [
+            "0 + (25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "0 + (-17) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "0 + (16) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*131)",
+            "0 + (14) * math.sin(q.life_time*87)",
+            0
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "0.86*math.abs(math.sin(q.life_time*527))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.postman.salute": {
+      "loop": true,
+      "bones": {
+        "arm_l": {
+          "rotation": [
+            -137,
+            0,
+            "20 + (22) * math.sin(q.life_time*375)"
+          ]
+        },
+        "head": {
+          "rotation": [
+            -8,
+            "0 + (13) * math.sin(q.life_time*133)",
+            6
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.1*math.abs(math.sin(q.life_time*211))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.postman.dance": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "0 + (13) * math.sin(q.life_time*150)",
+            "0 + (5) * math.sin(q.life_time*292)"
+          ],
+          "position": [
+            0,
+            "2.65*math.abs(math.sin(q.life_time*292))",
+            0
+          ]
+        },
+        "leg_l": {
+          "rotation": [
+            "0 + (21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-96 + (26) * math.sin(q.life_time*291)",
+            0,
+            34
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-82 + (-26) * math.sin(q.life_time*291)",
+            0,
+            -34
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-9 + (11) * math.sin(q.life_time*290)",
+            "0 + (19) * math.sin(q.life_time*115)",
+            "0 + (7) * math.sin(q.life_time*181)"
+          ]
+        }
+      }
+    },
+    "animation.posad.postman.look_up": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "-31 + (5) * math.sin(q.life_time*70)",
+            "0 + (18) * math.sin(q.life_time*89)",
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            -39,
+            0,
+            14
+          ]
+        }
+      }
+    },
+    "animation.posad.postman.resting": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "5 + (4) * math.sin(q.life_time*66)",
+            "0 + (22) * math.sin(q.life_time*52)",
+            "0 + (3) * math.sin(q.life_time*82)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-10 + (9) * math.sin(q.life_time*90)",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.postman.exchange": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            12,
+            0,
+            "0 + (4) * math.sin(q.life_time*97)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            -15,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            15,
+            0
+          ]
+        },
+        "root": {
+          "rotation": [
+            "4 + (5) * math.sin(q.life_time*151)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "0.53*math.abs(math.sin(q.life_time*145))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.waiter.parade": {
+      "loop": true,
+      "bones": {
+        "leg_l": {
+          "rotation": [
+            "0 + (25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "0 + (-17) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "0 + (16) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*131)",
+            "0 + (14) * math.sin(q.life_time*87)",
+            0
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "0.86*math.abs(math.sin(q.life_time*527))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.waiter.salute": {
+      "loop": true,
+      "bones": {
+        "arm_l": {
+          "rotation": [
+            -137,
+            0,
+            "20 + (22) * math.sin(q.life_time*375)"
+          ]
+        },
+        "head": {
+          "rotation": [
+            -8,
+            "0 + (13) * math.sin(q.life_time*133)",
+            6
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.1*math.abs(math.sin(q.life_time*211))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.waiter.dance": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "0 + (13) * math.sin(q.life_time*150)",
+            "0 + (5) * math.sin(q.life_time*292)"
+          ],
+          "position": [
+            0,
+            "2.65*math.abs(math.sin(q.life_time*292))",
+            0
+          ]
+        },
+        "leg_l": {
+          "rotation": [
+            "0 + (21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-96 + (26) * math.sin(q.life_time*291)",
+            0,
+            34
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-82 + (-26) * math.sin(q.life_time*291)",
+            0,
+            -34
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-9 + (11) * math.sin(q.life_time*290)",
+            "0 + (19) * math.sin(q.life_time*115)",
+            "0 + (7) * math.sin(q.life_time*181)"
+          ]
+        }
+      }
+    },
+    "animation.posad.waiter.look_up": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "-31 + (5) * math.sin(q.life_time*70)",
+            "0 + (18) * math.sin(q.life_time*89)",
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            -39,
+            0,
+            14
+          ]
+        }
+      }
+    },
+    "animation.posad.waiter.resting": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "5 + (4) * math.sin(q.life_time*66)",
+            "0 + (22) * math.sin(q.life_time*52)",
+            "0 + (3) * math.sin(q.life_time*82)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-10 + (9) * math.sin(q.life_time*90)",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.waiter.exchange": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            12,
+            0,
+            "0 + (4) * math.sin(q.life_time*97)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            -15,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            15,
+            0
+          ]
+        },
+        "root": {
+          "rotation": [
+            "4 + (5) * math.sin(q.life_time*151)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "0.53*math.abs(math.sin(q.life_time*145))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.yaga.parade": {
+      "loop": true,
+      "bones": {
+        "leg_l": {
+          "rotation": [
+            "0 + (25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "0 + (-17) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "0 + (16) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*131)",
+            "0 + (14) * math.sin(q.life_time*87)",
+            0
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "0.86*math.abs(math.sin(q.life_time*527))",
+            0
+          ]
+        },
+        "broom": {
+          "rotation": [
+            "0 + (5) * math.sin(q.life_time*295)",
+            0,
+            "0 + (9) * math.sin(q.life_time*211)"
+          ]
+        }
+      }
+    },
+    "animation.posad.yaga.salute": {
+      "loop": true,
+      "bones": {
+        "arm_l": {
+          "rotation": [
+            -137,
+            0,
+            "20 + (22) * math.sin(q.life_time*375)"
+          ]
+        },
+        "head": {
+          "rotation": [
+            -8,
+            "0 + (13) * math.sin(q.life_time*133)",
+            6
+          ]
+        },
+        "broom": {
+          "rotation": [
+            0,
+            0,
+            "0 + (19) * math.sin(q.life_time*293)"
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.1*math.abs(math.sin(q.life_time*211))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.yaga.dance": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "0 + (13) * math.sin(q.life_time*150)",
+            "0 + (5) * math.sin(q.life_time*292)"
+          ],
+          "position": [
+            0,
+            "2.65*math.abs(math.sin(q.life_time*292))",
+            0
+          ]
+        },
+        "leg_l": {
+          "rotation": [
+            "0 + (21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-96 + (26) * math.sin(q.life_time*291)",
+            0,
+            34
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-82 + (-26) * math.sin(q.life_time*291)",
+            0,
+            -34
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-9 + (11) * math.sin(q.life_time*290)",
+            "0 + (19) * math.sin(q.life_time*115)",
+            "0 + (7) * math.sin(q.life_time*181)"
+          ]
+        },
+        "broom": {
+          "rotation": [
+            0,
+            0,
+            "0 + (23) * math.sin(q.life_time*294)"
+          ]
+        }
+      }
+    },
+    "animation.posad.yaga.look_up": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "-31 + (5) * math.sin(q.life_time*70)",
+            "0 + (18) * math.sin(q.life_time*89)",
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            -39,
+            0,
+            14
+          ]
+        },
+        "broom": {
+          "rotation": [
+            -7,
+            0,
+            12
+          ]
+        }
+      }
+    },
+    "animation.posad.yaga.resting": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "5 + (4) * math.sin(q.life_time*66)",
+            "0 + (22) * math.sin(q.life_time*52)",
+            "0 + (3) * math.sin(q.life_time*82)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-10 + (9) * math.sin(q.life_time*90)",
+            0,
+            0
+          ]
+        },
+        "broom": {
+          "rotation": [
+            0,
+            0,
+            "0 + (4) * math.sin(q.life_time*74)"
+          ]
+        }
+      }
+    },
+    "animation.posad.yaga.exchange": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            12,
+            0,
+            "0 + (4) * math.sin(q.life_time*97)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            -15,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            15,
+            0
+          ]
+        },
+        "root": {
+          "rotation": [
+            "4 + (5) * math.sin(q.life_time*151)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "0.53*math.abs(math.sin(q.life_time*145))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_station.parade": {
+      "loop": true,
+      "bones": {
+        "leg_l": {
+          "rotation": [
+            "0 + (25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "0 + (-17) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "0 + (16) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*131)",
+            "0 + (14) * math.sin(q.life_time*87)",
+            0
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "0.86*math.abs(math.sin(q.life_time*527))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_station.salute": {
+      "loop": true,
+      "bones": {
+        "arm_l": {
+          "rotation": [
+            -137,
+            0,
+            "20 + (22) * math.sin(q.life_time*375)"
+          ]
+        },
+        "head": {
+          "rotation": [
+            -8,
+            "0 + (13) * math.sin(q.life_time*133)",
+            6
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.1*math.abs(math.sin(q.life_time*211))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_station.dance": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "0 + (13) * math.sin(q.life_time*150)",
+            "0 + (5) * math.sin(q.life_time*292)"
+          ],
+          "position": [
+            0,
+            "2.65*math.abs(math.sin(q.life_time*292))",
+            0
+          ]
+        },
+        "leg_l": {
+          "rotation": [
+            "0 + (21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-96 + (26) * math.sin(q.life_time*291)",
+            0,
+            34
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-82 + (-26) * math.sin(q.life_time*291)",
+            0,
+            -34
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-9 + (11) * math.sin(q.life_time*290)",
+            "0 + (19) * math.sin(q.life_time*115)",
+            "0 + (7) * math.sin(q.life_time*181)"
+          ]
+        }
+      }
+    },
+    "animation.posad.host_station.look_up": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "-31 + (5) * math.sin(q.life_time*70)",
+            "0 + (18) * math.sin(q.life_time*89)",
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            -39,
+            0,
+            14
+          ]
+        }
+      }
+    },
+    "animation.posad.host_station.resting": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "5 + (4) * math.sin(q.life_time*66)",
+            "0 + (22) * math.sin(q.life_time*52)",
+            "0 + (3) * math.sin(q.life_time*82)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-10 + (9) * math.sin(q.life_time*90)",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_station.exchange": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            12,
+            0,
+            "0 + (4) * math.sin(q.life_time*97)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            -15,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            15,
+            0
+          ]
+        },
+        "root": {
+          "rotation": [
+            "4 + (5) * math.sin(q.life_time*151)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "0.53*math.abs(math.sin(q.life_time*145))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_observatory.parade": {
+      "loop": true,
+      "bones": {
+        "leg_l": {
+          "rotation": [
+            "0 + (25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "0 + (-17) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "0 + (16) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*131)",
+            "0 + (14) * math.sin(q.life_time*87)",
+            0
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "0.86*math.abs(math.sin(q.life_time*527))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_observatory.salute": {
+      "loop": true,
+      "bones": {
+        "arm_l": {
+          "rotation": [
+            -137,
+            0,
+            "20 + (22) * math.sin(q.life_time*375)"
+          ]
+        },
+        "head": {
+          "rotation": [
+            -8,
+            "0 + (13) * math.sin(q.life_time*133)",
+            6
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.1*math.abs(math.sin(q.life_time*211))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_observatory.dance": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "0 + (13) * math.sin(q.life_time*150)",
+            "0 + (5) * math.sin(q.life_time*292)"
+          ],
+          "position": [
+            0,
+            "2.65*math.abs(math.sin(q.life_time*292))",
+            0
+          ]
+        },
+        "leg_l": {
+          "rotation": [
+            "0 + (21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-96 + (26) * math.sin(q.life_time*291)",
+            0,
+            34
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-82 + (-26) * math.sin(q.life_time*291)",
+            0,
+            -34
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-9 + (11) * math.sin(q.life_time*290)",
+            "0 + (19) * math.sin(q.life_time*115)",
+            "0 + (7) * math.sin(q.life_time*181)"
+          ]
+        }
+      }
+    },
+    "animation.posad.host_observatory.look_up": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "-31 + (5) * math.sin(q.life_time*70)",
+            "0 + (18) * math.sin(q.life_time*89)",
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            -39,
+            0,
+            14
+          ]
+        }
+      }
+    },
+    "animation.posad.host_observatory.resting": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "5 + (4) * math.sin(q.life_time*66)",
+            "0 + (22) * math.sin(q.life_time*52)",
+            "0 + (3) * math.sin(q.life_time*82)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-10 + (9) * math.sin(q.life_time*90)",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_observatory.exchange": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            12,
+            0,
+            "0 + (4) * math.sin(q.life_time*97)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            -15,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            15,
+            0
+          ]
+        },
+        "root": {
+          "rotation": [
+            "4 + (5) * math.sin(q.life_time*151)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "0.53*math.abs(math.sin(q.life_time*145))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_circus.parade": {
+      "loop": true,
+      "bones": {
+        "leg_l": {
+          "rotation": [
+            "0 + (25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "0 + (-17) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "0 + (16) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*131)",
+            "0 + (14) * math.sin(q.life_time*87)",
+            0
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "0.86*math.abs(math.sin(q.life_time*527))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_circus.salute": {
+      "loop": true,
+      "bones": {
+        "arm_l": {
+          "rotation": [
+            -137,
+            0,
+            "20 + (22) * math.sin(q.life_time*375)"
+          ]
+        },
+        "head": {
+          "rotation": [
+            -8,
+            "0 + (13) * math.sin(q.life_time*133)",
+            6
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.1*math.abs(math.sin(q.life_time*211))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_circus.dance": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "0 + (13) * math.sin(q.life_time*150)",
+            "0 + (5) * math.sin(q.life_time*292)"
+          ],
+          "position": [
+            0,
+            "2.65*math.abs(math.sin(q.life_time*292))",
+            0
+          ]
+        },
+        "leg_l": {
+          "rotation": [
+            "0 + (21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-96 + (26) * math.sin(q.life_time*291)",
+            0,
+            34
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-82 + (-26) * math.sin(q.life_time*291)",
+            0,
+            -34
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-9 + (11) * math.sin(q.life_time*290)",
+            "0 + (19) * math.sin(q.life_time*115)",
+            "0 + (7) * math.sin(q.life_time*181)"
+          ]
+        }
+      }
+    },
+    "animation.posad.host_circus.look_up": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "-31 + (5) * math.sin(q.life_time*70)",
+            "0 + (18) * math.sin(q.life_time*89)",
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            -39,
+            0,
+            14
+          ]
+        }
+      }
+    },
+    "animation.posad.host_circus.resting": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "5 + (4) * math.sin(q.life_time*66)",
+            "0 + (22) * math.sin(q.life_time*52)",
+            "0 + (3) * math.sin(q.life_time*82)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-10 + (9) * math.sin(q.life_time*90)",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_circus.exchange": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            12,
+            0,
+            "0 + (4) * math.sin(q.life_time*97)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            -15,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            15,
+            0
+          ]
+        },
+        "root": {
+          "rotation": [
+            "4 + (5) * math.sin(q.life_time*151)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "0.53*math.abs(math.sin(q.life_time*145))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_story.parade": {
+      "loop": true,
+      "bones": {
+        "leg_l": {
+          "rotation": [
+            "0 + (25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "0 + (-17) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "0 + (16) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*131)",
+            "0 + (14) * math.sin(q.life_time*87)",
+            0
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "0.86*math.abs(math.sin(q.life_time*527))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_story.salute": {
+      "loop": true,
+      "bones": {
+        "arm_l": {
+          "rotation": [
+            -137,
+            0,
+            "20 + (22) * math.sin(q.life_time*375)"
+          ]
+        },
+        "head": {
+          "rotation": [
+            -8,
+            "0 + (13) * math.sin(q.life_time*133)",
+            6
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.1*math.abs(math.sin(q.life_time*211))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_story.dance": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "0 + (13) * math.sin(q.life_time*150)",
+            "0 + (5) * math.sin(q.life_time*292)"
+          ],
+          "position": [
+            0,
+            "2.65*math.abs(math.sin(q.life_time*292))",
+            0
+          ]
+        },
+        "leg_l": {
+          "rotation": [
+            "0 + (21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-96 + (26) * math.sin(q.life_time*291)",
+            0,
+            34
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-82 + (-26) * math.sin(q.life_time*291)",
+            0,
+            -34
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-9 + (11) * math.sin(q.life_time*290)",
+            "0 + (19) * math.sin(q.life_time*115)",
+            "0 + (7) * math.sin(q.life_time*181)"
+          ]
+        }
+      }
+    },
+    "animation.posad.host_story.look_up": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "-31 + (5) * math.sin(q.life_time*70)",
+            "0 + (18) * math.sin(q.life_time*89)",
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            -39,
+            0,
+            14
+          ]
+        }
+      }
+    },
+    "animation.posad.host_story.resting": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "5 + (4) * math.sin(q.life_time*66)",
+            "0 + (22) * math.sin(q.life_time*52)",
+            "0 + (3) * math.sin(q.life_time*82)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-10 + (9) * math.sin(q.life_time*90)",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_story.exchange": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            12,
+            0,
+            "0 + (4) * math.sin(q.life_time*97)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            -15,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            15,
+            0
+          ]
+        },
+        "root": {
+          "rotation": [
+            "4 + (5) * math.sin(q.life_time*151)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "0.53*math.abs(math.sin(q.life_time*145))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_melody.parade": {
+      "loop": true,
+      "bones": {
+        "leg_l": {
+          "rotation": [
+            "0 + (25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "0 + (-17) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "0 + (16) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*131)",
+            "0 + (14) * math.sin(q.life_time*87)",
+            0
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "0.86*math.abs(math.sin(q.life_time*527))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_melody.salute": {
+      "loop": true,
+      "bones": {
+        "arm_l": {
+          "rotation": [
+            -137,
+            0,
+            "20 + (22) * math.sin(q.life_time*375)"
+          ]
+        },
+        "head": {
+          "rotation": [
+            -8,
+            "0 + (13) * math.sin(q.life_time*133)",
+            6
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.1*math.abs(math.sin(q.life_time*211))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_melody.dance": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "0 + (13) * math.sin(q.life_time*150)",
+            "0 + (5) * math.sin(q.life_time*292)"
+          ],
+          "position": [
+            0,
+            "2.65*math.abs(math.sin(q.life_time*292))",
+            0
+          ]
+        },
+        "leg_l": {
+          "rotation": [
+            "0 + (21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-96 + (26) * math.sin(q.life_time*291)",
+            0,
+            34
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-82 + (-26) * math.sin(q.life_time*291)",
+            0,
+            -34
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-9 + (11) * math.sin(q.life_time*290)",
+            "0 + (19) * math.sin(q.life_time*115)",
+            "0 + (7) * math.sin(q.life_time*181)"
+          ]
+        }
+      }
+    },
+    "animation.posad.host_melody.look_up": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "-31 + (5) * math.sin(q.life_time*70)",
+            "0 + (18) * math.sin(q.life_time*89)",
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            -39,
+            0,
+            14
+          ]
+        }
+      }
+    },
+    "animation.posad.host_melody.resting": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "5 + (4) * math.sin(q.life_time*66)",
+            "0 + (22) * math.sin(q.life_time*52)",
+            "0 + (3) * math.sin(q.life_time*82)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-10 + (9) * math.sin(q.life_time*90)",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_melody.exchange": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            12,
+            0,
+            "0 + (4) * math.sin(q.life_time*97)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            -15,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            15,
+            0
+          ]
+        },
+        "root": {
+          "rotation": [
+            "4 + (5) * math.sin(q.life_time*151)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "0.53*math.abs(math.sin(q.life_time*145))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_rental.parade": {
+      "loop": true,
+      "bones": {
+        "leg_l": {
+          "rotation": [
+            "0 + (25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "0 + (-17) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "0 + (16) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*131)",
+            "0 + (14) * math.sin(q.life_time*87)",
+            0
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "0.86*math.abs(math.sin(q.life_time*527))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_rental.salute": {
+      "loop": true,
+      "bones": {
+        "arm_l": {
+          "rotation": [
+            -137,
+            0,
+            "20 + (22) * math.sin(q.life_time*375)"
+          ]
+        },
+        "head": {
+          "rotation": [
+            -8,
+            "0 + (13) * math.sin(q.life_time*133)",
+            6
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.1*math.abs(math.sin(q.life_time*211))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_rental.dance": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "0 + (13) * math.sin(q.life_time*150)",
+            "0 + (5) * math.sin(q.life_time*292)"
+          ],
+          "position": [
+            0,
+            "2.65*math.abs(math.sin(q.life_time*292))",
+            0
+          ]
+        },
+        "leg_l": {
+          "rotation": [
+            "0 + (21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-96 + (26) * math.sin(q.life_time*291)",
+            0,
+            34
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-82 + (-26) * math.sin(q.life_time*291)",
+            0,
+            -34
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-9 + (11) * math.sin(q.life_time*290)",
+            "0 + (19) * math.sin(q.life_time*115)",
+            "0 + (7) * math.sin(q.life_time*181)"
+          ]
+        }
+      }
+    },
+    "animation.posad.host_rental.look_up": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "-31 + (5) * math.sin(q.life_time*70)",
+            "0 + (18) * math.sin(q.life_time*89)",
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            -39,
+            0,
+            14
+          ]
+        }
+      }
+    },
+    "animation.posad.host_rental.resting": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "5 + (4) * math.sin(q.life_time*66)",
+            "0 + (22) * math.sin(q.life_time*52)",
+            "0 + (3) * math.sin(q.life_time*82)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-10 + (9) * math.sin(q.life_time*90)",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_rental.exchange": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            12,
+            0,
+            "0 + (4) * math.sin(q.life_time*97)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            -15,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            15,
+            0
+          ]
+        },
+        "root": {
+          "rotation": [
+            "4 + (5) * math.sin(q.life_time*151)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "0.53*math.abs(math.sin(q.life_time*145))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_toys.parade": {
+      "loop": true,
+      "bones": {
+        "leg_l": {
+          "rotation": [
+            "0 + (25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "0 + (-17) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "0 + (16) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*131)",
+            "0 + (14) * math.sin(q.life_time*87)",
+            0
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "0.86*math.abs(math.sin(q.life_time*527))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_toys.salute": {
+      "loop": true,
+      "bones": {
+        "arm_l": {
+          "rotation": [
+            -137,
+            0,
+            "20 + (22) * math.sin(q.life_time*375)"
+          ]
+        },
+        "head": {
+          "rotation": [
+            -8,
+            "0 + (13) * math.sin(q.life_time*133)",
+            6
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.1*math.abs(math.sin(q.life_time*211))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_toys.dance": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "0 + (13) * math.sin(q.life_time*150)",
+            "0 + (5) * math.sin(q.life_time*292)"
+          ],
+          "position": [
+            0,
+            "2.65*math.abs(math.sin(q.life_time*292))",
+            0
+          ]
+        },
+        "leg_l": {
+          "rotation": [
+            "0 + (21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-96 + (26) * math.sin(q.life_time*291)",
+            0,
+            34
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-82 + (-26) * math.sin(q.life_time*291)",
+            0,
+            -34
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-9 + (11) * math.sin(q.life_time*290)",
+            "0 + (19) * math.sin(q.life_time*115)",
+            "0 + (7) * math.sin(q.life_time*181)"
+          ]
+        }
+      }
+    },
+    "animation.posad.host_toys.look_up": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "-31 + (5) * math.sin(q.life_time*70)",
+            "0 + (18) * math.sin(q.life_time*89)",
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            -39,
+            0,
+            14
+          ]
+        }
+      }
+    },
+    "animation.posad.host_toys.resting": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "5 + (4) * math.sin(q.life_time*66)",
+            "0 + (22) * math.sin(q.life_time*52)",
+            "0 + (3) * math.sin(q.life_time*82)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-10 + (9) * math.sin(q.life_time*90)",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_toys.exchange": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            12,
+            0,
+            "0 + (4) * math.sin(q.life_time*97)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            -15,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            15,
+            0
+          ]
+        },
+        "root": {
+          "rotation": [
+            "4 + (5) * math.sin(q.life_time*151)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "0.53*math.abs(math.sin(q.life_time*145))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_ginger.parade": {
+      "loop": true,
+      "bones": {
+        "leg_l": {
+          "rotation": [
+            "0 + (25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "0 + (-17) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "0 + (16) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*131)",
+            "0 + (14) * math.sin(q.life_time*87)",
+            0
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "0.86*math.abs(math.sin(q.life_time*527))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_ginger.salute": {
+      "loop": true,
+      "bones": {
+        "arm_l": {
+          "rotation": [
+            -137,
+            0,
+            "20 + (22) * math.sin(q.life_time*375)"
+          ]
+        },
+        "head": {
+          "rotation": [
+            -8,
+            "0 + (13) * math.sin(q.life_time*133)",
+            6
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.1*math.abs(math.sin(q.life_time*211))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_ginger.dance": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "0 + (13) * math.sin(q.life_time*150)",
+            "0 + (5) * math.sin(q.life_time*292)"
+          ],
+          "position": [
+            0,
+            "2.65*math.abs(math.sin(q.life_time*292))",
+            0
+          ]
+        },
+        "leg_l": {
+          "rotation": [
+            "0 + (21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-96 + (26) * math.sin(q.life_time*291)",
+            0,
+            34
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-82 + (-26) * math.sin(q.life_time*291)",
+            0,
+            -34
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-9 + (11) * math.sin(q.life_time*290)",
+            "0 + (19) * math.sin(q.life_time*115)",
+            "0 + (7) * math.sin(q.life_time*181)"
+          ]
+        }
+      }
+    },
+    "animation.posad.host_ginger.look_up": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "-31 + (5) * math.sin(q.life_time*70)",
+            "0 + (18) * math.sin(q.life_time*89)",
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            -39,
+            0,
+            14
+          ]
+        }
+      }
+    },
+    "animation.posad.host_ginger.resting": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "5 + (4) * math.sin(q.life_time*66)",
+            "0 + (22) * math.sin(q.life_time*52)",
+            "0 + (3) * math.sin(q.life_time*82)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-10 + (9) * math.sin(q.life_time*90)",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_ginger.exchange": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            12,
+            0,
+            "0 + (4) * math.sin(q.life_time*97)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            -15,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            15,
+            0
+          ]
+        },
+        "root": {
+          "rotation": [
+            "4 + (5) * math.sin(q.life_time*151)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "0.53*math.abs(math.sin(q.life_time*145))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_citrus.parade": {
+      "loop": true,
+      "bones": {
+        "leg_l": {
+          "rotation": [
+            "0 + (25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "0 + (-17) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "0 + (16) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*131)",
+            "0 + (14) * math.sin(q.life_time*87)",
+            0
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "0.86*math.abs(math.sin(q.life_time*527))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_citrus.salute": {
+      "loop": true,
+      "bones": {
+        "arm_l": {
+          "rotation": [
+            -137,
+            0,
+            "20 + (22) * math.sin(q.life_time*375)"
+          ]
+        },
+        "head": {
+          "rotation": [
+            -8,
+            "0 + (13) * math.sin(q.life_time*133)",
+            6
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.1*math.abs(math.sin(q.life_time*211))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_citrus.dance": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "0 + (13) * math.sin(q.life_time*150)",
+            "0 + (5) * math.sin(q.life_time*292)"
+          ],
+          "position": [
+            0,
+            "2.65*math.abs(math.sin(q.life_time*292))",
+            0
+          ]
+        },
+        "leg_l": {
+          "rotation": [
+            "0 + (21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-96 + (26) * math.sin(q.life_time*291)",
+            0,
+            34
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-82 + (-26) * math.sin(q.life_time*291)",
+            0,
+            -34
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-9 + (11) * math.sin(q.life_time*290)",
+            "0 + (19) * math.sin(q.life_time*115)",
+            "0 + (7) * math.sin(q.life_time*181)"
+          ]
+        }
+      }
+    },
+    "animation.posad.host_citrus.look_up": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "-31 + (5) * math.sin(q.life_time*70)",
+            "0 + (18) * math.sin(q.life_time*89)",
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            -39,
+            0,
+            14
+          ]
+        }
+      }
+    },
+    "animation.posad.host_citrus.resting": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "5 + (4) * math.sin(q.life_time*66)",
+            "0 + (22) * math.sin(q.life_time*52)",
+            "0 + (3) * math.sin(q.life_time*82)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-10 + (9) * math.sin(q.life_time*90)",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_citrus.exchange": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            12,
+            0,
+            "0 + (4) * math.sin(q.life_time*97)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            -15,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            15,
+            0
+          ]
+        },
+        "root": {
+          "rotation": [
+            "4 + (5) * math.sin(q.life_time*151)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "0.53*math.abs(math.sin(q.life_time*145))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_bath.parade": {
+      "loop": true,
+      "bones": {
+        "leg_l": {
+          "rotation": [
+            "0 + (25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-25) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "0 + (-17) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "0 + (16) * math.sin(q.life_time*527)",
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "0 + (3) * math.sin(q.life_time*131)",
+            "0 + (14) * math.sin(q.life_time*87)",
+            0
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "0.86*math.abs(math.sin(q.life_time*527))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_bath.salute": {
+      "loop": true,
+      "bones": {
+        "arm_l": {
+          "rotation": [
+            -137,
+            0,
+            "20 + (22) * math.sin(q.life_time*375)"
+          ]
+        },
+        "head": {
+          "rotation": [
+            -8,
+            "0 + (13) * math.sin(q.life_time*133)",
+            6
+          ]
+        },
+        "root": {
+          "position": [
+            0,
+            "1.1*math.abs(math.sin(q.life_time*211))",
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_bath.dance": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            0,
+            "0 + (13) * math.sin(q.life_time*150)",
+            "0 + (5) * math.sin(q.life_time*292)"
+          ],
+          "position": [
+            0,
+            "2.65*math.abs(math.sin(q.life_time*292))",
+            0
+          ]
+        },
+        "leg_l": {
+          "rotation": [
+            "0 + (21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            "0 + (-21) * math.sin(q.life_time*292)",
+            0,
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-96 + (26) * math.sin(q.life_time*291)",
+            0,
+            34
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-82 + (-26) * math.sin(q.life_time*291)",
+            0,
+            -34
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-9 + (11) * math.sin(q.life_time*290)",
+            "0 + (19) * math.sin(q.life_time*115)",
+            "0 + (7) * math.sin(q.life_time*181)"
+          ]
+        }
+      }
+    },
+    "animation.posad.host_bath.look_up": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "-31 + (5) * math.sin(q.life_time*70)",
+            "0 + (18) * math.sin(q.life_time*89)",
+            0
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            -39,
+            0,
+            14
+          ]
+        }
+      }
+    },
+    "animation.posad.host_bath.resting": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "5 + (4) * math.sin(q.life_time*66)",
+            "0 + (22) * math.sin(q.life_time*52)",
+            "0 + (3) * math.sin(q.life_time*82)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-10 + (9) * math.sin(q.life_time*90)",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.posad.host_bath.exchange": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            12,
+            0,
+            "0 + (4) * math.sin(q.life_time*97)"
+          ]
+        },
+        "arm_l": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            -15,
+            0
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            "-80 + (13) * math.sin(q.life_time*174)",
+            15,
+            0
+          ]
+        },
+        "root": {
+          "rotation": [
+            "4 + (5) * math.sin(q.life_time*151)",
+            0,
+            0
+          ],
+          "position": [
+            0,
+            "0.53*math.abs(math.sin(q.life_time*145))",
+            0
+          ]
+        }
+      }
+    }
+  }
+}

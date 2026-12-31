@@ -17,12 +17,36 @@
         "controller.render.moroz.body"
       ],
       "animations": {
-        "motion": "animation.moroz_festival_squirrel.motion"
+        "motion": "animation.moroz_festival_squirrel.motion",
+        "parade": "animation.posad.squirrel.parade",
+        "salute": "animation.posad.squirrel.salute",
+        "dance": "animation.posad.squirrel.dance",
+        "look_up": "animation.posad.squirrel.look_up",
+        "resting": "animation.posad.squirrel.resting",
+        "exchange": "animation.posad.squirrel.exchange"
       },
       "scripts": {
         "animate": [
           {
             "motion": "q.variant == 0"
+          },
+          {
+            "parade": "q.variant == 11"
+          },
+          {
+            "salute": "q.variant == 12"
+          },
+          {
+            "dance": "q.variant == 13"
+          },
+          {
+            "look_up": "q.variant == 14"
+          },
+          {
+            "resting": "q.variant == 15"
+          },
+          {
+            "exchange": "q.variant == 16"
           }
         ]
       }

@@ -170,6 +170,78 @@
           "stop_distance": 1.62,
           "can_teleport": true
         }
+      },
+      "moroz:parade": {
+        "minecraft:movement": {
+          "value": 0.0
+        },
+        "minecraft:variant": {
+          "value": 11
+        },
+        "minecraft:physics": {
+          "has_gravity": false,
+          "has_collision": false
+        }
+      },
+      "moroz:salute": {
+        "minecraft:movement": {
+          "value": 0.0
+        },
+        "minecraft:variant": {
+          "value": 12
+        },
+        "minecraft:physics": {
+          "has_gravity": false,
+          "has_collision": false
+        }
+      },
+      "moroz:dance": {
+        "minecraft:movement": {
+          "value": 0.0
+        },
+        "minecraft:variant": {
+          "value": 13
+        },
+        "minecraft:physics": {
+          "has_gravity": false,
+          "has_collision": false
+        }
+      },
+      "moroz:look_up": {
+        "minecraft:movement": {
+          "value": 0.0
+        },
+        "minecraft:variant": {
+          "value": 14
+        },
+        "minecraft:physics": {
+          "has_gravity": false,
+          "has_collision": false
+        }
+      },
+      "moroz:resting": {
+        "minecraft:movement": {
+          "value": 0.0
+        },
+        "minecraft:variant": {
+          "value": 15
+        },
+        "minecraft:physics": {
+          "has_gravity": false,
+          "has_collision": false
+        }
+      },
+      "moroz:exchange": {
+        "minecraft:movement": {
+          "value": 0.0
+        },
+        "minecraft:variant": {
+          "value": 16
+        },
+        "minecraft:physics": {
+          "has_gravity": false,
+          "has_collision": false
+        }
       }
     },
     "events": {
@@ -198,7 +270,13 @@
         "remove": {
           "component_groups": [
             "moroz:pose",
-            "moroz:follow"
+            "moroz:follow",
+            "moroz:parade",
+            "moroz:salute",
+            "moroz:dance",
+            "moroz:look_up",
+            "moroz:resting",
+            "moroz:exchange"
           ]
         },
         "add": {
@@ -211,7 +289,13 @@
         "remove": {
           "component_groups": [
             "moroz:walk",
-            "moroz:follow"
+            "moroz:follow",
+            "moroz:parade",
+            "moroz:salute",
+            "moroz:dance",
+            "moroz:look_up",
+            "moroz:resting",
+            "moroz:exchange"
           ]
         },
         "add": {
@@ -224,7 +308,13 @@
         "remove": {
           "component_groups": [
             "moroz:walk",
-            "moroz:pose"
+            "moroz:pose",
+            "moroz:parade",
+            "moroz:salute",
+            "moroz:dance",
+            "moroz:look_up",
+            "moroz:resting",
+            "moroz:exchange"
           ]
         },
         "add": {
@@ -237,6 +327,120 @@
         "add": {
           "component_groups": [
             "moroz:walk"
+          ]
+        }
+      },
+      "moroz:parade": {
+        "add": {
+          "component_groups": [
+            "moroz:parade"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "moroz:walk",
+            "moroz:pose",
+            "moroz:follow",
+            "moroz:salute",
+            "moroz:dance",
+            "moroz:look_up",
+            "moroz:resting",
+            "moroz:exchange"
+          ]
+        }
+      },
+      "moroz:salute": {
+        "add": {
+          "component_groups": [
+            "moroz:salute"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "moroz:walk",
+            "moroz:pose",
+            "moroz:follow",
+            "moroz:parade",
+            "moroz:dance",
+            "moroz:look_up",
+            "moroz:resting",
+            "moroz:exchange"
+          ]
+        }
+      },
+      "moroz:dance": {
+        "add": {
+          "component_groups": [
+            "moroz:dance"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "moroz:walk",
+            "moroz:pose",
+            "moroz:follow",
+            "moroz:parade",
+            "moroz:salute",
+            "moroz:look_up",
+            "moroz:resting",
+            "moroz:exchange"
+          ]
+        }
+      },
+      "moroz:look_up": {
+        "add": {
+          "component_groups": [
+            "moroz:look_up"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "moroz:walk",
+            "moroz:pose",
+            "moroz:follow",
+            "moroz:parade",
+            "moroz:salute",
+            "moroz:dance",
+            "moroz:resting",
+            "moroz:exchange"
+          ]
+        }
+      },
+      "moroz:resting": {
+        "add": {
+          "component_groups": [
+            "moroz:resting"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "moroz:walk",
+            "moroz:pose",
+            "moroz:follow",
+            "moroz:parade",
+            "moroz:salute",
+            "moroz:dance",
+            "moroz:look_up",
+            "moroz:exchange"
+          ]
+        }
+      },
+      "moroz:exchange": {
+        "add": {
+          "component_groups": [
+            "moroz:exchange"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "moroz:walk",
+            "moroz:pose",
+            "moroz:follow",
+            "moroz:parade",
+            "moroz:salute",
+            "moroz:dance",
+            "moroz:look_up",
+            "moroz:resting"
           ]
         }
       }

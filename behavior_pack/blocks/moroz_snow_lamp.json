@@ -20,6 +20,10 @@
           1,
           2,
           3
+        ],
+        "moroz:off": [
+          false,
+          true
         ]
       }
     },
@@ -151,6 +155,27 @@
           "minecraft:material_instances": {
             "*": {
               "texture": "moroz_snow_lamp_phase3",
+              "render_method": "opaque",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('moroz:off') == true",
+        "components": {
+          "minecraft:geometry": "geometry.moroz_snow_lamp_twilight",
+          "minecraft:light_emission": 0,
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "moroz_snow_lamp",
+              "render_method": "opaque",
+              "ambient_occlusion": true,
+              "face_dimming": true
+            },
+            "dim": {
+              "texture": "moroz_unlit",
               "render_method": "opaque",
               "ambient_occlusion": true,
               "face_dimming": true

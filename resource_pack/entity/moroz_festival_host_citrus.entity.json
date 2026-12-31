@@ -17,12 +17,36 @@
         "controller.render.moroz.body"
       ],
       "animations": {
-        "motion": "animation.moroz_festival_vendor.motion"
+        "motion": "animation.moroz_festival_vendor.motion",
+        "parade": "animation.posad.host_citrus.parade",
+        "salute": "animation.posad.host_citrus.salute",
+        "dance": "animation.posad.host_citrus.dance",
+        "look_up": "animation.posad.host_citrus.look_up",
+        "resting": "animation.posad.host_citrus.resting",
+        "exchange": "animation.posad.host_citrus.exchange"
       },
       "scripts": {
         "animate": [
           {
             "motion": "q.variant == 0"
+          },
+          {
+            "parade": "q.variant == 11"
+          },
+          {
+            "salute": "q.variant == 12"
+          },
+          {
+            "dance": "q.variant == 13"
+          },
+          {
+            "look_up": "q.variant == 14"
+          },
+          {
+            "resting": "q.variant == 15"
+          },
+          {
+            "exchange": "q.variant == 16"
           }
         ]
       }

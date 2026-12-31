@@ -1,3 +1,8 @@
+import {soloButton,solo} from './solo.js'
+import {dayBook,meetResident} from './life54.js'
+import {townTime} from './clock53.js'
+import {letterAt,letterButton,configureLetter} from './letter.js'
+import {sceneAt as letterSite} from './theatre.js'
 import {ringStation} from './clock53.js'
 import {configure,showHost,showBlock,programme} from './theatre.js'
 import {world,system,ItemStack,EquipmentSlot} from '@minecraft/server'
@@ -83,7 +88,7 @@ function post(p){
    if(!dest){put(p,'letter',get(p,'delivered')%addresses.length);post(p);return}
    if(dist(p,dest[1],dest[2])>9){msg(p,status);return}
    put(p,'letter',-1);put(p,'delivered',get(p,'delivered')+1);stamp(p,'letter');credit(p,7,'Посылка вручена')
- }],...(dest?[[ 'Вести к адресату',()=>start(p,['factory','tea','hut','tree'][n])]]:[]),['Маршруты',()=>route(p)]]:[])])
+ }],...(dest?[[ 'Вести к адресату',()=>start(p,['factory','tea','hut','tree'][n])]]:[]),['Маршруты',()=>route(p)],letterButton(p)]:[])])
 }
 function maze(p){
  if(!town(p))return
@@ -206,6 +211,9 @@ const hosts={"host_station":["station","Проводник Семён","Перр
 "host_citrus":["citrus","Лавочница Злата","Хочешь мандарин? Выбери его в меню и сними кожуру перед едой.","Угощения",snackShop],
 "host_bath":["bath","Банщик Егор","Каменка в дальней части бани. Нажми на неё, чтобы поддать пару и восстановить здоровье.","Открыть путеводитель",guide]}
 function talk(p,role,name=''){
+ if(!letterAt(p,'',role,()=>ordinaryTalk(p,role,name)))ordinaryTalk(p,role,name)
+}
+function ordinaryTalk(p,role,name){
  if(showHost(p,role))return
  if(hosts[role]){
   const [key,title,line,call,fn]=hosts[role]
@@ -235,8 +243,9 @@ function talk(p,role,name=''){
  const [line,title,fn]=options[role]||['Хочешь взять меня на прогулку?','Питомцы',shop]
  menu(p,name||names[role],line,[[title,()=>fn(p)],['Письма и поручения',()=>post(p)],['Показать дорогу',()=>route(p)],['Путеводитель',()=>guide(p)]])
 }
+function sport(p){if(town(p))solo(p);else events(p)}
 const actions={
- festival_board:guide,market_sign:shop,gift_exchange:events,race_start:events,snow_fort:events,prize_cup:events,festival_ticket:events,
+ festival_board:guide,market_sign:shop,gift_exchange:events,race_start:sport,snow_fort:sport,prize_cup:sport,festival_ticket:events,
  tree_stand:addOrnament,lantern_stand:launchLamp,firework_rack:fireworks,tea_counter:snackShop,table_menu:snackShop,
  vinyl_player:jukebox,music_box:jukebox,gramophone:jukebox,telephone:p=>talk(p,'ded'),toy_train:transport,
  train_stop:p=>{if(town(p)&&boardTrain(p))stamp(p,'ride');else transport(p)},conductor_cap:transport,
@@ -254,6 +263,9 @@ const actions={
 }
 export function handles(id){const k=id.slice(6);return id.startsWith('moroz:')&&(phases.has(k)||typeof actions[k]==='function')}
 export function activate(p,b){
+ if(!letterAt(p,letterSite(p,b),'',()=>ordinaryBlock(p,b)))ordinaryBlock(p,b)
+}
+function ordinaryBlock(p,b){
  if(showBlock(p,b))return
  const k=b.typeId.slice(6)
  if(phases.has(k)){
@@ -277,7 +289,11 @@ export function guide(p){
   arr.push(['Гостиница',()=>hotel(p)])
  }
  if(admin)arr.push(['Герои · '+(actorsLive()?'гуляют':'позируют'),()=>{if(host(p)){setActorsLive(!actorsLive());guide(p)}}])
- menu(p,'Зимний посад · 5.3','§6❄ '+get(p,'flakes')+' снежинок §r· '+get(p,'collected')+'/250 блоков\nОткрой «Шесть чудес» или выбери маршрут. Нажимай на таблички и предметы пустой рукой.',arr)
+ if(here){
+   arr.unshift(soloButton(p))
+   arr.splice(4,0,['Жизнь посада\n§8'+townTime()+' · жители и шествие',()=>dayBook(p,events,guide),'textures/blocks/moroz_clock_tower'],letterButton(p))
+ }
+ menu(p,'Зимний посад · 5.4','§6❄ '+get(p,'flakes')+' снежинок §r· '+get(p,'collected')+'/250 блоков\n«Жизнь посада» покажет, где сейчас жители. Нажимай на таблички и предметы пустой рукой.',arr)
 }
 world.beforeEvents.worldInitialize.subscribe(e=>{
  e.itemComponentRegistry.registerCustomComponent('moroz:open_guide',{onUse({source}){later(()=>guide(source))}})
@@ -291,7 +307,10 @@ world.afterEvents.playerPlaceBlock.subscribe(e=>{if(e.block.typeId.startsWith('m
 world.afterEvents.playerInteractWithEntity.subscribe(({player:p,target:t})=>{
  if(['moroz:ice_boss','moroz:thief'].includes(t.typeId)){touchOpponent(p,t);return}
  const role=actorRole(t),name=t.nameTag
- if(role&&role!=='train')later(()=>talk(p,role,name))
+ if(role&&role!=='train')later(()=>{
+   const normal=()=>talk(p,role,name)
+   if(!meetResident(p,t,normal))normal()
+ })
 })
 system.runInterval(()=>{
  for(const p of world.getAllPlayers())if(town(p))guard(()=>{registerHost(p);if(!get(p,'book_given'))init(p)})
@@ -304,3 +323,5 @@ configure({
   if(stove?.typeId==='moroz:bath_stove')bath(p,stove)
  }
 })
+
+configureLetter(card,events,guide)

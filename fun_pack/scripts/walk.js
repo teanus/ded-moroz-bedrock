@@ -1,3 +1,4 @@
+import {festivalTime} from './clock53.js'
 // Route fields are calculated on the finished world, including the signposts and stalls.
 // A direction is local to one player. No server-wide particle trails or terrain edits.
 import {world,system} from '@minecraft/server'
@@ -109,6 +110,7 @@ function flash(p,key){
  }
 }
 function update(p){
+ if(festivalTime()>=1000&&festivalTime()<1680)return
  if(!town(p)||p.getComponent('minecraft:riding')||onCourse(p))return
  const k=current(p),x=Math.floor(p.location.x),z=Math.floor(p.location.z)
  if(!k){
