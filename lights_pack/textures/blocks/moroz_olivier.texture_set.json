@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_olivier",
+    "metalness_emissive_roughness": "moroz_olivier_mer",
+    "heightmap": "moroz_olivier_heightmap"
+  }
+}

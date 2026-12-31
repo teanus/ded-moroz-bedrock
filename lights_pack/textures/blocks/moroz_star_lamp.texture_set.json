@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_star_lamp",
+    "metalness_emissive_roughness": "moroz_star_lamp_mer",
+    "heightmap": "moroz_star_lamp_heightmap"
+  }
+}

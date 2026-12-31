@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_cedar_logs",
+    "metalness_emissive_roughness": "moroz_cedar_logs_mer",
+    "heightmap": "moroz_cedar_logs_heightmap"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_wax_seal",
+    "metalness_emissive_roughness": "moroz_wax_seal_mer",
+    "heightmap": "moroz_wax_seal_heightmap"
+  }
+}

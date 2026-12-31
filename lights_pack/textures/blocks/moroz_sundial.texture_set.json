@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_sundial",
+    "metalness_emissive_roughness": "moroz_sundial_mer",
+    "heightmap": "moroz_sundial_heightmap"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_steam_tub",
+    "metalness_emissive_roughness": "moroz_steam_tub_mer",
+    "heightmap": "moroz_steam_tub_heightmap"
+  }
+}

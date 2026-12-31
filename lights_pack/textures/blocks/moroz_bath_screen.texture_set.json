@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_bath_screen",
+    "metalness_emissive_roughness": "moroz_bath_screen_mer",
+    "heightmap": "moroz_bath_screen_heightmap"
+  }
+}

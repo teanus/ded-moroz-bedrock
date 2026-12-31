@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_icicles_phase2",
+    "metalness_emissive_roughness": "moroz_icicles_phase2_mer",
+    "heightmap": "moroz_icicles_phase2_heightmap"
+  }
+}

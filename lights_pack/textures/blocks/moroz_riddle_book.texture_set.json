@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_riddle_book",
+    "metalness_emissive_roughness": "moroz_riddle_book_mer",
+    "heightmap": "moroz_riddle_book_heightmap"
+  }
+}

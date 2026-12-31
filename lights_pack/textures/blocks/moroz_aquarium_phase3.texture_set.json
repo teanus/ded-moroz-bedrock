@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_aquarium_phase3",
+    "metalness_emissive_roughness": "moroz_aquarium_phase3_mer",
+    "heightmap": "moroz_aquarium_phase3_heightmap"
+  }
+}

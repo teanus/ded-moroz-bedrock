@@ -12,6 +12,8 @@
   <a href="https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Moroz_Blockbench_285.zip"><img src="preview/download-blockbench.png" width="398" alt="Скачать все 285 моделей для Blockbench одним ZIP-архивом (6,08 МБ)"></a>
 </p>
 
+**[Скачать «Зимний свет» · .mcpack](https://github.com/teanus/ded-moroz-bedrock/releases/download/lights-v1.0.0/Winter_Light_1_0.mcpack)** · [Как включить освещение и тени](INSTALL.md#lights)
+
 [Выпуск 5.4](https://github.com/teanus/ded-moroz-bedrock/releases/tag/v5.4) · [Каталог 250 блоков](https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Moroz_Catalog_250.html) · [Саундтрек](https://github.com/teanus/ded-moroz-bedrock/releases/download/v5.0.0/Zimniy_Posad_5_OST.mp3)
 
 <a href="WORLD.md"><img src="preview/town.png" width="920" alt="Панорама Зимнего посада. От северного вокзала дорога ведёт через ярмарку к большой ёлке и резиденции Деда Мороза"></a>
@@ -29,6 +31,8 @@
 [![У новогодней ёлки в Зимнем посаде](docs/media/wonders/Parade.png)](WORLD.md#chimes)
 
 *Рендер игровых моделей у ёлки. Салют и свет добавлены при визуализации.*
+
+Чтобы приблизить картинку в игре к этому рендеру, попробуйте **[«Зимний свет»](INSTALL.md#lights)**. Вечером фонари отбрасывают тёплый свет, снег в тени становится голубоватым, а на металле и льду появляются блики. Это отдельный набор для Bedrock 26.10 и новее с режимом Vibrant Visuals. Его можно подключить и в своём мире без карты и аддона.
 
 **[Девять игр для одного](FESTIVAL.md#solo) можно запустить сразу.** Возьмите путеводитель и нажмите **«Играть одному»**. Выберите гонку на санках, забег по льду, тир, погоню за воришкой, сбор снежинок или поединок с великаном. Ещё три игры открываются прямо в книге. Попробуйте запомнить огни на ёлке, угадать заказ Дарьи и найти пары подарков. Рекорды сохраняются у каждого игрока.
 
@@ -319,6 +323,7 @@
 - [behavior_pack](behavior_pack) — сущности, блоки, рецепты, таблицы добычи и команды.
 - [fun_pack](fun_pack) — сценарии фестиваля, путеводитель, жители, транспорт, музыка, календарь и еда.
 - [chest_pack](chest_pack) и [winter_pack](winter_pack) — дополнительные наборы оформления.
+- [lights_pack](lights_pack) — отдельный набор «Зимний свет» с материалами, освещением и настройками неба.
 - [world](world) — данные карты и стартовые команды. [Как собрать файл мира](WORLD.md#build)
 - [blockbench](blockbench) — проекты моделей со встроенными текстурами.
 - [preview](preview) — изображения моделей и карты.

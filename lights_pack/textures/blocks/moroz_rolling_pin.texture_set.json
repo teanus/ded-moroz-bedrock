@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_rolling_pin",
+    "metalness_emissive_roughness": "moroz_rolling_pin_mer",
+    "heightmap": "moroz_rolling_pin_heightmap"
+  }
+}

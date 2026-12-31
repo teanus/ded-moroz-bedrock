@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_snack_plate",
+    "metalness_emissive_roughness": "moroz_snack_plate_mer",
+    "heightmap": "moroz_snack_plate_heightmap"
+  }
+}

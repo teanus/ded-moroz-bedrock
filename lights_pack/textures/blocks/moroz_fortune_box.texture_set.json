@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_fortune_box",
+    "metalness_emissive_roughness": "moroz_fortune_box_mer",
+    "heightmap": "moroz_fortune_box_heightmap"
+  }
+}

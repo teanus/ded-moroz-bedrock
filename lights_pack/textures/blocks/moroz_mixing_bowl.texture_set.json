@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_mixing_bowl",
+    "metalness_emissive_roughness": "moroz_mixing_bowl_mer",
+    "heightmap": "moroz_mixing_bowl_heightmap"
+  }
+}

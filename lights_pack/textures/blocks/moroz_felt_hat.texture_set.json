@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_felt_hat",
+    "metalness_emissive_roughness": "moroz_felt_hat_mer",
+    "heightmap": "moroz_felt_hat_heightmap"
+  }
+}

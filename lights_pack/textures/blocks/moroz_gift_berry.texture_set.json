@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_gift_berry",
+    "metalness_emissive_roughness": "moroz_gift_berry_mer",
+    "heightmap": "moroz_gift_berry_heightmap"
+  }
+}

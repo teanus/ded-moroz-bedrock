@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_wash_basin",
+    "metalness_emissive_roughness": "moroz_wash_basin_mer",
+    "heightmap": "moroz_wash_basin_heightmap"
+  }
+}

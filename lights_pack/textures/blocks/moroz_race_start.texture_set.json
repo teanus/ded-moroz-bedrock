@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_race_start",
+    "metalness_emissive_roughness": "moroz_race_start_mer",
+    "heightmap": "moroz_race_start_heightmap"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_terembox",
+    "metalness_emissive_roughness": "moroz_terembox_mer",
+    "heightmap": "moroz_terembox_heightmap"
+  }
+}

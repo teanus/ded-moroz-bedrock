@@ -1,0 +1,37 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Зимний свет · TEANUS",
+    "description": "Мягкие тени, янтарные фонари и лунный свет. Включите Vibrant Visuals. Подходит для обычных миров и Зимнего посада.",
+    "uuid": "e0aaa60c-f6bb-4560-9c7f-713f357b3470",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      10
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "bf7f35eb-b5fe-470b-ad95-498897880db2",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ],
+  "metadata": {
+    "authors": [
+      "TEANUS"
+    ]
+  }
+}

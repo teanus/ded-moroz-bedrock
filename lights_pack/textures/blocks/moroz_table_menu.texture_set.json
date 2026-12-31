@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_table_menu",
+    "metalness_emissive_roughness": "moroz_table_menu_mer",
+    "heightmap": "moroz_table_menu_heightmap"
+  }
+}

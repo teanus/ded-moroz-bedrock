@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_wreath",
+    "metalness_emissive_roughness": "moroz_wreath_mer",
+    "heightmap": "moroz_wreath_heightmap"
+  }
+}

@@ -1,0 +1,529 @@
+{
+  "format_version": "1.21.120",
+  "minecraft:local_light_settings": {
+    "minecraft:lantern": {
+      "light_color": "#FFBE70",
+      "light_type": "point_light"
+    },
+    "minecraft:torch": {
+      "light_color": "#FFBE70",
+      "light_type": "point_light"
+    },
+    "minecraft:candle": {
+      "light_color": "#FFBE70",
+      "light_type": "point_light"
+    },
+    "minecraft:copper_torch": {
+      "light_color": "#FFA158",
+      "light_type": "point_light"
+    },
+    "minecraft:copper_lantern": {
+      "light_color": "#FFA158",
+      "light_type": "point_light"
+    },
+    "minecraft:waxed_copper_lantern": {
+      "light_color": "#FFA158",
+      "light_type": "point_light"
+    },
+    "minecraft:soul_torch": {
+      "light_color": "#91D9FF",
+      "light_type": "point_light"
+    },
+    "minecraft:soul_lantern": {
+      "light_color": "#91D9FF",
+      "light_type": "point_light"
+    },
+    "minecraft:end_rod": {
+      "light_color": "#FFF1C9",
+      "light_type": "point_light"
+    },
+    "minecraft:sea_pickle": {
+      "light_color": "#68EBDB",
+      "light_type": "point_light"
+    },
+    "minecraft:redstone_torch": {
+      "light_color": "#FF6451",
+      "light_type": "point_light"
+    },
+    "minecraft:glowstone": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "minecraft:lit_redstone_lamp": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "minecraft:lit_pumpkin": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "minecraft:ochre_froglight": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "minecraft:lit_furnace": {
+      "light_color": "#FFA158",
+      "light_type": "static_light"
+    },
+    "minecraft:lit_blast_furnace": {
+      "light_color": "#FFA158",
+      "light_type": "static_light"
+    },
+    "minecraft:lit_smoker": {
+      "light_color": "#FFA158",
+      "light_type": "static_light"
+    },
+    "minecraft:campfire": {
+      "light_color": "#FFA158",
+      "light_type": "static_light"
+    },
+    "minecraft:shroomlight": {
+      "light_color": "#FFA158",
+      "light_type": "static_light"
+    },
+    "minecraft:sea_lantern": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "minecraft:soul_campfire": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "minecraft:amethyst_cluster": {
+      "light_color": "#C0A2FF",
+      "light_type": "static_light"
+    },
+    "minecraft:lit_redstone_ore": {
+      "light_color": "#FF6451",
+      "light_type": "static_light"
+    },
+    "minecraft:lit_deepslate_redstone_ore": {
+      "light_color": "#FF6451",
+      "light_type": "static_light"
+    },
+    "minecraft:exposed_copper_lantern": {
+      "light_color": "#FFBE70",
+      "light_type": "point_light"
+    },
+    "minecraft:oxidized_copper_lantern": {
+      "light_color": "#68EBDB",
+      "light_type": "point_light"
+    },
+    "minecraft:waxed_exposed_copper_lantern": {
+      "light_color": "#FFBE70",
+      "light_type": "point_light"
+    },
+    "minecraft:waxed_oxidized_copper_lantern": {
+      "light_color": "#68EBDB",
+      "light_type": "point_light"
+    },
+    "minecraft:waxed_weathered_copper_lantern": {
+      "light_color": "#68EBDB",
+      "light_type": "point_light"
+    },
+    "minecraft:weathered_copper_lantern": {
+      "light_color": "#68EBDB",
+      "light_type": "point_light"
+    },
+    "moroz:advent_calendar": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:aquarium": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:bath_stove": {
+      "light_color": "#FFA158",
+      "light_type": "static_light"
+    },
+    "moroz:bauble_trio": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:blue_ice": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:cake_case": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:candle_wreath": {
+      "light_color": "#FFA158",
+      "light_type": "point_light"
+    },
+    "moroz:carousel": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:chimes": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:circus_hoop": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:circus_spot": {
+      "light_color": "#FFF1C9",
+      "light_type": "static_light"
+    },
+    "moroz:clock_tower": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:crystal_orb": {
+      "light_color": "#C0A2FF",
+      "light_type": "static_light"
+    },
+    "moroz:crystal_tree": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:fair_stall": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:fairy_chain": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:fairy_lights": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:festival_board": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:fir_fence": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:firebird": {
+      "light_color": "#FFA158",
+      "light_type": "static_light"
+    },
+    "moroz:forest_hut": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:frost_lantern": {
+      "light_color": "#91D9FF",
+      "light_type": "point_light"
+    },
+    "moroz:frost_throne": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:frozen_crown": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:gift_ender": {
+      "light_color": "#C0A2FF",
+      "light_type": "static_light"
+    },
+    "moroz:gift_exchange": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:gift_ice": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:gilded_lantern": {
+      "light_color": "#FFBE70",
+      "light_type": "point_light"
+    },
+    "moroz:hearth": {
+      "light_color": "#FFA158",
+      "light_type": "static_light"
+    },
+    "moroz:ice_bear": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:ice_chandelier": {
+      "light_color": "#91D9FF",
+      "light_type": "point_light"
+    },
+    "moroz:ice_column": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:ice_dragon": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:ice_fish": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:ice_fox": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:ice_stag": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:ice_star": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:ice_swan": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:ice_throne": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:icicles": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:lantern_stand": {
+      "light_color": "#FFF1C9",
+      "light_type": "point_light"
+    },
+    "moroz:magic_cauldron": {
+      "light_color": "#68EBDB",
+      "light_type": "static_light"
+    },
+    "moroz:magician_hat": {
+      "light_color": "#C0A2FF",
+      "light_type": "static_light"
+    },
+    "moroz:market_sign": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:maze_marker": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:meteorite": {
+      "light_color": "#C0A2FF",
+      "light_type": "static_light"
+    },
+    "moroz:midnight_clock": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:moon_lamp": {
+      "light_color": "#91D9FF",
+      "light_type": "point_light"
+    },
+    "moroz:music_box": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:northern_brazier": {
+      "light_color": "#68EBDB",
+      "light_type": "static_light"
+    },
+    "moroz:northern_star": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:orrery": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:pine_bauble": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:pine_swags": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:planet_model": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:plaza_lamp": {
+      "light_color": "#FFBE70",
+      "light_type": "point_light"
+    },
+    "moroz:potion_blue": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:potion_green": {
+      "light_color": "#68EBDB",
+      "light_type": "static_light"
+    },
+    "moroz:potion_red": {
+      "light_color": "#FF6451",
+      "light_type": "static_light"
+    },
+    "moroz:prize_cup": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:puppet_stage": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:race_start": {
+      "light_color": "#FFF1C9",
+      "light_type": "static_light"
+    },
+    "moroz:rail_buffer": {
+      "light_color": "#FF6451",
+      "light_type": "static_light"
+    },
+    "moroz:rail_signal": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:railway_bell": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:retro_tv": {
+      "light_color": "#FFF1C9",
+      "light_type": "static_light"
+    },
+    "moroz:riddle_book": {
+      "light_color": "#C0A2FF",
+      "light_type": "static_light"
+    },
+    "moroz:russian_oven": {
+      "light_color": "#FFA158",
+      "light_type": "static_light"
+    },
+    "moroz:snow_crystal": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:snow_dome": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:snow_gate": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:snow_lamp": {
+      "light_color": "#91D9FF",
+      "light_type": "point_light"
+    },
+    "moroz:snowman_lamp": {
+      "light_color": "#91D9FF",
+      "light_type": "point_light"
+    },
+    "moroz:spell_shelf": {
+      "light_color": "#C0A2FF",
+      "light_type": "static_light"
+    },
+    "moroz:star_lamp": {
+      "light_color": "#FFBE70",
+      "light_type": "point_light"
+    },
+    "moroz:star_map": {
+      "light_color": "#C0A2FF",
+      "light_type": "static_light"
+    },
+    "moroz:star_tile": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:stardust_vial": {
+      "light_color": "#C0A2FF",
+      "light_type": "static_light"
+    },
+    "moroz:station_clock": {
+      "light_color": "#FFF1C9",
+      "light_type": "static_light"
+    },
+    "moroz:street_arch": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:sun_lamp": {
+      "light_color": "#FFBE70",
+      "light_type": "point_light"
+    },
+    "moroz:sweet_shop": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:tabletop_fir": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:terembox": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:ticket_counter": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:tinsel_tree": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:toy_robot": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:toy_train": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:train_stop": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:treasure_vault": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:tree_stand": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:wall_lantern": {
+      "light_color": "#FFBE70",
+      "light_type": "point_light"
+    },
+    "moroz:windmill": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:window_amber": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:window_arch": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:window_gzhel": {
+      "light_color": "#91D9FF",
+      "light_type": "static_light"
+    },
+    "moroz:window_holly": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:winter_house": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:winter_post": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    },
+    "moroz:yard_clock": {
+      "light_color": "#FFBE70",
+      "light_type": "static_light"
+    }
+  }
+}

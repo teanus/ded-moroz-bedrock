@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_station_clock",
+    "metalness_emissive_roughness": "moroz_station_clock_mer",
+    "heightmap": "moroz_station_clock_heightmap"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_striped_drum",
+    "metalness_emissive_roughness": "moroz_striped_drum_mer",
+    "heightmap": "moroz_striped_drum_heightmap"
+  }
+}

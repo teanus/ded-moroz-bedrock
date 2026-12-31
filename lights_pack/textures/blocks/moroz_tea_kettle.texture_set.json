@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_tea_kettle",
+    "metalness_emissive_roughness": "moroz_tea_kettle_mer",
+    "heightmap": "moroz_tea_kettle_heightmap"
+  }
+}

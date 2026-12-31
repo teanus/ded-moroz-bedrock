@@ -1,0 +1,103 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:color_grading_settings": {
+    "description": {
+      "identifier": "teanus:winter_frost_grade"
+    },
+    "color_grading": {
+      "midtones": {
+        "contrast": [
+          1.12,
+          1.12,
+          1.12
+        ],
+        "gain": [
+          1.025,
+          1.002,
+          1.0
+        ],
+        "gamma": [
+          2.2,
+          2.2,
+          2.2
+        ],
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "saturation": [
+          1.065,
+          1.065,
+          1.065
+        ]
+      },
+      "highlights": {
+        "enabled": true,
+        "highlightsMin": 1.38,
+        "contrast": [
+          1.07,
+          1.07,
+          1.07
+        ],
+        "gain": [
+          1.03,
+          1.006,
+          0.976
+        ],
+        "gamma": [
+          2.18,
+          2.18,
+          2.18
+        ],
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "saturation": [
+          1.025,
+          1.025,
+          1.025
+        ]
+      },
+      "shadows": {
+        "enabled": true,
+        "shadowsMax": 0.66,
+        "contrast": [
+          1.075,
+          1.075,
+          1.075
+        ],
+        "gain": [
+          0.98,
+          1.005,
+          1.048
+        ],
+        "gamma": [
+          2.24,
+          2.24,
+          2.24
+        ],
+        "offset": [
+          0.001,
+          0.002,
+          0.005
+        ],
+        "saturation": [
+          1.02,
+          1.02,
+          1.02
+        ]
+      },
+      "temperature": {
+        "enabled": true,
+        "temperature": 6500,
+        "type": "color_temperature"
+      }
+    },
+    "tone_mapping": {
+      "operator": "generic"
+    }
+  }
+}

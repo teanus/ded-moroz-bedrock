@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_window_arch",
+    "metalness_emissive_roughness": "moroz_window_arch_mer",
+    "heightmap": "moroz_window_arch_heightmap"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_vinyl_player",
+    "metalness_emissive_roughness": "moroz_vinyl_player_mer",
+    "heightmap": "moroz_vinyl_player_heightmap"
+  }
+}

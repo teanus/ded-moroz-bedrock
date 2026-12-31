@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_parcel_box_phase1",
+    "metalness_emissive_roughness": "moroz_parcel_box_phase1_mer",
+    "heightmap": "moroz_parcel_box_phase1_heightmap"
+  }
+}

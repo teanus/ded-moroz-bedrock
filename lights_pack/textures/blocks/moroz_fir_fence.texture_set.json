@@ -1,0 +1,8 @@
+{
+  "format_version": "1.21.30",
+  "minecraft:texture_set": {
+    "color": "moroz_fir_fence",
+    "metalness_emissive_roughness": "moroz_fir_fence_mer",
+    "heightmap": "moroz_fir_fence_heightmap"
+  }
+}
